@@ -1,31 +1,58 @@
 Scratchpad of component ideas:
 
-* Take pictures
-* locate other nearby phones
-* turn on the camera flash (if not, they will and we can flash the screen for now)
-* play a sound
-* draw on a javascript canvas
-* use a compass
-* change the volume
-* make a phone call
-* send a text message
-* record a sound clip
-* take video
-* take a sequence of photos
-* listen to input on the headphone jack
-* connect to wifi networks
-* access my contacts list
-* access my browser history
-* proximity sensor
-* "when i'm connected to wifi, do this thing"
-* open a URL
-* find itself on a map
-* inbound networky stuff
-* image search
-* business search
-* accelerometer 
+## Form Elements
+* Submit Button
+* Textarea
+* Text Input (email, url, search, phone number stc.)
+* Number Input
+* Slider
+* Radio Button / Toggle
+* Checkbox
+* Select Group
+* File Upload
+* Colorpicker
+* Confirm Dialog / Popup
+* Image search
+* WWW search
+
+
+## Menus
+* Dropdown
+* Side-drawer
+
+
+## Content
+* Lists
+* Text Block
+* Headers (with Nav)
+* Video Player
+* Slideshow
+* Icon
+* Map
+* Rectangle
+* Image
+* Horizontal Line
+* Canvas element
+
+
+## Phone Features
+* Current Location (GPS)
+* Phone Orientation
+* Access Camera
+* Camera flash
+* Access Contacts
+* Access Photo Gallery
+* Memory (remember this content)?
+* Go to a Link (url)
+* Place a call
+* Send a text
+* Wifi?
+* Locate nearby phones
+* Play a sound
+* Use compass
+* Record a sound clip
+* Take video
+* acceleromator
 * shake
 * steer
-* be upside down
-* MicroSD, Wifi N, Light & Prox. Sensor, G-Sensor, GPS, 
-* building blocks firefox os stuff
+* Upside down
