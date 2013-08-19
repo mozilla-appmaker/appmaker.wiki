@@ -1,6 +1,6 @@
 Scratchpad of component ideas:
 
-## Form Elements
+### Form Elements
 * Submit Button
 * Textarea
 * Text Input (email, url, search, phone number stc.)
@@ -21,7 +21,7 @@ Scratchpad of component ideas:
 * Side-drawer
 
 
-## Content
+### Content
 * Lists
 * Text Block
 * Headers (with Nav)
@@ -35,7 +35,7 @@ Scratchpad of component ideas:
 * Canvas element
 
 
-## Phone Features
+### Phone Features
 * Current Location (GPS)
 * Phone Orientation
 * Access Camera
