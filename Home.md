@@ -1,3 +1,3 @@
 Welcome to the appmaker wiki!
 
-[Component Ideas](https://github.com/mozilla/appmaker.wiki.git)
+[Component Ideas](https://github.com/mozilla/appmaker/wiki/Component-Ideas)
