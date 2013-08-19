@@ -1,5 +1,7 @@
 Scratchpad of component ideas:
 
+Testing Edit!
+
 * Take pictures
 * locate other nearby phones
 * turn on the camera flash (if not, they will and we can flash the screen for now)
