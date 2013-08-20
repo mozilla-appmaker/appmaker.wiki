@@ -22,7 +22,7 @@ Scratchpad of component ideas:
 
 
 ### Content
-* Lists
+* Lists (basic version Done)
 * Text Block
 * Headers (with Nav)
 * Video Player
