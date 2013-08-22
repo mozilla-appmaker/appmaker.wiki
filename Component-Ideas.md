@@ -1,18 +1,18 @@
 Scratchpad of component ideas:
 
 ### Form Elements
-* Submit Button
-* Textarea
+* Submit Button - done
+* Textarea - done?
 * Text Input (email, url, search, phone number stc.)
 * Number Input
-* Slider
+* Slider - done 
 * Radio Button / Toggle
 * Checkbox
 * Select Group
-* File Upload
+* File Upload - kinda done (needs UX)
 * Colorpicker
 * Confirm Dialog / Popup
-* Image search
+* Image search - done (flickr)
 * WWW search
 
 
@@ -28,9 +28,9 @@ Scratchpad of component ideas:
 * Video Player
 * Slideshow
 * Icon
-* Map
+* Map - done
 * Rectangle
-* Image
+* Image - done
 * Horizontal Line
 * Canvas element
 
