@@ -69,7 +69,29 @@ Now we have a boring button that does nothing. Let's spice that up by filling in
 With this bit of code we got a reference to the ``button`` element inside our template and added a function that gets called on click, displaying "Hello user!" in a popup.
 
 ## Emitting events
-TODO
+To allow multiple components to play together, AppMaker has the concept of "Broadcast channels" and "Events".
+For example somebody may want to count the number of times the user clicked our button, but we're not sending any events so far. We should help our users out by broadcasting an event:
+
+```
+    Ceci(this, {
+      init: function (params) {
+        var button = this.querySelector('button');
+        var self = this;
+        button.onclick = function(event) {
+          alert('Hello user!');
+          self.broadcast('User said hello');
+        };
+      },
+      broadcast: function (e) {
+        this.emit(e);
+      }
+    });
+```
+
+We added a reference to the element in ``self`` (because ``this`` is bound on a function level)) and called our new ``broadcast`` method that emits the event.
+
+When you try the component now, every click emits an "User said hello" event on one channel.
+
 ## Receiving events
 TODO
 
