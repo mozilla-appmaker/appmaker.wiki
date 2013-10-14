@@ -93,21 +93,84 @@ We added a reference to the element in ``self`` (because ``this`` is bound on a 
 When you try the component now, every click emits an "User said hello" event on one channel.
 
 ## Receiving events
-TODO
+
+```
+    Ceci(this, {
+      init: function (params) {
+        var button = this.querySelector('button');
+        var self = this;
+        button.onclick = function(event) {
+          alert('Hello user!');
+          self.broadcast('User said hello');
+        };
+      },
+      defaultListener: 'changeMessage',
+      listeners: {
+        changeMessage: function(event, channel) {
+          alert('Event received');
+        }
+      },
+      broadcast: function (e) {
+        this.emit(e);
+      }
+    });
+```
+Now our component is able to show a message, when an event was received. But our component is still pretty rigid - others can't easily customize it. Yet. Let's make the message customizable now.
 
 ## Making it customizable
-TODO
+
+```
+    Ceci(this, {
+      init: function (params) {
+        var button = this.querySelector('button');
+        var self = this;
+        self.message = 'Hello user!';
+        button.onclick = function(event) {
+          alert(self.message);
+          self.broadcast('User said hello');
+        };
+        this.setAttribute('message', this.getAttribute("message") || 'Hello user!');
+      },
+      editable: {
+        'message': {
+          type: "text",
+          description: "The message the user sees after clicking our button",
+          postset: function(v) {
+            setMessage(v);
+          }
+        }
+      },
+      defaultListener: 'changeMessage',
+      listeners: {
+        changeMessage: function(event, channel) {
+          this.setMessage(event.value);
+        }
+      },
+      setMessage: function (val) {
+        this.message = val || this.getAttribute('message');
+      },
+      broadcast: function (e) {
+        this.emit(e);
+      }
+    });
+```
+So we added a ``message`` property to our component element for the alert to display, as well as a ``setMessage`` function to manipulate it. 
+
+To make the customizable option available for the AppMaker users, we added an ``editable`` property to our options and changed the ``changeMessage`` listener to take a string from an event and use it as the message.
 
 ## The end result
+
+And that's it. We created a component that displays a button to show a message popup on click. The displayed message can be configured in the AppMaker interface as well as changed via events and a click sends an event out to be processed by other components as well.
+
 ```
-<element name="app-hello">
+<element name="app-hello-user">
   <template>
     <link rel="stylesheet" href="{{ASSET_HOST}}/assets/style/app-button.css"></link>
     <div>
       <button>Hello app!</button>
     </div>
   </template>
-  <friends>app-button</friends>
+  <friends>app-counter</friends>
   <thumbnail>   
     <img src="https://mlpchan.net/space/src/1353311500805.png" height="60%">
   </thumbnail>
