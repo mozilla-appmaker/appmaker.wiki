@@ -4,4 +4,4 @@ Welcome to the appmaker wiki!
 
 [Contributing a component](https://github.com/mozilla/appmaker/wiki/Contributing-a-component)
 
-[Application Layout](/mozilla/appmaker/wiki/Component-Ideas)
+[Application Layout](/mozilla/appmaker/wiki/application-layout)
