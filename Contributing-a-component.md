@@ -6,9 +6,7 @@ That's great, we want to work with you! In this guide you'll learn  what compone
 Components are the basic building blocks of Appmaker apps. Things like headings, buttons or counters are all components -- small, distincts units of functionality or UI that can be linked together to create a complex app.
 
 ### How do components communicate?
-Components can broadcast and listen on colored channels. A component can have any  number of named broadcast or listener methods, which a component author can configure in the Appmaker designer. Broadcast and listener methods  can also be configured to be on by default.
-
-In the Appmaker app designer view, the Broadcasts are configured on the  right-hand side of each component, the Listeners on the left.
+Components can broadcast and listen on colored channels. A component can have any  number of named broadcast or listener methods, which a component author can configure in the Appmaker designer. Broadcast and listener methods  can also be configured to be on by default. In the Appmaker app designer view, the Broadcasts are configured on the  right-hand side of each component, the Listeners on the left.
 
 ### An example
 In  this example, the Button component broadcasts a "Click" message when  clicked or tapped, and the Counter listens to it with it's CountUp method, increasing the counter.
@@ -26,7 +24,7 @@ The bulk of the functionality is in the component.html file
 [component.html](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
 
 ### Component Name
-The component name is set in three places. 
+The component name must include a `ceci-` prefix and is set in two places.
 
 **The component tag**
 
@@ -34,16 +32,20 @@ The component name is set in three places.
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value>
 ``
 
-**The ceci-definition**
-
-``
-<script type="text/json" id="ceci-definition">
-``
-
 **The Polymer definition**
 
 ``
 Polymer("ceci-counter", {
+``
+
+The name also appears in the `ceci-definition`, but this is used for the localization, and doesn't have to match the previous two names.
+
+**The ceci-definition**
+
+``
+<script type="text/json" id="ceci-definition">
+{
+"name": "Counter",
 ``
 
 
@@ -80,4 +82,52 @@ countUp: function() {
 ```
 
 ### Listeners
+Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the CountUp listener for the Counter component.
 
+```
+"listeners": {
+  "countUp": {
+    "description": "Increment the total by the increment value",
+    "label": "Count Up",
+    "default": true
+  }
+}
+```
+
+This exposes the CountUp listner in the designer UI, and when enabled, will fire the countUp function in the component, here...
+
+```
+countUp: function() {
+  this.value = Number(this.value) + Number(this.increment, 10);
+}
+
+```
+
+This causes the count in the counter to increase by the increment. This example doesn't make use of the incoming value, but we have access to the broadcast data if we do this.
+
+```
+countUp: function(broadcast) {
+  this.value = Number(this.value) + Number(this.increment, 10);
+  broadcast.name...
+  broadcast.value...
+
+}
+```
+
+###Component Styling
+Components take up 100% of the phone and stack vertically.
+It's for mobile, so if you have UI controls, make them big enough to tap on a small screen etc.
+Styles for a component are in the  
+[component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
+
+The **:host** prefix inside the stylesheet scopes the rule to the component, include it in front of all of your rules.
+
+```
+:host {
+  width: 100%;
+  height: 50px;
+}
+```
+
+
+Explain something about the :host prefix?
