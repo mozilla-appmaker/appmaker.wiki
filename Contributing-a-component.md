@@ -1,5 +1,5 @@
 So you want to make a component?
-That's great, we want to work with you! In this guide you'll learn about components, how they are built, how to make your own and finally how to submit your finished component to Appmaker.
+That's great, we want to work with you! In this guide you'll learn  what components are, how they are built, how to make your own and finally how to submit your finished component to Appmaker.
 
 ## Part 1 - What is a Component
 
@@ -15,12 +15,15 @@ In  this example, the Button component broadcasts a "Click" message when  clicke
 
 LINK LINK LINK
 
-## Part 2 - How Components are Built
+###How are Components Built?
 Components are built with HTML, CSS & Javascript using a framework called 
 [Polymer](http://www.polymer-project.org/polymer.html).
 
 Let's look at the Counter component to get started.
-[https://github.com/mozilla-appmaker/component-counter](https://github.com/mozilla-appmaker/component-counter)
+[Counter Component Repo](https://github.com/mozilla-appmaker/component-counter)
+
+The bulk of the functionality is in the component.html file
+[component.html](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
 
 ### Component Name
 The component name is set in three places. 
@@ -46,15 +49,23 @@ Polymer("ceci-counter", {
 
 ### Broadcasts
 A component can have no or many broadcast methods. Here's Counter component's `count` broadcast. It sends out the value of the current. Defining a broadcast method this way exposes it in the UI inside of the Appmaker designer. Component authors can turn on the `count` broadcast by assigning it a channel color.
+
 ```
 "broadcasts": {
   "count": {
-  "label": "Count",
-  "description": "Occurs when counter increases or decreases.",
-  "default": true
+    "label": "Count",
+    "description": "Occurs when counter increases or decreases.",
+    "default": true
+  }
 }
 ```
+
+* "label" - The name that shows up in the broadcast menu.
+* "description" - Describes this broadcast.
+* "default" - If set to true, this broadcast is enabled by default in the Appmaker designer.
+
 To use the `count` broadcast, you have to call it inside of the code of the component like this.
+
 ```
 some actual code that fires it!
 ```
@@ -67,3 +78,6 @@ countUp: function() {
   add some code here to broadcast 'count' luke
 }
 ```
+
+### Listeners
+
