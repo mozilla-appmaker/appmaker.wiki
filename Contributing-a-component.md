@@ -3,7 +3,7 @@ That's great, we want to work with you! In this guide you'll learn  what compone
 
 ## Part 1 - What is a Component
 
-Components are the basic building blocks of Appmaker apps. Things like headings, buttons or counters are all components -- small, distincts units of functionality or UI that can be linked together to create a complex app.
+Components are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of components -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
 ### How do components communicate?
 Components can broadcast and listen on colored channels. A component can have any  number of named broadcast or listener methods, which a component author can configure in the Appmaker designer. Broadcast and listener methods  can also be configured to be on by default. In the Appmaker app designer view, the Broadcasts are configured on the  right-hand side of each component, the Listeners on the left.
