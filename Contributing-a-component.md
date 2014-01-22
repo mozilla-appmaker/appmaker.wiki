@@ -15,17 +15,15 @@ In  this example, the Button component broadcasts a "Click" message when  clicke
 
 LINK LINK LINK
 
-## Part 2 - How are components built
+## Part 2 - How Components are Built
 Components are built with HTML, CSS & Javascript using a framework called 
 [Polymer](http://www.polymer-project.org/polymer.html).
 
-To get started we'll be looking at the Counter component.
+Let's look at the Counter component to get started.
 [https://github.com/mozilla-appmaker/component-counter](https://github.com/mozilla-appmaker/component-counter)
 
-We'll break down this code step by step for you!
-
-### Naming your component
-To name your component, you'll have to change the `name` attribute in 3 places
+### Component Name
+The component name is set in three places. 
 
 **The component tag**
 
@@ -44,3 +42,18 @@ To name your component, you'll have to change the `name` attribute in 3 places
 ``
 Polymer("ceci-counter", {
 ``
+
+
+### Broadcasts
+Broadcasts send out data like numbers, strings, arrays, JSON objects etc.
+
+```
+"broadcasts": {
+  "count": {
+  "label": "Count",
+  "description": "Occurs when counter increases or decreases.",
+  "default": true
+}
+```
+
+To trigger this broadcast, you have to call t
