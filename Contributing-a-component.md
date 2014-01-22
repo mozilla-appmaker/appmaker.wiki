@@ -15,7 +15,14 @@ In  this example, the Button component broadcasts a "Click" message when  clicke
 
 LINK LINK LINK
 
+## Part 2 - How are components built
+Components are built with HTML, CSS & Javascript using a framework called 
+[Polymer](http://www.polymer-project.org/polymer.html).
 
+To get started we'll be looking at the Counter component.
+[https://github.com/mozilla-appmaker/component-counter](https://github.com/mozilla-appmaker/component-counter)
+
+We'll break down this code step by step for you!
 
 
 
