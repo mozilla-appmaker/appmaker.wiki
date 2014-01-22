@@ -171,12 +171,11 @@ Once you have the component running locally, component-template will provide you
 
 You can publish apps with your own components, but if someone remixes your app, what happens with your component?
 
-###Submitting your component to Appmaker
+##Part 3 - Submitting your component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
 
-should have unit tests (helpful! we can help you do this too)
-should have localizable UI (helpful! we can help you do this too)
-
-1. Make sure your component is published somewhere on github
-2. Let us know the URL on IRC on #appmaker or on Twitter @MozillaAppmaker
+1. Publish the component somewhere on github
+2. Let us know on IRC (irc.mozilla.org) on #appmaker or on Twitter @MozillaAppmaker
 3. We'll review your component and add it to Appmaker
+
+Components should also have unit tests and be localized, and we'll provide guides for that in the near future.
