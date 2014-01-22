@@ -129,5 +129,32 @@ The **:host** prefix inside the stylesheet scopes the rule to the component, inc
 }
 ```
 
+###Editable Attributes
+Components have editable attributes. The Appmaker designer exposes these attributes in the right-hand column when a component is selected and let the app author modify them.
 
-Explain something about the :host prefix?
+Here are the editable properties for the Counter
+
+```
+"attributes": {
+  "unit": {
+    "description": "Name for items which are being counted.",
+    "label": "Unit",
+    "editable": "text"
+  },
+  "increment": {
+    "description": "Count up or down with this number.",
+    "label": "Increment By",
+    "editable": "number",
+    "min" : 1
+  }
+}
+```
+
+* The **label** and **description** values are used in the Appmaker designer view.
+* **editable:** can take either "number", "text", "colorpicker", or "boolean" types.
+
+**"number"** editables provide a number input that can also have a "min" and "max" value assocaited with them.
+**"boolean"  ** type attributes have a checkbox UI that sets the value of the attribute to either "true" or "false"
+**"colorpicker** shows a colorpicker! 
+
+You can access the attributes within the component code with `this.attributename`.
