@@ -45,8 +45,7 @@ Polymer("ceci-counter", {
 
 
 ### Broadcasts
-Broadcasts send out data like numbers, strings, arrays, JSON objects etc.
-
+A component can have no or many broadcast methods. Here's Counter component's `count` broadcast. It sends out the value of the current. Defining a broadcast method this way exposes it in the UI inside of the Appmaker designer. Component authors can turn on the `count` broadcast by assigning it a channel color.
 ```
 "broadcasts": {
   "count": {
@@ -55,5 +54,16 @@ Broadcasts send out data like numbers, strings, arrays, JSON objects etc.
   "default": true
 }
 ```
+To use the `count` broadcast, you have to call it inside of the code of the component like this.
+```
+some actual code that fires it!
+```
 
-To trigger this broadcast, you have to call t
+So for example, when the counter counts up in the `countUp` method, it calls this broadcast. 
+
+```
+countUp: function() {
+  this.value = Number(this.value) + Number(this.increment, 10);
+  add some code here to broadcast 'count' luke
+}
+```
