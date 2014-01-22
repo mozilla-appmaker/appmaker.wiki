@@ -150,11 +150,15 @@ Here are the editable properties for the Counter
 }
 ```
 
-* The **label** and **description** values are used in the Appmaker designer view.
-* **editable:** can take either "number", "text", "colorpicker", or "boolean" types.
+* "label" - Label the attribute editing UI in the Appmaker designer
+* "designer" - Description for the attribute in the Appmaker designer
+* "editable" - the type of value that is expected, will determine the editing UI in the Appmaker designer
 
-**"number"** editables provide a number input that can also have a "min" and "max" value assocaited with them.
-**"boolean"  ** type attributes have a checkbox UI that sets the value of the attribute to either "true" or "false"
-**"colorpicker** shows a colorpicker! 
+**Types of Editables**
+* "text" - shows a basic text input
+* "number" - shows a number input and also looks for optional "min" and "max" values.
+* "boolean"- shows a checkbox the value of the attribute to either "true" or "false"
+* "colorpicker" - shows a colorpicker 
 
-You can access the attributes within the component code with `this.attributename`.
+Within your component, you can access the attribute value `this.attributename`.
+
