@@ -1,7 +1,7 @@
 So you want to make a component?
 That's great, we want to work with you! In this guide you'll learn  what components are, how they are built, how to make your own and finally how to submit your finished component to Appmaker.
 
-## Part 1 - What is a Component
+##1 - What is a Component
 
 Components are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of components -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
@@ -11,9 +11,9 @@ Components can broadcast and listen on colored channels. A component can have an
 ### An example
 In  this example, the Button component broadcasts a "Click" message when  clicked or tapped, and the Counter listens to it with it's CountUp method, increasing the counter.
 
-LINK LINK LINK
+[ Remix link to an app with a button and counter ]
 
-###How are Components Built?
+##2 - How are Components Built?
 Components are built with HTML, CSS & Javascript using a framework called 
 [Polymer](http://www.polymer-project.org/polymer.html).
 
@@ -162,7 +162,7 @@ Here are the editable properties for the Counter
 
 Within your component, you can access the attribute value `this.attributename`.
 
-#Part 2 - Creating your own Component
+#3 - Creating your own Component
 We built component-template to get you started. You'll be running a component from your local machine that you can add to Appmaker. Here's how.
 
 Follow the [component-template directions](https://github.com/mozilla-appmaker/component-template/blob/master/README.md).
@@ -171,7 +171,7 @@ Once you have the component running locally, component-template will provide you
 
 You can publish apps with your own components, but if someone remixes your app, what happens with your component?
 
-##Part 3 - Submitting your component to Appmaker
+#4 - Submitting your component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
 
 1. Publish the component somewhere on github
