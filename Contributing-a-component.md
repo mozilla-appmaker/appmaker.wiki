@@ -1,7 +1,14 @@
 So you want to make a component?
 That's great, we want to work with you! In this guide you'll learn  what components are, how they are built, how to make your own and finally how to submit your finished component to Appmaker.
 
-##1 - What is a Component
+#Index
+
+1. What is a Component?
+2. How are Components built?
+3. Creating your own Component
+4. Submitting your Component
+
+#1 - What is a Component
 
 Components are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of components -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
