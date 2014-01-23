@@ -152,7 +152,7 @@ Within your component, you can access the attribute value `this.attributename`.
 
 ###Styling a Component
 
-Components take up the full width of the an app and stack vertically, so keep that in mind when designing your components.
+Components take up the full width of an app and stack vertically, so keep that in mind when designing your components.
 
 Styles for a component are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
 
