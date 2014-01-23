@@ -156,13 +156,20 @@ Here are the editable properties for the Counter
 Within your component, you can access the attribute value `this.attributename`.
 
 #3 - Creating your own Component
-To help you create your first component, we built the **component-template** tool. It will help you create your first component and run it locally in your environment.
+
+###Option 1 - Use the component-template tool
+
+To help you create your first component, we built the **component-template** tool. It will help you create your first component and run it locally in your environment while you're working on it.
 
 Follow the [component-template instructions](https://github.com/mozilla-appmaker/component-template/blob/master/README.md) to get started.
 
-Once you have the component running locally, component-template will provide you with a local URL pointing to that component. Copy that URL and add the component to Appmaker in the "username" dropdown. The component should now appear in the left-hand side tray. You can now edit the component and the changes will be immediately reflected in Appmaker. You don't have to run the Appmaker app locally to do this!
+Once you have the component running locally, the component-template tool will provide you with a local URL pointing to that component. Use the **Add Component** feature in the "username" dropdown in Appmaker to add it to the list of components. The component should appear in the left-hand side tray. When you change the component files changes will be immediately reflected in Appmaker.
 
-You can publish apps with your own components.
+This component will only work inside Appmaker as long as the local server is running it, so eventually you'll want to host the component on github pages, and add the version to Appmaker in the same fashion. The **README.md** file generated when you create your component with the component-template tool will help you do that.
+
+###Option 2 - Add a github pages hosted component
+
+The second option is to host your component on github pages, and then use that URL to add the component within Appmaker.
 
 #4 - Submitting your Component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
