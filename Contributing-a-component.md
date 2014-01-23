@@ -67,7 +67,7 @@ A component can have any number of broadcast methods (or none). Here's the Count
 
 * "label" - The name that shows up in the broadcast menu in the Appmaker designer.
 * "description" - Describes this broadcast method in the Appmaker designer.
-* "default" - If set, this broadcast method is turned on by default in the Appmaker designer and set to the channel color specified. The options are:
+* "default" - If set to `true`, this broadcast method is turned on by default in the Appmaker designer to channel blue. You can also set the color explicitly. The options are:
  * blue
  * purple
  * pink
