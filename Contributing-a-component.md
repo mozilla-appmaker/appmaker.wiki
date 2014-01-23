@@ -164,7 +164,7 @@ Once you have the component running locally, component-template will provide you
 
 You can publish apps with your own components, but if someone remixes your app, what happens with your component?
 
-#4 - Submitting your component to Appmaker
+#4 - Submitting your Component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
 
 1. Publish the component somewhere on github
