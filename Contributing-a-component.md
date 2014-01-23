@@ -69,9 +69,9 @@ A component can have any number of broadcast methods (or none). Here's the Count
  * yellow
  * green
 
-**Calling the broadcast**
+**Calling the broadcast method**
 
-To use the `count` broadcast in the component code, you have to call the built-in broadcast message 
+To use the `count` broadcast in the component code, you have to call the built-in broadcast method, like this...
 
 ```
 this.broadcast("count", this.count);
@@ -80,25 +80,24 @@ this.broadcast("count", this.count);
 The second parameter (this.count) can be used to broadcast any type of data, like strings, numbers, arrays or JSON objects.
 
 ### Listeners
-Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the CountUp listener for the Counter component.
+Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the countUp listener for the Counter component.
 
 ```
 "listeners": {
   "countUp": {
     "description": "Increment the total by the increment value",
     "label": "Count Up",
-    "default": true
+    "default": "blue"
   }
 }
 ```
 
-This exposes the CountUp listner in the designer UI, and when enabled, will fire the countUp function in the component, here...
+When the countUp listener is turned and receives a signal on the color it's listening on, it triggers the corresponding function inside the component...
 
 ```
 countUp: function() {
   this.value = Number(this.value) + Number(this.increment, 10);
 }
-
 ```
 
 This causes the count in the counter to increase by the increment. This example doesn't make use of the incoming value, but we have access to the broadcast data if we do this.
