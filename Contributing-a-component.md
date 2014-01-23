@@ -35,61 +35,46 @@ Check out the [Counter Component repo](https://github.com/mozilla-appmaker/compo
 This convention holds true for all components, although you can link external CSS files to your component as well.
 
 ### Component Name
-The component name must include a `ceci-` prefix and is set in two places.
+The component name must include a `ceci-` prefix and is set in two places, where it must match.
 
-**The component tag**
+1. The component tag - `<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value>`
+2. The Polymer definition - `Polymer("ceci-counter", { …`
 
-``
-<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value>
-``
+There is also a name `ceci-definition`, but this is used for localization, and doesn't have to match the previous two names. You can ignore it for now.
 
-**The Polymer definition**
-
-``
-Polymer("ceci-counter", {
-``
-
-The name also appears in the `ceci-definition`, but this is used for the localization, and doesn't have to match the previous two names.
-
-**The ceci-definition**
-
-``
-<script type="text/json" id="ceci-definition">
-{
-"name": "Counter",
-``
+* The ceci-definition* `<script type="text/json" id="ceci-definition"> { "name": "Counter", …`
 
 
 ### Broadcasts
-A component can have no or many broadcast methods. Here's Counter component's `count` broadcast. It sends out the value of the current. Defining a broadcast method this way exposes it in the UI inside of the Appmaker designer. Component authors can turn on the `count` broadcast by assigning it a channel color.
+A component can have any number of broadcast methods (or none). Here's the Counter component's `count` broadcast. It sends out the value of the current count. Defining a broadcast method this way exposes it in the UI of the Appmaker designer. Component authors can turn on the `count` broadcast by assigning it a channel color.
 
 ```
 "broadcasts": {
   "count": {
     "label": "Count",
     "description": "Occurs when counter increases or decreases.",
-    "default": true
+    "default": "blue"
   }
 }
 ```
 
-* "label" - The name that shows up in the broadcast menu.
-* "description" - Describes this broadcast.
-* "default" - If set to true, this broadcast is enabled by default in the Appmaker designer.
+* "label" - The name that shows up in the broadcast menu in the Appmaker designer.
+* "description" - Describes this broadcast method in the Appmaker designer.
+* "default" - If set, this makes the broadcast method turned on by default, and sets the channel of the color, the options are:
+  * blue
+  * pink
+  * red
+  * orange
+  * purple
+  * yellow
+  * green
 
-To use the `count` broadcast, you have to call it inside of the code of the component like this.
+**Calling the broadcast**
+
+To use the `count` broadcast in the component code, you have to call the built-in broadcast message 
 
 ```
-some actual code that fires it!
-```
-
-So for example, when the counter counts up in the `countUp` method, it calls this broadcast. 
-
-```
-countUp: function() {
-  this.value = Number(this.value) + Number(this.increment, 10);
-  add some code here to broadcast 'count' luke
-}
+this.broadcast("count", this.count);
 ```
 
 ### Listeners
