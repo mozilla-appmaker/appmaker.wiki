@@ -108,11 +108,10 @@ countUp: function(countby) {
 }
 ```
 
-###Component Styling
-Components take up 100% of the phone and stack vertically.
-It's for mobile, so if you have UI controls, make them big enough to tap on a small screen etc.
-Styles for a component are in the  
-[component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
+###Styling a Component
+Components take up the full width of the an app and stack vertically, so keep that in mind when designing your components.
+
+Styles for a component are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
 
 The **:host** prefix inside the stylesheet scopes the rule to the component, include it in front of all of your rules.
 
