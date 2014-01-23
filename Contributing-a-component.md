@@ -100,7 +100,7 @@ Listeners are methods that wait for an incoming broadcast on a specific colored 
 }
 ```
 
-When the countUp listener is turned and receives a signal on the color it's listening on, it triggers the corresponding function inside the component. This causes the counter to count up by it's increment.
+When the countUp listener is turned on and receives a signal on the color it's listening on, it triggers the corresponding function inside the component. This causes the counter to count up by it's increment.
 
 ```
 countUp: function() {
