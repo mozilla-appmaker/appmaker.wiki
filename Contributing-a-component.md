@@ -20,15 +20,19 @@ In  this example, the Button component broadcasts a "Click" message when  clicke
 
 [ Remix link to an app with a button and counter ]
 
-##2 - How are Components Built?
+#2 - How are Components Built?
 Components are built with HTML, CSS & Javascript using a framework called 
 [Polymer](http://www.polymer-project.org/polymer.html).
 
-Let's look at the Counter component to get started.
-[Counter Component Repo](https://github.com/mozilla-appmaker/component-counter)
+###Say hello to the Counter
+Let's look at the Counter component to get started. It counts up or down when it receives a signal and keeps track of the count.
 
-The bulk of the functionality is in the component.html file
-[component.html](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
+Check out the [Counter Component repo](https://github.com/mozilla-appmaker/component-counter)
+
+* The **HTML & Javascript** live in [component.html](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
+* The **CSS** styles live in [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
+
+This convention holds true for all components, although you can link external CSS files to your component as well.
 
 ### Component Name
 The component name must include a `ceci-` prefix and is set in two places.
