@@ -150,6 +150,22 @@ Here are the editable properties for the Counter
 
 Within your component, you can access the attribute value `this.attributename`.
 
+**Attributes as Listeners**
+
+You can also make your attributes into listeners automatically to change their value. Here we'll make an attribute called **label** into a listener and enable the listener by default, and set it to channel color "red".
+
+`
+"attributes": {
+  "label": {
+    "label": "The Button Label",
+    "description": "Text shown on the button.",
+    "editable": "text",
+    "defaultListener" : "red",
+    "listener": true
+  },
+}
+`
+
 ###Styling a Component
 
 Components take up the full width of an app and stack vertically, so keep that in mind when designing your components.
