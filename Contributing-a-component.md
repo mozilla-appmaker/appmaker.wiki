@@ -27,7 +27,7 @@ Components are built with HTML, CSS & Javascript using a framework called
 ###Introducing the Counter component
 Let's look at the Counter component to get started. It counts up or down when it receives a signal and keeps track of the count.
 
-Check out the [Counter Component repo](https://github.com/mozilla-appmaker/component-counter)
+Check out the [Counter Component repo](https://github.com/mozilla-appmaker/component-counter).
 
 * The **HTML & Javascript** live in [component.html](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
 * The **CSS** styles live in [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
@@ -61,13 +61,13 @@ A component can have any number of broadcast methods (or none). Here's the Count
 * "label" - The name that shows up in the broadcast menu in the Appmaker designer.
 * "description" - Describes this broadcast method in the Appmaker designer.
 * "default" - If set, this makes the broadcast method turned on by default, and sets the channel of the color, the options are:
-  * blue
-  * pink
-  * red
-  * orange
-  * purple
-  * yellow
-  * green
+ * blue
+ * pink
+ * red
+ * orange
+ * purple
+ * yellow
+ * green
 
 **Calling the broadcast**
 
