@@ -156,12 +156,23 @@ Components take up the full width of the an app and stack vertically, so keep th
 
 Styles for a component are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
 
-The **:host** prefix inside the stylesheet scopes the rule to the component, include it in front of all of your rules.
+The **:host** prefix inside the stylesheet directly references the component and scopes nested selectors as well so include it in front of all of your rules.
 
 ```
 :host {
+  display: block;
   width: 100%;
   height: 50px;
+}
+
+:host .counter {
+  line-height: 3.8rem;
+  text-align: center;
+  font-size: 1.6rem;
+  font-family: "FiraSans", sans-serif;
+  padding: .5rem 0rem;
+  background: #0Da;
+  color: #666;
 }
 ```
 
