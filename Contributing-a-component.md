@@ -36,11 +36,11 @@ This convention holds true for all components, although you can link external CS
 
 ###Component Index
 
-1. [Component Name](Contributing-a-component#1---component-name)
-2. [Broadcast Methods](Contributing-a-component#2---broadcast-methods)
-3. [Listener Methods](Contributing-a-component#3---listener-methods)
-4. [Editable Attributes](Contributing-a-component#4---editable-attributes)
-5. [Styling a Component](Contributing-a-component#4---styling-a-component)
+1. [Component Name](Contributing-a-component#component-name)
+2. [Broadcast Methods](Contributing-a-component#broadcast-methods)
+3. [Listener Methods](Contributing-a-component#listener-methods)
+4. [Editable Attributes](Contributing-a-component#editable-attributes)
+5. [Styling a Component](Contributing-a-component#styling-a-component)
 
 ### Component Name
 The component name must include a `ceci-` prefix and is set in two places, where it must match.
