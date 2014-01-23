@@ -60,24 +60,24 @@ A component can have any number of broadcast methods (or none). Here's the Count
 
 * "label" - The name that shows up in the broadcast menu in the Appmaker designer.
 * "description" - Describes this broadcast method in the Appmaker designer.
-* "default" - If set, this makes the broadcast method turned on by default, and sets the channel of the color, the options are:
+* "default" - If set, this broadcast method is turned on by default in the Appmaker designer and set to the channel color specified. The options are:
  * blue
+ * purple
  * pink
  * red
  * orange
- * purple
  * yellow
  * green
 
 **Calling the broadcast method**
 
-To use the `count` broadcast in the component code, you have to call the built-in broadcast method, like this...
+To use the `count` broadcast in the component code, you have to call the component's built-in broadcast method, like this...
 
 ```
-this.broadcast("count", this.count);
+this.broadcast("count", this.currentCount);
 ```
 
-The second parameter (this.count) can be used to broadcast any type of data, like strings, numbers, arrays or JSON objects.
+The second parameter (this.currentCount) in the `broadcast` method can be used to broadcast any type of data: strings, numbers, arrays or JSON objects.
 
 ### Listeners
 Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the countUp listener for the Counter component.
