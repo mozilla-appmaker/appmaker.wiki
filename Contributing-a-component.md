@@ -24,7 +24,7 @@ In  this example, the Button component broadcasts a "Click" message when  clicke
 Components are built with HTML, CSS & Javascript using a framework called 
 [Polymer](http://www.polymer-project.org/polymer.html).
 
-###Say hello to the Counter
+###Introducing the Counter component
 Let's look at the Counter component to get started. It counts up or down when it receives a signal and keeps track of the count.
 
 Check out the [Counter Component repo](https://github.com/mozilla-appmaker/component-counter)
@@ -42,7 +42,7 @@ The component name must include a `ceci-` prefix and is set in two places, where
 
 There is also a name `ceci-definition`, but this is used for localization, and doesn't have to match the previous two names. You can ignore it for now.
 
-* The ceci-definition* `<script type="text/json" id="ceci-definition"> { "name": "Counter", …`
+*The ceci-definition* `<script type="text/json" id="ceci-definition"> { "name": "Counter", …`
 
 
 ### Broadcasts
@@ -76,6 +76,8 @@ To use the `count` broadcast in the component code, you have to call the built-i
 ```
 this.broadcast("count", this.count);
 ```
+
+The second parameter (this.count) can be used to broadcast any type of data, like strings, numbers, arrays or JSON objects.
 
 ### Listeners
 Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the CountUp listener for the Counter component.
