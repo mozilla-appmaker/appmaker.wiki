@@ -92,7 +92,7 @@ Listeners are methods that wait for an incoming broadcast on a specific colored 
 }
 ```
 
-When the countUp listener is turned and receives a signal on the color it's listening on, it triggers the corresponding function inside the component...
+When the countUp listener is turned and receives a signal on the color it's listening on, it triggers the corresponding function inside the component. This causes the counter to count up by it's increment.
 
 ```
 countUp: function() {
@@ -100,14 +100,11 @@ countUp: function() {
 }
 ```
 
-This causes the count in the counter to increase by the increment. This example doesn't make use of the incoming value, but we have access to the broadcast data if we do this.
+To make use of the value that is sent in the broadcast, we can use a variable inside of the listener function, in this case 'countby'. If we receive a number on the channel we're listening on, we can use that value to increment the counter, like this...
 
 ```
-countUp: function(broadcast) {
-  this.value = Number(this.value) + Number(this.increment, 10);
-  broadcast.name...
-  broadcast.value...
-
+countUp: function(countby) {
+  this.value = Number(this.value) + Number(countby, 10);
 }
 ```
 
