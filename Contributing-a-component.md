@@ -160,9 +160,9 @@ To help you create your first component, we built the **component-template** too
 
 Follow the [component-template instructions](https://github.com/mozilla-appmaker/component-template/blob/master/README.md) to get started.
 
-Once you have the component running locally, component-template will provide you with a local URL pointing to that component. Copy that URL and add the component to Appmaker in the "username" dropdown. The component should now appear in the left-hand side tray. You can now edit the component and the changes will be immediately reflected in Appmaker. You don't have to run the Appmaker app locally to do this! Booyakasha.
+Once you have the component running locally, component-template will provide you with a local URL pointing to that component. Copy that URL and add the component to Appmaker in the "username" dropdown. The component should now appear in the left-hand side tray. You can now edit the component and the changes will be immediately reflected in Appmaker. You don't have to run the Appmaker app locally to do this!
 
-You can publish apps with your own components, but if someone remixes your app, what happens with your component?
+You can publish apps with your own components.
 
 #4 - Submitting your Component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
