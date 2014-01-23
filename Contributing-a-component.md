@@ -160,9 +160,9 @@ Here are the editable properties for the Counter
 Within your component, you can access the attribute value `this.attributename`.
 
 #3 - Creating your own Component
-We built component-template to get you started. You'll be running a component from your local machine that you can add to Appmaker. Here's how.
+To help you create your first component, we built the **component-template** tool. It will help you create your first component and run it locally in your environment.
 
-Follow the [component-template directions](https://github.com/mozilla-appmaker/component-template/blob/master/README.md).
+Follow the [component-template instructions](https://github.com/mozilla-appmaker/component-template/blob/master/README.md) to get started.
 
 Once you have the component running locally, component-template will provide you with a local URL pointing to that component. Copy that URL and add the component to Appmaker in the "username" dropdown. The component should now appear in the left-hand side tray. You can now edit the component and the changes will be immediately reflected in Appmaker. You don't have to run the Appmaker app locally to do this! Booyakasha.
 
