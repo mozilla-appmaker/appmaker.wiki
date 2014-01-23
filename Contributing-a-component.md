@@ -171,23 +171,11 @@ This component will only work inside Appmaker as long as the local server is run
 
 You can also add a Component to Appmaker if it is hosted on GitHub pages. To do so...
  
-1. Go to github and create a repo (e.g. 'component-test') -- do _not_ initialize it (don't check the checkbox)
-2. Note the URL (it will be of the form: git@github.com:username/junk.git)
+1. Create a component and host it on GitHub
+2. Make sure the component lives on a branch called gh-pages
+3. Get the URL of that component on branch gh-pages and add it to Appmaker 
 
-**Then, run the following steps:**
- 
-```
-git init
-git add .
-git commit -m "first commit"
-git checkout -b gh-pages
-git branch -d master
-git remote add origin git@github.com:username/junk.git
-git push -u origin gh-pages
-```
-* You should be able to test that your component is being served by going to `http://username.github.io/junk/component.css`
-
-Once the component is hosted, you can add a component by provding the URL to the component.html file, like this... `http://username.github.io/junk/component.html`
+-- needs to finish / expand on this part --
 
 #4 - Submitting your Component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
