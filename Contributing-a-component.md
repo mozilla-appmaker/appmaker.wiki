@@ -58,10 +58,9 @@ A component can have any number of broadcast methods (or none). Here's the Count
 
 ```
 "broadcasts": {
-  "count": {
-    "label": "Count",
-    "description": "Occurs when counter increases or decreases.",
-    "default": "blue"
+  "currentCount": {
+    "label": "Current Count",
+    "description": "Broadcasts the current count."
   }
 }
 ```
@@ -82,7 +81,8 @@ A component can have any number of broadcast methods (or none). Here's the Count
 To use the `count` broadcast in the component code, you have to call the component's built-in broadcast method, like this...
 
 ```
-this.broadcast("count", this.currentCount);
+this.broadcast("currentCount", this.value);
+
 ```
 
 The second parameter (this.currentCount) in the `broadcast` method can be used to broadcast any type of data: strings, numbers, arrays or JSON objects.
@@ -93,9 +93,9 @@ Listeners are methods that wait for an incoming broadcast on a specific colored 
 ```
 "listeners": {
   "countUp": {
-    "description": "Increment the total by the increment value",
+    "description": "Increment the current count by the increment value",
     "label": "Count Up",
-    "default": "blue"
+    "default" : true
   }
 }
 ```
