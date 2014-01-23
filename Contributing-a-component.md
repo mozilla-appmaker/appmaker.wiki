@@ -4,9 +4,9 @@ That's great, we want to work with you! In this guide you'll learn  what compone
 #Index
 
 1. [What is a Component?](Contributing-a-component#1---what-is-a-component)
-2. [How are Components Built?](https://github.com/mozilla-appmaker/appmaker/wiki/Contributing-a-component#2---how-are-components-built)
-3. [Creating your own Component](https://github.com/mozilla-appmaker/appmaker/wiki/Contributing-a-component#3---creating-your-own-component)
-4. [Submitting your Component to Appmaker](https://github.com/mozilla-appmaker/appmaker/wiki/Contributing-a-component#4---submitting-your-component-to-appmaker)
+2. [How are Components Built?](Contributing-a-component#2---how-are-components-built)
+3. [Creating your own Component](Contributing-a-component#3---creating-your-own-component)
+4. [Submitting your Component to Appmaker](Contributing-a-component#4---submitting-your-component-to-appmaker)
 
 #1 - What is a Component
 
@@ -34,6 +34,14 @@ Check out the [Counter Component repo](https://github.com/mozilla-appmaker/compo
 
 This convention holds true for all components, although you can link external CSS files to your component as well.
 
+###Component Index
+
+1. [Component Name](Contributing-a-component#1---component-name)
+2. [Broadcast Methods](Contributing-a-component#2---broadcast-methods)
+3. [Listener Methods](Contributing-a-component#3---listener-methods)
+4. [Editable Attributes](Contributing-a-component#4---editable-attributes)
+5. [Styling a Component](Contributing-a-component#4---styling-a-component)
+
 ### Component Name
 The component name must include a `ceci-` prefix and is set in two places, where it must match.
 
@@ -45,7 +53,7 @@ There is also a name in the `ceci-definition` of the component, but this is used
 * The ceci-definition - `<script type="text/json" id="ceci-definition"> { "name": "Counter", …`
 
 
-### Broadcasts
+### Broadcast Methods
 A component can have any number of broadcast methods (or none). Here's the Counter component's `count` broadcast. It sends out the value of the current count. Defining a broadcast method this way exposes it in the UI of the Appmaker designer. Component authors can turn on the `count` broadcast by assigning it a channel color.
 
 ```
@@ -79,7 +87,7 @@ this.broadcast("count", this.currentCount);
 
 The second parameter (this.currentCount) in the `broadcast` method can be used to broadcast any type of data: strings, numbers, arrays or JSON objects.
 
-### Listeners
+### Listener Methods
 Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the countUp listener for the Counter component.
 
 ```
@@ -108,21 +116,8 @@ countUp: function(countby) {
 }
 ```
 
-###Styling a Component
-Components take up the full width of the an app and stack vertically, so keep that in mind when designing your components.
-
-Styles for a component are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
-
-The **:host** prefix inside the stylesheet scopes the rule to the component, include it in front of all of your rules.
-
-```
-:host {
-  width: 100%;
-  height: 50px;
-}
-```
-
 ###Editable Attributes
+
 Components have editable attributes. The Appmaker designer exposes these attributes in the right-hand column when a component is selected and let the app author modify them.
 
 Here are the editable properties for the Counter
@@ -154,6 +149,21 @@ Here are the editable properties for the Counter
 * "colorpicker" - shows a colorpicker 
 
 Within your component, you can access the attribute value `this.attributename`.
+
+###Styling a Component
+
+Components take up the full width of the an app and stack vertically, so keep that in mind when designing your components.
+
+Styles for a component are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
+
+The **:host** prefix inside the stylesheet scopes the rule to the component, include it in front of all of your rules.
+
+```
+:host {
+  width: 100%;
+  height: 50px;
+}
+```
 
 #3 - Creating your own Component
 
