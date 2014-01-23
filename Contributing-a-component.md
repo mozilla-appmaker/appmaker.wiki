@@ -165,22 +165,21 @@ Follow the [component-template instructions](https://github.com/mozilla-appmaker
 
 Once you have the component running locally, the component-template tool will provide you with a local URL pointing to that component. Use the **Add Component** feature in the "username" dropdown in Appmaker to add it to the list of components. The component should appear in the left-hand side tray. When you change the component files changes will be immediately reflected in Appmaker.
 
-This component will only work inside Appmaker as long as the local server is running it, so eventually you'll want to host the component on github pages, and add the version to Appmaker in the same fashion. The **README.md** file generated when you create your component with the component-template tool will help you do that.
+This component will only work inside Appmaker as long as the local server is running it, so eventually you'll want to host the component on [GitHub Pages](http://pages.github.com/), and add the version to Appmaker in the same fashion. The **README.md** file generated when you create your component with the component-template tool will help you do that.
 
 ###Option 2 - Add a Component from GitHub pages
 
-You can also add a Component to Appmaker if it is hosted on GitHub pages. To do so...
+You can also add a Component to Appmaker if it is hosted on [GitHub Pages](http://pages.github.com/). To do so...
  
 1. Create a component and host it on GitHub
 2. Make sure the component lives on a branch called gh-pages
-3. Get the URL of that component on branch gh-pages and add it to Appmaker 
-
--- needs to finish / expand on this part --
+3. In Appmaker, find the **Add Component** feature in your account dropdown
+4. Add the URL of the component on branch gh-pages
 
 #4 - Submitting your Component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
 
-1. Publish the component somewhere on github
+1. Publish the component somewhere on GitHub
 2. Let us know on IRC (irc.mozilla.org) on #appmaker or on Twitter @MozillaAppmaker
 3. We'll review your component and add it to Appmaker
 
