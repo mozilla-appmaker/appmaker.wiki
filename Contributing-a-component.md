@@ -3,7 +3,7 @@ That's great, we want to work with you! In this guide you'll learn  what compone
 
 #Index
 
-1. [What is a Component?](#1---what-is-a-component)
+1. [What is a Component?](/#1---what-is-a-component)
 2. [How are Components Built?](https://github.com/mozilla-appmaker/appmaker/wiki/Contributing-a-component#2---how-are-components-built)
 3. [Creating your own Component](https://github.com/mozilla-appmaker/appmaker/wiki/Contributing-a-component#3---creating-your-own-component)
 4. [Submitting your Component to Appmaker](https://github.com/mozilla-appmaker/appmaker/wiki/Contributing-a-component#4---submitting-your-component-to-appmaker)
