@@ -194,24 +194,26 @@ The **:host** prefix inside the stylesheet directly references the component and
 
 #3 - Creating your own Component
 
-###Option 1 - Use the component-template tool
+###Option 1 - Use the start-here component template tool
 
-To help you create your first component, we built the **component-template** tool. It will help you create your first component and run it locally in your environment while you're working on it.
+To help you create your first component, we've provided the [start here repo](https://github.com/mozilla-appmaker/start-here/). It will help you create your first component and run it locally in your environment while you're working on it.
 
-Follow the [component-template instructions](https://github.com/mozilla-appmaker/component-template/blob/master/README.md) to get started.
+Follow the  instructions in README.md to get started.
 
-Once you have the component running locally, the component-template tool will provide you with a local URL pointing to that component. Use the **Add Component** feature in the "username" dropdown in Appmaker to add it to the list of components. The component should appear in the left-hand side tray. When you change the component files changes will be immediately reflected in Appmaker.
+Once you have the component running locally, you can add it to Appmaker. Any changes you make to the local component files will immediately take effect in the designer.
 
-This component will only work inside Appmaker as long as the local server is running it, so eventually you'll want to host the component on [GitHub Pages](http://pages.github.com/), and add the version to Appmaker in the same fashion. The **README.md** file generated when you create your component with the component-template tool will help you do that.
+**Caution:** This component will only work inside Appmaker as long as the local server is running it, so eventually you'll want to host the component on [GitHub Pages](http://pages.github.com/) and add it to Appmaker from there. This process is described next...
 
 ###Option 2 - Add a Component from GitHub pages
 
 You can also add a Component to Appmaker if it is hosted on [GitHub Pages](http://pages.github.com/). To do so...
  
-1. Create a component and host it on GitHub
-2. Make sure the component lives on a branch called gh-pages
-3. In Appmaker, find the **Add Component** feature in your account dropdown
-4. Add the URL of the component on branch gh-pages
+1. Create a component and host it on GitHub.
+2. Make sure the component lives on a branch called gh-pages.
+3. In Appmaker, find the **Add Component** feature in user account dropdown (top right of the editor).
+4. Add the URL of the component on branch gh-pages.
+
+**Caution Again:** While users can install an app with your custom components, your components will not load for other Appmaker authors when they're remixing your app.
 
 #4 - Submitting your Component to Appmaker
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
