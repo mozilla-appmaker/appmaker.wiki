@@ -34,7 +34,7 @@ Check out the [Counter Component repo](https://github.com/mozilla-appmaker/compo
 
 This convention holds true for all components, although you can link external CSS files to your component as well.
 
-###Component Index
+###Parts of a Component
 
 1. [Component Name](Contributing-a-component#wiki-component-name)
 2. [Broadcast Methods](Contributing-a-component#wiki-broadcast-methods)
