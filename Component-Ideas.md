@@ -56,3 +56,7 @@ Scratchpad of component ideas:
 * shake
 * steer
 * Upside down
+
+### Logic & Numbers
+* Random number
+* Greater than / Less than / Equal to
