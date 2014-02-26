@@ -217,7 +217,7 @@ You can also add a Component to Appmaker if it is hosted on [GitHub Pages](http:
 Did you make an awesome component that you think everyone should be able to use? Great, here's what you do...
 
 1. Publish the component somewhere on GitHub.
-2. Add an issue to the [Appmaker Issues List](https://github.com/mozilla-appmaker/appmaker/issues) with link to the repo, a description of the component and tag the issue with the **Proposed Component** label.
+2. Add an issue to the [Appmaker Issues List](https://github.com/mozilla-appmaker/appmaker/issues) with link to the repo and a description of the component.
 3. We'll review your component and add it to Appmaker.
 
 Components should also have unit tests and be localized, and we'll provide guides for that in the near future.
