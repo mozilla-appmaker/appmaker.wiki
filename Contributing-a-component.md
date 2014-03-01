@@ -22,7 +22,7 @@ In  this example, the Button component broadcasts a "Click" message when clicked
 
 #2 - How are Components Built?
 Components are built with HTML, CSS & Javascript using a framework called 
-[Polymer](http://www.polymer-project.org/polymer.html).
+[Polymer](http://www.polymer-project.org/).
 
 ###Introducing the Counter component
 Let's look at the Counter component to get started. It counts up or down when it receives a signal and keeps track of the count.
