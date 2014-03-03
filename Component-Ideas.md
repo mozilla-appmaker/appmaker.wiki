@@ -1,5 +1,11 @@
 Scratchpad of component ideas:
 
+### Payments & Transactions
+* Bitcoin
+* PagSeguro
+* Stripe
+
+
 ### Graphics & Visualization
 * Wolfram Language answerer or data visualizer http://blog.wolfram.com/2014/02/24/starting-to-demo-the-wolfram-language/
 
