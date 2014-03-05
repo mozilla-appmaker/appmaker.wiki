@@ -3,7 +3,7 @@ Welcome, we're so happy you're here and ready to make your first component! This
 Buckle your hats, and let's get started...
 
 ###1. Get a component running locally
-First things first, let's get your first component running locally. This will allow you to edit the component on your local machine and preview it in Appmaker. You don't even need to run Appmaker locally.
+First things first, let's get your first component running locally. This will allow you to edit the component on your local machine and preview it in Appmaker. You won't even need to run Appmaker locally to work on your component.
 
 This component you'll make is a clone of the current ***Counter*** component.
 
