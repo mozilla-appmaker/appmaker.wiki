@@ -28,5 +28,5 @@ We've got a list of fun tasks for you to complete to get comfortable hacking a c
 ###5. You're a hero!
 Now you can help us create awesome components to realize awesome apps. Check out this list and sign up for what you'd like to help with...
 
-**[→ Most Wanted Components](add link yo)**
+**[→ Most Wanted Components](https://github.com/mozilla-appmaker/appmaker/issues?milestone=18&state=open)**
 
