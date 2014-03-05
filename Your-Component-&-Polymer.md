@@ -50,7 +50,7 @@ incrementChanged: function(oldValue, newValue) {
 }
 ```
 
-#### Data Binding
+### Data Binding
 
 Polymer allows you bind special template variables in of your element's markup to it's attributes, properties and methods. The counter component uses this data binding to display the __value__ attribute and the __displayUnit__ property, like this...
 
