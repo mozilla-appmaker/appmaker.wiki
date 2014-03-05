@@ -3,12 +3,12 @@ Appmaker components are built with the help of a framework called [Polymer](http
 ###Cool Polymer Stuff
 
 1. [Data Binding](Contributing-a-component#wiki-component-name)
-2. [Working with Attributes](Contributing-a-component#wiki-broadcast-methods)
+2. [Working with Attributes](Your-Component-%26-Polymer#working-with-attributes)
 3. [Event Binding](Contributing-a-component#wiki-listener-methods)
 4. [Polymer Events](Contributing-a-component#wiki-editable-attributes)
 5. [Component DOM Manipulation](Contributing-a-component#wiki-styling-a-component)
 
-### Attributes
+### Working with Attributes
 [Polymer Attribute Docs](http://www.polymer-project.org/docs/polymer/polymer.html#attributes)
 
 Polymer has some cool tricks for handling attributes. Let's take a look at the counter element.
