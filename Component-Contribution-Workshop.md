@@ -7,23 +7,23 @@ First things first, let's get your first component running locally. This will al
 
 This component you'll make is a clone of the current ***Counter*** component.
 
-[Get Started Here](https://github.com/mozilla-appmaker/start-here/).
+**[→ Let's get Started!](https://github.com/mozilla-appmaker/start-here/)**
 
 ###2. Learn how a Component is Built
 Here you'll learn about the different parts of a component, scan through it as you explore the code in your new local component.
 
-[Read all About it](https://github.com/mozilla-appmaker/appmaker/wiki/How-Components-are-Built).
+**[→ Teach me!](https://github.com/mozilla-appmaker/appmaker/wiki/How-Components-are-Built)**
 
 ###3. Learn about Polymer!
 
 Oh polymer *wipes tear* our glorious companion Framework. It lets you build custom HTML components, and we're using it to help make component authoring easier. You can read the [Polymer Docs](http://www.polymer-project.org/docs/start/everything.html) or just head on over to our guide to learn the bare necessities.
 
-[Polymer & Your Component](https://github.com/mozilla-appmaker/appmaker/wiki/Your-Component-&-Polymer).
+**[→Polymer & Your Component](https://github.com/mozilla-appmaker/appmaker/wiki/Your-Component-&-Polymer)**
 
 ###4. Upgrade your Component!
 We've got a list of fun tasks for you to complete to get comfortable hacking a component. We'll guide you through making some changes to the Counter and when you're done, you'll be so much smarter and have a way better component!
 
-[Yo dawg, I heard you liked to Count](https://github.com/mozilla-appmaker/appmaker/wiki/Upgrade-your-Component).
+**[→ Yo dawg, I heard you liked to Count](https://github.com/mozilla-appmaker/appmaker/wiki/Upgrade-your-Component)**
 
 
 
