@@ -197,7 +197,9 @@ Everything is prefixed with __ceci-counter__ which is the component's name found
 ```
 
 ##### Component Basics
+
 `"ceci-counter":` is the component's name, as it appears in the component tray.
+
 `"ceci-counter/description":` is the component description, as it appears in the component tray.
 
 
@@ -205,7 +207,9 @@ Everything is prefixed with __ceci-counter__ which is the component's name found
 You can localize an attributes default value, as well as the label and description used to modify it in the Appmaker designer (if the attribute is editable).
 
 `"ceci-counter/attribugtes/attributeName":` is the default value for an attribute.
+
 `"ceci-counter/attribugtes/attributeName/description":` is the description for the right-hand side property editor for this attribute. 
+
 `"ceci-counter/attribugtes/attributeName/label":` is the label for the right-hand side property editor for this attribute.
 
 ##### Non-attribute Content
