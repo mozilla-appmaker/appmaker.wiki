@@ -16,6 +16,7 @@ This convention holds true for all components, although you can link external CS
 3. [Listener Methods](Contributing-a-component#wiki-listener-methods)
 4. [Editable Attributes](Contributing-a-component#wiki-editable-attributes)
 5. [Styling a Component](Contributing-a-component#wiki-styling-a-component)
+6. [Localization](Contributing-a-component#wiki-localization)
 
 ### Component Name
 The component name must include a `ceci-` prefix and is set in two places, where it must match.
@@ -166,3 +167,9 @@ The **:host** prefix inside the stylesheet directly references the component and
   color: #666;
 }
 ```
+
+### Localization
+
+Appmaker components support localization, naprawde - bez kitu! You can provide translations for the component's content as well as the UI, things like the visible listener and broadast method names in the UI, and also the labels for the editable properties.
+
+
