@@ -9,7 +9,7 @@ We'll be looking at the Counter component from the (Start Here)[https://github.c
 
 This convention holds true for all components, although you can link external CSS files to your component as well.
 
-###Parts of a Component
+####Parts of a Component
 
 1. [Component Name](Contributing-a-component#wiki-component-name)
 2. [Broadcast Methods](Contributing-a-component#wiki-broadcast-methods)
