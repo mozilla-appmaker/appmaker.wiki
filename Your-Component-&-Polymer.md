@@ -101,7 +101,7 @@ this.$.shadowRoot.querySelector(".important")
 Polymer has some neat [lifecycle methods](http://www.polymer-project.org/docs/polymer/polymer.html#lifecyclemethods) that you'll probably want to make use of in your component.
 
 #### The Ready Method
-You'll probably make use of the __ready__ method. The counter sure does:
+You'll probably make use of the ready method. The counter sure does:
 
 ```
 ready: function() {
@@ -113,7 +113,7 @@ ready: function() {
 }
 ```
 
-The __ready__ method is a great place to initialize all your component's properties and attributes.
+The `ready` method is a great place to initialize all your component's properties and attributes.
 
 #### The attached Method
 The counter doesn't use this method, but we've found it to be more useful than the __ready__ method if you need to select or modify the element's DOM.
