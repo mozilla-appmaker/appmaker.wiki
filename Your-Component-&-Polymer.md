@@ -28,7 +28,7 @@ You can also use the classic
 this.getAttribute("increment")
 ```
 
-##Tracking changes
+####Tracking changes
 When an attribute changes, Polymer will automatically look for and fire an attributeChanged function with the corresponding name. Here's how the counter component handles changes to the __increment__ attribute.
 
 ```
