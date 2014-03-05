@@ -5,13 +5,12 @@ You can jump to the [full Polymer docs](http://www.polymer-project.org/docs/poly
 ####We'll take a look at...
 
 1. [Working with Attributes](Your-Component-%26-Polymer#working-with-attributes)
-2. [Data Binding](Contributing-a-component#wiki-component-name)
-3. [Event Binding](Contributing-a-component#wiki-listener-methods)
-4. [Polymer Events](Contributing-a-component#wiki-editable-attributes)
-5. [Component DOM Manipulation](Contributing-a-component#wiki-styling-a-component)
+2. [Data Binding](Your-Component-%26-Polymer#data-binding)
+2. [Web Events](Your-Component-%26-Polymer#web-events)
+3. [Selecting Nodes](Your-Component-%26-Polymer#selecting-nodes)
 
 ### Working with Attributes
-Polymer has some cool tricks for handling attributes. Let's take a look at the counter element.
+Polymer has some cool tricks for handling attributes. Our counter element has three attributes: __unit__, __increment__, and __value__.
 
 ```
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
@@ -19,15 +18,27 @@ Polymer has some cool tricks for handling attributes. Let's take a look at the c
 
 ####Getting or setting an attribute 
 
-The counter element has three attributes, and they're available inside of the element via javascript using this shorthand.
+To set an attribute value, we can include the default value directly in the element tag like this.
 
 ```
-this.attributeName
+<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value" value="5">
 ```
 
-You can also use the classic 
+We can also set it in the Polymer definition...
+
 ```
-this.getAttribute("increment")
+value : 0,
+```
+
+Or use the __this.attributeName__ shorthand inside of a method in our element.
+
+```
+this.value = 0;
+```
+
+We can also use the classic standby...
+```
+this.setAttribute("value","0")
 ```
 
 ####Tracking changes
@@ -39,12 +50,9 @@ incrementChanged: function(oldValue, newValue) {
 }
 ```
 
-Check out the full [Polymer Attribute Docs](http://www.polymer-project.org/docs/polymer/polymer.html#attributes)
-
 #### Data Binding
-[Polymer Data Binding Docs](http://www.polymer-project.org/docs/polymer/databinding.html)
 
-Polymer allows you bind special variables inside of your element's markup to it's attributes, properties and methods. The counter component uses this data binding to display the __value__ attribute and the __displayUnit__ property, like this...
+Polymer allows you bind special template variables in of your element's markup to it's attributes, properties and methods. The counter component uses this data binding to display the __value__ attribute and the __displayUnit__ property, like this...
 
 ```
 <div class="count-wrapper">
@@ -53,10 +61,10 @@ Polymer allows you bind special variables inside of your element's markup to it'
 </div>
 ```
 
-Check out the full [Polymer Data Binding Docs](http://www.polymer-project.org/docs/polymer/polymer.html#data-binding-and-custom-attributes)
+So when the count changes, the element will be automatically updated.
 
-###Events
-Polymer provides a shorthand for binding common events to methods inside an element as well. The following demonstrates using a click handler to fire off a method.
+### Web Events
+Polymer provides a shorthand for binding common events to methods inside an element as well. The following demonstrates using a click handler to fire off a method. Notice that you can use the data binding stuff from above to refer to methods as well!
 
 ```
 <button on-click="{{clickHandler}}" />
@@ -71,7 +79,7 @@ You can use this shorthand for all common web events like:
 * mouseenter
 * [And many more!](https://developer.mozilla.org/en-US/docs/Web/Reference/Events)
 
-###Component Dom
+###Selecting Nodes
 Polymer has some cool shorthand for selecting nodes with an __id__ attribute. You can select a node with __id="jumbo"__ using...
 
 ```
@@ -83,6 +91,7 @@ For other types of selectors, it's best to use the __shadowRoot__ combined with 
 ```
 this.$.shadowRoot.querySelector(".important")
 ```
+
 
 
 
