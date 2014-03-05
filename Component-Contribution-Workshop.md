@@ -25,5 +25,8 @@ We've got a list of fun tasks for you to complete to get comfortable hacking a c
 
 **[→ Yo dawg, I'm ready](https://github.com/mozilla-appmaker/appmaker/wiki/Upgrade-your-Component)**
 
+###.5 You're a hero!
+Now you can help us create awesome components to realize awesome apps. Check out this list and sign up for what you'd like to help with...
 
+**[→ Most Wanted Components](add link yo)**
 
