@@ -170,6 +170,26 @@ The **:host** prefix inside the stylesheet directly references the component and
 
 ### Localization
 
-Appmaker components support localization, naprawde - bez kitu! You can provide translations for the component's content as well as the UI, things like the visible listener and broadast method names in the UI, and also the labels for the editable properties.
+Appmaker components support localization, naprawde - bez kitu! You can provide translations for the component's visible in-app content as well as within the designer UI for things like listener and broadcast names and editable property labels.
 
+Localization files live in the the __locale__ folder inside each component repo. There, you'll find the loczliation files that correspond to speficic languages. Let's look at the component's __en-US.json__ file - this is the US English version of the component.
+
+```
+{
+  "ceci-counter": "Counter",
+  "ceci-counter/description": "Listens for a message and counts",
+  "ceci-counter/attributes/unit/label": "Unit",
+  "ceci-counter/attributes/unit/description": "Name for items which are being counted.",
+  "ceci-counter/attributes/increment/label": "Increment By",
+  "ceci-counter/attributes/increment/description": "Count up or down with this number."
+}
+```
+
+Everything is prefixed with __ceci-counter__ which is the component's name found in the polymer tag.
+
+```
+<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
+```
+
+`"ceci-counter": "Counter"` is the component's name, as it appears in the component tray.
 
