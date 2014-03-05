@@ -26,7 +26,7 @@ To set a default value, we can add it to the polymer element tag like this:
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value" value="5">
 ```
 
-You can also set a default value using the `ready` [lifecycle mthod](Your-Component-%26-Polymer#lifecycle-methods),
+You can also set a default value using the `ready` [lifecycle method](Your-Component-%26-Polymer#lifecycle-methods),
 
 We can also set an attribute value in the Polymer definition...
 ```
