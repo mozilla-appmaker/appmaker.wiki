@@ -20,10 +20,10 @@ Oh polymer *wipes tear* our glorious companion Framework. It lets you build cust
 
 [Polymer & Your Component](https://github.com/mozilla-appmaker/appmaker/wiki/Your-Component-&-Polymer).
 
-###4. Complete a Fun Assignment!
-We've got some fun changes for you to make to the Getting Started component, if you work your way through this, you'll be a superstar component author.
+###4. Upgrade your Component!
+We've got a list of fun tasks for you to complete to get comfortable hacking a component. We'll guide you through making some changes to the Counter and when you're done, you'll be so much smarter and have a way better component!
 
-[Fun Stuff](https://github.com/mozilla-appmaker/appmaker/wiki/How-Components-are-Built).
+[Yo dawg, I heard you liked to Count](https://github.com/mozilla-appmaker/appmaker/wiki/Upgrade-your-Component).
 
 
 
