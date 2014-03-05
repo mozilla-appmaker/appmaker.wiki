@@ -115,11 +115,11 @@ ready: function() {
 
 The __ready__ method is a great place to initialize all your component's properties and attributes.
 
-#### The enteredView Method
-The counter doesn't use this method, but we've found it to be more useful than the __ready__ method selecting or modifying the element's DOM.
+#### The attached Method
+The counter doesn't use this method, but we've found it to be more useful than the __ready__ method if you need to select or modify the element's DOM.
 
 ```
-enteredView : function(){
+attached : function(){
   this.$.shadowRoot.querySelector(".boing").style.display = "block";
 }
 ```
