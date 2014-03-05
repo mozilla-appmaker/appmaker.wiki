@@ -11,12 +11,12 @@ This convention holds true for all components, although you can link external CS
 
 ####Parts of a Component
 
-1. [Component Name](Contributing-a-component#wiki-component-name)
-2. [Broadcast Methods](Contributing-a-component#wiki-broadcast-methods)
-3. [Listener Methods](Contributing-a-component#wiki-listener-methods)
-4. [Editable Attributes](Contributing-a-component#wiki-editable-attributes)
-5. [Styling a Component](Contributing-a-component#wiki-styling-a-component)
-6. [Localization](Contributing-a-component#wiki-localization)
+1. [Component Name](How-components-are-built#wiki-component-name)
+2. [Broadcast Methods](How-components-are-built#wiki-broadcast-methods)
+3. [Listener Methods](How-components-are-built#wiki-listener-methods)
+4. [Editable Attributes](How-components-are-built#wiki-editable-attributes)
+5. [Styling a Component](How-components-are-built#wiki-styling-a-component)
+6. [Localization](How-components-are-built#wiki-localization)
 
 ### Component Name
 The component name must include a `ceci-` prefix and is set in two places, where it must match.
@@ -185,11 +185,38 @@ Localization files live in the the __locale__ folder inside each component repo.
 }
 ```
 
+To preview the French version of the designer and component, add the name of the localization file, to the URL like this `https://appmaker.mozillalabs.com/fr/designer`
+
+
+#### Let's break it down
+
 Everything is prefixed with __ceci-counter__ which is the component's name found in the polymer tag.
 
 ```
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
 ```
 
-`"ceci-counter": "Counter"` is the component's name, as it appears in the component tray.
+##### Component Basics
+`"ceci-counter":` is the component's name, as it appears in the component tray.
+`"ceci-counter/description":` is the component description, as it appears in the component tray.
 
+
+##### Attributes
+You can localize an attributes default value, as well as the label and description used to modify it in the Appmaker designer (if the attribute is editable).
+
+`"ceci-counter/attribugtes/attributeName":` is the default value for an attribute.
+`"ceci-counter/attribugtes/attributeName/description":` is the description for the right-hand side property editor for this attribute. 
+`"ceci-counter/attribugtes/attributeName/label":` is the label for the right-hand side property editor for this attribute.
+
+##### Non-attribute Content
+You can also localize other content displayed in your component - it doesn't have to be an attribute. To do so, you can define a variable, in this case __welcome__ like this:
+
+```
+"ceci-counter/welcome": "I'm English Content!"
+```
+
+To use it in the component, you'll have to set it like this:
+
+```
+this.$.welcome.innerHTML = this.getText("ceci-counter/welcome");
+```
