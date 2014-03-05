@@ -1,14 +1,11 @@
-Welcome! So, you'd like to create your own Appmaker component? That's awesome - this guide will walk you through that process. By the end, you should be comfortable enough to make your own component, and even show and help others do the same.
+Welcome, we're so happy you're here and ready to make your first component! This guide will walk you through that process and teach you everything you need to know. We've made some assumptions though - you're talented, attractive and familiar with HTML, CSS, Javascript and have a github account. Oh! We'll also be using [Polymer](http://www.polymer-project.org/) - but we'll teach you the most important parts as we go, so don't worry.
 
-This guide assumes you're pretty handy with web stuff and are familiar with Javascript, HTML & CSS, the building blocks for components. You'll also be using github, so buckle your hats!
-
-Let's get started, 
+Buckle your hats, and let's get started...
 
 ###1. Get a component running locally
-This will allow you to edit the component and preview it in Appmaker.
+First things first, let's get your first component running locally. This will allow you to edit the component on your local machine and preview it in Appmaker. You don't even need to run Appmaker locally.
 
-Follow the directions here:
-[Get a local Component Running](https://github.com/mozilla-appmaker/appmaker/wiki/Creating-your-own-Component).
+[Get Started Here](https://github.com/mozilla-appmaker/start-here/).
 
 ###2. Learn how a Component is Built
 Here you'll learn about the different parts of a component, scan through it as you explore the code in your new local component.
