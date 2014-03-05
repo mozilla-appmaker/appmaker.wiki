@@ -1,6 +1,6 @@
-Appmaker components are built with the help of a framework called [Polymer](http://www.polymer-project.org/). It's a neat framework that helps you built your own custom HTML elements. In this guide, we'll show you the basics of what you need to know about Polymer! We'll be using the Counter Component from the [Getting Started](blam) repo.
+Appmaker components are built with the help of a framework called [Polymer](http://www.polymer-project.org/). It's a neat framework that helps you built your own custom HTML elements. In this guide, we'll show you the basics of what you need to know about Polymer! We'll be using the Counter Component from the [Getting Started](https://github.com/mozilla-appmaker/start-here/) repo.
 
-###Cool Polymer Stuff
+####We'll take a look at...
 
 1. [Working with Attributes](Your-Component-%26-Polymer#working-with-attributes)
 2. [Data Binding](Contributing-a-component#wiki-component-name)
@@ -51,12 +51,16 @@ Polymer allows you bind special variables inside of your element's markup to it'
 </div>
 ```
 
+Check out the full [Polymer Data Binding Docs](http://www.polymer-project.org/docs/polymer/polymer.html#data-binding-and-custom-attributes)
+
 ###Events
 Polymer provides a shorthand for binding common events to methods inside an element as well. The following demonstrates using a click handler to fire off a method.
 
 ```
 <button on-click="{{clickHandler}}" />
+```
 
+```
 clickHandler : function(){ console.log("I done been clicked!") }
 ```
 
@@ -65,6 +69,18 @@ You can use this shorthand for all common web events like:
 * mouseenter
 * [And many more!](https://developer.mozilla.org/en-US/docs/Web/Reference/Events)
 
+###Component Dom
+Polymer has some cool shorthand for selecting nodes with an __id__ attribute. You can select a node with __id="jumbo"__ using...
+
+```
+this.$.jumbo
+```
+
+For other types of selectors, it's best to use the __shadowRoot__ combined with a querySelector. So, for selecting a node with __class="important"__
+
+```
+this.$.shadowRoot.querySelector(".important")
+```
 
 
 
