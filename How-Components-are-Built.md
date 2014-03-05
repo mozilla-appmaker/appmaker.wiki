@@ -2,12 +2,10 @@ Components are built with HTML, CSS & Javascript using a framework called
 [Polymer](http://www.polymer-project.org/).
 
 ###Introducing the Counter component
-Let's look at the Counter component to get started. It counts up or down when it receives a signal and keeps track of the count.
+We'll be looking at the Counter component from the (Start Here)[https://github.com/mozilla-appmaker/start-here] repo. It counts up or down when it receives a signal and keeps track of the count.
 
-Check out the [Counter Component repo](https://github.com/mozilla-appmaker/component-counter).
-
-* The **HTML & Javascript** live in [component.html](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
-* The **CSS** styles live in [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.html)
+* The **HTML & Javascript** live in __component.html__
+* The **CSS** styles live in __component.css__
 
 This convention holds true for all components, although you can link external CSS files to your component as well.
 
