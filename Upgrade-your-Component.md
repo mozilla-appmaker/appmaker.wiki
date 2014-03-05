@@ -20,4 +20,4 @@ Alright, so you're ready to re-invent the counter huh? That time-tested, honored
 
 ### Add an Event
 
-### Loczlize it
+### Localize it
