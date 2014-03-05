@@ -6,8 +6,9 @@ You can jump to the [full Polymer docs](http://www.polymer-project.org/docs/poly
 
 1. [Working with Attributes](Your-Component-%26-Polymer#working-with-attributes)
 2. [Data Binding](Your-Component-%26-Polymer#data-binding)
-2. [Web Events](Your-Component-%26-Polymer#web-events)
-3. [Selecting Nodes](Your-Component-%26-Polymer#selecting-nodes)
+3. [Web Events](Your-Component-%26-Polymer#web-events)
+4. [Selecting Nodes](Your-Component-%26-Polymer#selecting-nodes)
+5. [Lifecycle Methods](Your-Component-%26-Polymer#lifecycle-methods)
 
 ### Working with Attributes
 Polymer has some cool tricks for handling attributes. Our counter element has three attributes: __unit__, __increment__, and __value__.
