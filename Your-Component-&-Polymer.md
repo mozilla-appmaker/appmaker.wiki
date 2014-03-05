@@ -12,7 +12,7 @@ You can jump to the [full Polymer docs](http://www.polymer-project.org/docs/poly
 
 ### Working with Attributes
 
-Polymer has some cool tricks for handling attributes. The counter component has three: __unit__, __increment__, and __value__.
+Polymer has some cool tricks for handling attributes. The counter component has three: `unit`, `increment`, and `value`.
 
 ```
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
@@ -26,26 +26,26 @@ To set a default value, we can add it to the polymer element tag like this:
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value" value="5">
 ```
 
-You can also set a default value using the __ready__ [lifecycle mthod](Your-Component-%26-Polymer#lifecycle-methods),
+You can also set a default value using the `ready` [lifecycle mthod](Your-Component-%26-Polymer#lifecycle-methods),
 
 We can also set an attribute value in the Polymer definition...
 ```
 value : 0,
 ```
 
-Or use the __this.attributeName__ shorthand inside of a method:
+Or use the `this.attributeName` shorthand inside of a method:
 ```
 this.value = 0;
 ```
 
-We can also use the time-honored classic __get__ and __set__ methods:
+We can also use the time-honored classic `get` and `set` methods:
 ```
 this.setAttribute("value","0")
 ```
 
 
 #### Tracking attribute value changes
-When an attribute value changes, Polymer will automatically look for and fire an __attributeChanged__ function with the corresponding name. Here's how the counter component handles changes to the __increment__ attribute:
+When an attribute value changes, Polymer will automatically look for and fire an `attributeChanged` function with the corresponding name. Here's how the counter component handles changes to the `increment` attribute:
 
 ```
 incrementChanged: function(oldValue, newValue) {
@@ -55,7 +55,7 @@ incrementChanged: function(oldValue, newValue) {
 
 ### Data Binding
 
-Polymer lets you bind special template variables in your element markup to it's attributes, properties and methods. The counter component uses this data binding to display the __value__ attribute and the __displayUnit__ property, like this...
+Polymer lets you bind special template variables in your element markup to it's attributes, properties and methods. The counter component uses this data binding to display the `value` attribute and the `displayUnit` property, like this...
 
 ```
 <div class="count-wrapper">
@@ -84,13 +84,13 @@ You can use this shorthand for all common web events like:
 * [And many more!](https://developer.mozilla.org/en-US/docs/Web/Reference/Events)
 
 ###Selecting Nodes
-Polymer has some cool shorthand for selecting nodes with an __id__ attribute. You can select a node with __id="jumbo"__ using...
+Polymer has some cool shorthand for selecting nodes with an `id` attribute. You can select a node with `id="jumbo"` using...
 
 ```
 this.$.jumbo
 ```
 
-For other types of selectors, it's best to use the __shadowRoot__ combined with a querySelector. So, for selecting a node with __class="important"__, we'd use:
+For other types of selectors, it's best to use the `shadowRoot` combined with a querySelector. So, for selecting a node with `class="important"`, we'd use:
 
 ```
 this.$.shadowRoot.querySelector(".important")
@@ -116,7 +116,7 @@ ready: function() {
 The `ready` method is a great place to initialize all your component's properties and attributes.
 
 #### The attached Method
-The counter doesn't use this method, but we've found it to be more useful than the __ready__ method if you need to select or modify the element's DOM.
+The counter doesn't use this method, but we've found it to be more useful than the `ready` method if you need to select or modify the element's DOM.
 
 ```
 attached : function(){
