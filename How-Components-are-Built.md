@@ -216,7 +216,7 @@ You can localize an attributes default value, as well as the label and descripti
 You can also localize other content displayed in your component - it doesn't have to be an attribute. To do so, you can define a variable, in this case __welcome__ like this:
 
 ```
-"ceci-counter/welcome": "I'm English Content!"
+"ceci-counter/welcome": "Welcome to the Counter Component!"
 ```
 
 To use it in the component, you'll have to set it like this:
