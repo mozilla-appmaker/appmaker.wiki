@@ -17,12 +17,17 @@ Polymer has some cool tricks for handling attributes. Let's take a look at the c
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
 ```
 
-##Getting or setting an attribute 
+####Getting or setting an attribute 
 
 The counter element has three attributes, and they're available inside of the element via javascript using this shorthand.
 
 ```
 this.attributeName
+```
+
+You can also use the classic 
+```
+this.getAttribute("increment")
 ```
 
 ##Tracking changes
@@ -33,7 +38,7 @@ incrementChanged: function(oldValue, newValue) {
 }
 ```
 
-### Data Binding
+#### Data Binding
 [Polymer Data Binding Docs](http://www.polymer-project.org/docs/polymer/databinding.html)
 
 Take a look at this part of the Counter component. **{{value}}** and **{{displayUnit}}** are attributes of the counter element. When those attributes change, they are automatically updated in the element's markup.
