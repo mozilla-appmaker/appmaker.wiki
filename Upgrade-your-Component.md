@@ -2,21 +2,22 @@ Alright, so you're ready to re-invent the counter huh? That time-tested, honored
 
 ###
 
-1. [Add an Attribute](Contributing-a-component#wiki-component-name)
-2. [Add a Listener](Contributing-a-component#wiki-component-name)
-3. [Add a broadcast](Contributing-a-component#wiki-broadcast-methods)
-4. [Bind some Data](Contributing-a-component#wiki-listener-methods)
-5. [Localize it!](Contributing-a-component#wiki-listener-methods)
+1. [Add an Attribute](Upgrade-your-component#wiki-add-an-attribute)
+2. [Add a Listener](Upgrade-your-component#wiki-add-a-listener)
+3. [Add a broadcast](Upgrade-your-component#wiki-add-a-broadcast)
+4. [Bind some Data](Upgrade-your-component#wiki-bind-some-data)
+5. [Add an Event](Upgrade-your-component#wiki-add-an-event)
+6. [Localize it!](Upgrade-your-component#wiki-localize-it)
 
 
 ### Add an Attribute
 
-### Add a Listner
+### Add a Listener
 
 ### Add a Broadcast
 
 ### Bind some Data
 
-### Bind an Event
+### Add an Event
 
-### Loczlize it!
+### Loczlize it
