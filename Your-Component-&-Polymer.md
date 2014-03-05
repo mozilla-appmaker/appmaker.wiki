@@ -1,4 +1,4 @@
-Appmaker components are built with the help of a framework called [Polymer](http://www.polymer-project.org/). It's a neat framework that helps you built your own custom HTML elements. In this guide, we'll show you the basics of what you need to know about Polymer! We'll be using the Counter Component from the [Getting Started](https://github.com/mozilla-appmaker/start-here/) repo.
+Appmaker components are built with the help of a framework called [Polymer](http://www.polymer-project.org/). It's a neat framework for building custom HTML elements. In this guide, we'll show you the basics of what you need to know about Polymer! We'll be using the Counter Component from the [Getting Started](https://github.com/mozilla-appmaker/start-here/) repo.
 
 You can jump to the [full Polymer docs](http://www.polymer-project.org/docs/polymer/polymer.html), or follow along!
 
