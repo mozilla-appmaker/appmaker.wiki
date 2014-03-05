@@ -1,4 +1,4 @@
-Components are built with HTML, CSS & Javascript using a framework called 
+Components are built with HTML, CSS & Javascript with help from a framework called 
 [Polymer](http://www.polymer-project.org/).
 
 ###Introducing the Counter component
