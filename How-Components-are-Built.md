@@ -2,7 +2,7 @@ Components are built with HTML, CSS & Javascript with help from a framework call
 [Polymer](http://www.polymer-project.org/).
 
 ###Introducing the Counter component
-We'll be looking at the Counter component from the (Start Here)[https://github.com/mozilla-appmaker/start-here] repo. It counts up or down when it receives a signal and keeps track of the count.
+We'll be looking at the Counter component from the [Start Here](https://github.com/mozilla-appmaker/start-here) repo. It counts up or down when it receives a signal and keeps track of the count.
 
 * The **HTML & Javascript** live in __component.html__
 * The **CSS** styles live in __component.css__
