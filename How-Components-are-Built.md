@@ -92,11 +92,19 @@ countUp: function(countby) {
 }
 ```
 
-###Editable Attributes
+###Attributes
 
-Components have editable attributes. The Appmaker designer exposes these attributes in the right-hand column when a component is selected and let the app author modify them.
+Attributes are how components store information about themselves. When an app is saved, the attribute values will persist. Attributes are included in the polymer tag definition, like this:
 
-Here are the editable properties for the Counter
+```
+<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
+```
+
+#### Editable attributes
+
+Attributes can be made editable to app authors in the Appmaker designer. Editable attributes are exposed in the right-hand column when a component is selected. To make an attribute editable, include it in the `attributes` portion of the `ceci-definition`.
+
+Here are the editable properties for the Counter:
 
 ```
 "attributes": {
@@ -115,7 +123,7 @@ Here are the editable properties for the Counter
 ```
 
 * "label" - Label the attribute editing UI in the Appmaker designer
-* "designer" - Description for the attribute in the Appmaker designer
+* "description" - Description for the attribute in the Appmaker designer
 * "editable" - the type of value that is expected, will determine the editing UI in the Appmaker designer
 
 **Types of Editables**
@@ -125,6 +133,10 @@ Here are the editable properties for the Counter
 * "colorpicker" - shows a colorpicker 
 
 Within your component, you can access the attribute value `this.attributename`.
+
+#### Setting a Default Value
+
+There are several ways to set a default value.
 
 **Attributes as Listeners**
 
@@ -141,6 +153,16 @@ You can also make your attributes into listeners automatically to change their v
   },
 }
 `
+#### Setting a default attribute value
+
+The easiest way to set a default value, is to set it in the polymer element tag like this:
+
+```
+<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value" value="5">
+```
+
+This will set the value of the counter to 5.
+
 
 ###Styling a Component
 
