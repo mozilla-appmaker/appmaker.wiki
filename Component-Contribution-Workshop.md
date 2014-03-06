@@ -19,7 +19,7 @@ First things first, let's get your first component running locally. This will al
 
 The component you'll make is a clone of the current __Counter__ component.
 
-__Note:__ You'll need to have [http://nodejs.org/](http://nodejs.org/) running on your machine.
+__Note:__ You'll need to have [node.js](http://nodejs.org/) running on your machine.
 
 **[→ Let's get Started!](https://github.com/mozilla-appmaker/start-here/)**
 
