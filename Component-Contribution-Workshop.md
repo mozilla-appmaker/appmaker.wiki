@@ -9,9 +9,9 @@ Components can broadcast and listen on colored channels. A component can have an
 ##### An example
 In  this example, the Button component broadcasts a "Click" message when clicked or tapped, and the Counter listens to it with it's Count Up method, increasing the counter.
 
-[Button & Counter Sample App](https://appmaker.mozillalabs.com/designer?remix=http%253A%252F%252Fbroad-plants-495.appalot.me%252Findex.html)
+Check out the [Button & Counter Sample App](https://appmaker.mozillalabs.com/designer?remix=http%253A%252F%252Fbroad-plants-495.appalot.me%252Findex.html)
 
-[Component Tutorial Video](http://www.youtube.com/watch?v=A82BP9PfdBg)
+Wath the [Component Tutorial Video](http://www.youtube.com/watch?v=A82BP9PfdBg)
 
 Buckle your hats, and let's get started...
 
