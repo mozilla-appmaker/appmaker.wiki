@@ -1,25 +1,16 @@
-Alright, so you're ready to re-invent the counter huh? That time-tested, honored and proven foundation of many a firework app - and you think you can do better? Awesome! Let's get started...
+Alright, so you're ready to re-invent the counter huh? That time-tested, honored and proven foundation of many a firework app - and you think you can do better? Awesome! Let's do some work...
 
-###
+### 1. Add an Attribute
+Let's add an editable attribute to the counter called `multiplier`. It will be a number, with a minimum value of 1 and maximum value of 10. Later, we'll use it to multiply the current count. Make sure that this attribute is editable in the Appmaker designer by an app author, and that the value persists when you save and refresh the app. Set the default value to 2.
 
-1. [Add an Attribute](Upgrade-your-component#wiki-add-an-attribute)
-2. [Add a Listener](Upgrade-your-component#wiki-add-a-listener)
-3. [Add a broadcast](Upgrade-your-component#wiki-add-a-broadcast)
-4. [Bind some Data](Upgrade-your-component#wiki-bind-some-data)
-5. [Add an Event](Upgrade-your-component#wiki-add-an-event)
-6. [Localize it!](Upgrade-your-component#wiki-localize-it)
+### 2. Add a Listener Method
+Add a listener method called "Multiply Count". It will multiply the the current count by the `multiplier` attribute that you added earlier. Turn this listener on by default.
 
-### Add an Attribute
-Let's add an editable attribute to the counter called `multiplier`. It will be a number and later we'll use it to multiply the current count. Make it a number, and give it a minimum value of 1, and a max of 10. Make sure it's editable in the Appmaker designer and that the value persists when saving your app.
+### 3. Add a Broadcast Method
+Add a broadcast method to the Counter called Click.
 
-### Add a Broadcast
-Add a broadcast method to the Counter called times counted. We'll use it to broadcast the total number of incoming signals (count up, count down, reset etc.) that the counter has received.
+### 4. Add a Click Handler
+Add a click event to the component so that when it is clicked, it calls the `Click` broadcast method and broadcasts the current count.
 
-### Add a Listener
-Add a listener called "Double Count" that will multiply the the current count by the `multiplier` attribute that you added earlier.
-
-### Add an Event and bind a function
-Add a click event using the on-click shorthand and bind it to a method that broadcasts the current count.
-
-### Localize it
-Add a french translation for the `Multiplier` attribute that you added.
+### 5. Localize it
+Add a french translation for the `multiplier` attribute that you added.
