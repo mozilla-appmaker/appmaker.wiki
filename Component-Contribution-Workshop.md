@@ -30,7 +30,7 @@ Here you'll learn about the different parts of a component, scan through it as y
 
 ###3. Learn about Polymer!
 
-Oh polymer *wipes tear* our glorious companion Framework. It lets you build custom HTML components, and we're using it to help make component authoring easier. You can read the [Polymer Docs](http://www.polymer-project.org/docs/start/everything.html) or just head on over to our guide to learn the bare necessities.
+Oh, Polymer – *wipes tear* – our glorious companion Framework. It lets you build custom HTML components, and we're using it to help make component authoring easier. You can read the [Polymer Docs](http://www.polymer-project.org/docs/start/everything.html) or just head on over to our guide to learn the bare necessities.
 
 **[→ Polymer & Your Component](https://github.com/mozilla-appmaker/appmaker/wiki/Your-Component-&-Polymer)**
 
