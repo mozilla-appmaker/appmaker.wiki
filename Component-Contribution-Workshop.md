@@ -1,16 +1,15 @@
 Welcome, we're so happy you're here and ready to make your first component! This guide will walk you through that process and teach you everything you need to know. We've made some assumptions though - you're talented, attractive and familiar with HTML, CSS, Javascript and have a github account. Oh! We'll also be using [Polymer](http://www.polymer-project.org/) - but we'll teach you the most important parts as we go, so don't worry.
 
-#####What is a Component?
-
+#####What's a Component?
 Components are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of components -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
 ##### How do components communicate?
 Components can broadcast and listen on colored channels. A component can have any  number of named broadcast or listener methods, which a component author can configure in the Appmaker designer. Broadcast and listener methods  can also be configured to be on by default. In the Appmaker app designer view, the Broadcasts are configured on the  right-hand side of each component, the Listeners on the left.
 
 ##### An example
-In  this example, the Button component broadcasts a "Click" message when clicked or tapped, and the Counter listens to it with it's CountUp method, increasing the counter.
+In  this example, the Button component broadcasts a "Click" message when clicked or tapped, and the Counter listens to it with it's Count Up method, increasing the counter.
 
-[Check Sample App](https://appmaker.mozillalabs.com/designer?remix=http%253A%252F%252Fbroad-plants-495.appalot.me%252Findex.html)
+[Button & Counter Sample App](https://appmaker.mozillalabs.com/designer?remix=http%253A%252F%252Fbroad-plants-495.appalot.me%252Findex.html)
 
 [Component Tutorial Video](http://www.youtube.com/watch?v=A82BP9PfdBg)
 
