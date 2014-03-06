@@ -10,7 +10,7 @@ Add a listener method called "Multiply Count". It will multiply the the current 
 Add a broadcast method to the Counter called Click.
 
 ### 4. Add a Click Handler
-Add a click event to the component so that when it is clicked, it calls the `Click` broadcast method and broadcasts the current count.
+Add a click event to the component so that when it is clicked, it calls the `Click` broadcast method and broadcasts the current count. Use the special `on-click` shorthand.
 
 ### 5. Localize it
 Add a french translation for the `multiplier` attribute that you added.
