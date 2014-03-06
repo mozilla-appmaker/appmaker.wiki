@@ -10,7 +10,7 @@ Alright, so you're ready to re-invent the counter huh? That time-tested, honored
 6. [Localize it!](Upgrade-your-component#wiki-localize-it)
 
 ### Add an Attribute
-Let's add an attribute to the counter called the multiplier. Later we'll make the counter broadcast it's count multiplied by this multiplier. It will be of type number. Make sure it's editable in the right-hand side editor.
+Let's add an editable attribute to the counter called `multiplier`. It will be a number and later we'll use it to multiply the current count. Make it a number, and give it a minimum value of 1, and a max of 10. Make sure it's editable in the Appmaker designer and that the value persists when saving your app.
 
 ### Add a Broadcast
 Add a broadcast method to the Counter called times counted. We'll use it to broadcast the total number of incoming signals (count up, count down, reset etc.) that the counter has received.
