@@ -17,7 +17,9 @@ Buckle your hats, and let's get started...
 ###1. Get a component running locally
 First things first, let's get your first component running locally. This will allow you to edit the component on your local machine and preview it in Appmaker. You won't even need to run Appmaker locally to work on your component.
 
-This component you'll make is a clone of the current __Counter__ component.
+The component you'll make is a clone of the current __Counter__ component.
+
+__Note:__ You'll need to have [http://nodejs.org/](http://nodejs.org/) running on your machine.
 
 **[→ Let's get Started!](https://github.com/mozilla-appmaker/start-here/)**
 
