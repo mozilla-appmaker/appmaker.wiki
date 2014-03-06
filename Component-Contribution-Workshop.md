@@ -10,7 +10,7 @@ This component you'll make is a clone of the current __Counter__ component.
 **[→ Let's get Started!](https://github.com/mozilla-appmaker/start-here/)**
 
 ###2. Learn how a Component is Built
-Here you'll learn about the different parts of a component, scan through it as you explore the code in your new local component.
+Here you'll learn about the different parts of a component, scan through it as you explore the code in your new local Counter component.
 
 **[→ Teach me!](https://github.com/mozilla-appmaker/appmaker/wiki/How-Components-are-Built)**
 
