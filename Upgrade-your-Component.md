@@ -20,7 +20,11 @@ Add a click event handler to the component so that when the component is clicked
 
 Help - [Polymer Events](https://github.com/mozilla-appmaker/appmaker/wiki/Your-Component-%26-Polymer#wiki-web-events)
 
-#### 5. Localize it
+#### 5. Make it Pretty
+What's your favourite color? Oh.. really? Yikes. Well, anyway - change the background colour of the counter to that!
+
+Help - [Component Styling](https://github.com/mozilla-appmaker/appmaker/wiki/How-components-are-built#wiki-styling-a-component)
+#### 6. Localize it
 Add a french translation for the `multiplier` attribute that you added.
 
 Help - [Localization](https://github.com/mozilla-appmaker/appmaker/wiki/How-components-are-built#wiki-localization)
