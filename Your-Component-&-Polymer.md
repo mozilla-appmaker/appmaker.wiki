@@ -93,7 +93,7 @@ this.$.jumbo
 For other types of selectors, it's best to use the `shadowRoot` combined with a querySelector. So, for selecting a node with `class="important"`, we'd use:
 
 ```
-this.$.shadowRoot.querySelector(".important")
+this.shadowRoot.querySelector(".important")
 ```
 
 ### Lifecycle Methods
@@ -120,6 +120,6 @@ The counter doesn't use this method, but we've found it to be more useful than t
 
 ```
 attached : function(){
-  this.$.shadowRoot.querySelector(".boing").style.display = "block";
+  this.shadowRoot.querySelector(".boing").style.display = "block";
 }
 ```
