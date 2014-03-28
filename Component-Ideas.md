@@ -46,6 +46,7 @@ Scratchpad of component ideas:
 * Image - done
 * Horizontal Line
 * Canvas element
+* `div` element -- insert arbitrary html
 
 
 ### Phone Features
