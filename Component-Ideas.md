@@ -51,6 +51,7 @@ Scratchpad of component ideas:
 ### Phone Features
 * Current Location (GPS)
   * Co-locating component, when two people opt-in and permit location from the other one, the component could report when they're in proximity to each other.
+  * idea: geofencing component (parameters: center-latlong and range), input: latlong: output: enteredFence!, leftFence!
 * Phone Orientation
 * Access Camera
 * Camera flash
