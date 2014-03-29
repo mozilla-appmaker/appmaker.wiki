@@ -76,3 +76,9 @@ Scratchpad of component ideas:
 ### Logic & Numbers
 * Random number
 * Greater than / Less than / Equal to
+
+### Physical World
+
+* Robot Control
+  * http://www.mecha-mozilla.org/projects/arduino.js/index.en.html
+  * Something like Lego Mindstorm / Arduino
