@@ -1,4 +1,4 @@
-Current components repo's
+Current components repos as of (04/09/14)
 
 * Metronome: [https://github.com/mozilla-appmaker/component-metronome](https://github.com/mozilla-appmaker/component-metronome)
 * Chat Window: [https://github.com/mozilla-appmaker/component-chat-window](https://github.com/mozilla-appmaker/component-chat-window)
