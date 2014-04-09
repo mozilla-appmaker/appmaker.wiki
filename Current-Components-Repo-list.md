@@ -15,3 +15,6 @@ Current components repos as of (04/09/14)
 * Header: [https://github.com/mozilla-appmaker/component-header](https://github.com/mozilla-appmaker/component-header)
 * Text Input: [https://github.com/mozilla-appmaker/component-text-input](https://github.com/mozilla-appmaker/component-text-input)
 * Spacer: [https://github.com/mozilla-appmaker/component-spacer](https://github.com/mozilla-appmaker/component-spacer)
+
+User Contributed Components:
+[http://appmaker-components.tumblr.com/](http://appmaker-components.tumblr.com/)
