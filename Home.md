@@ -8,4 +8,4 @@ Welcome to the appmaker wiki!
 
 [Application Layout](/mozilla/appmaker/wiki/application-layout)
 
-[Current Repo List](/mozilla/appmaker/wiki/current-repo-list)
+[Current Components Repo List](/mozilla/appmaker/wiki/current-repo-list)
