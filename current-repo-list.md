@@ -1,0 +1,20 @@
+Current components repos as of (04/09/14)
+
+* Metronome: [https://github.com/mozilla-appmaker/component-metronome](https://github.com/mozilla-appmaker/component-metronome)
+* Chat Window: [https://github.com/mozilla-appmaker/component-chat-window](https://github.com/mozilla-appmaker/component-chat-window)
+* Pay-Pal: [https://github.com/mozilla-appmaker/component-paypal](https://github.com/mozilla-appmaker/component-paypal)
+* Camera: [https://github.com/mozilla-appmaker/component-camera-button](https://github.com/mozilla-appmaker/component-camera-button)
+* Text Box: [https://github.com/mozilla-appmaker/component-textbox](https://github.com/mozilla-appmaker/component-textbox)
+* Counter: [https://github.com/mozilla-appmaker/component-counter](https://github.com/mozilla-appmaker/component-counter)
+* Alternate-Gate: [https://github.com/mozilla-appmaker/component-alternating-gate](https://github.com/mozilla-appmaker/component-alternating-gate)
+* Button w/Confirm: [https://github.com/mozilla-appmaker/component-button-with-confirmation](https://github.com/mozilla-appmaker/component-button-with-confirmation)
+* Splitter: [https://github.com/mozilla-appmaker/component-splitter](https://github.com/mozilla-appmaker/component-splitter)
+* Fireworks: [https://github.com/mozilla-appmaker/component-fireworks](https://github.com/mozilla-appmaker/component-fireworks)
+* Image: [https://github.com/mozilla-appmaker/component-image](https://github.com/mozilla-appmaker/component-image)
+* Button: [https://github.com/mozilla-appmaker/component-button](https://github.com/mozilla-appmaker/component-button)
+* Header: [https://github.com/mozilla-appmaker/component-header](https://github.com/mozilla-appmaker/component-header)
+* Text Input: [https://github.com/mozilla-appmaker/component-text-input](https://github.com/mozilla-appmaker/component-text-input)
+* Spacer: [https://github.com/mozilla-appmaker/component-spacer](https://github.com/mozilla-appmaker/component-spacer)
+
+User Contributed Components:
+[http://appmaker-components.tumblr.com/](http://appmaker-components.tumblr.com/)
