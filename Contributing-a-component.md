@@ -209,7 +209,7 @@ You can also add a Component to Appmaker if it is hosted on [GitHub Pages](http:
 1. Create a component and host it on GitHub.
 2. Make sure the component lives on a branch called gh-pages.
 3. In Appmaker, find the **Add Component** feature in user account dropdown (top right of the editor).
-4. Add the URL of the component on branch gh-pages.
+4. Type in ```gihub_username/component-repo-name``` and add the component.
 
 **Caution Again:** While users can install an app with your custom components, your components will not load for other Appmaker authors when they're remixing your app.
 
