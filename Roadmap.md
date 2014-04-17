@@ -38,7 +38,7 @@ Bring the "best-of" to MozFest.
 * __Sprint 1: "The French Revolution"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=23&state=closed
 * __Sprint 2: "Some Your [Data]Base Are Belong To Us"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=24&state=open
 
-### What couldn't fit...
+### What's not fitting yet...
 * Move the Web Literacy narrative forward for making on mobile. Need a track record and statements from rest of ecosystem about why it will work, and steps to take.
 * Locale-specific technology focus program plans that have dependencies on gathering important data-gathering pilot projects
 * Full TogetherJS integration as a communication tool for users making the same app
