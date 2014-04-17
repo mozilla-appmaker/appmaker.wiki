@@ -41,6 +41,7 @@ Bring the "best-of" to MozFest.
 ### What couldn't fit...
 * Move the Web Literacy narrative forward for making on mobile. Need a track record and statements from rest of ecosystem about why it will work, and steps to take.
 * Locale-specific technology focus program plans that have dependencies on gathering important data-gathering pilot projects
+* Full TogetherJS integration as a communication tool for users making the same app
 
 ## Features and Focus
 #### Product
@@ -52,7 +53,6 @@ Bring the "best-of" to MozFest.
 * Designer is hosted from webmaker domain (apps.webmaker.org)
 * Website is refreshed, with focus on driving first-published-apps through compelling user stories
 * Metrics dashboard measures user and contributor activity 
-* Designer features TogetherJS as a communication tool for core team and early workshop developers
 * Contributors can write/edit/fork components from designer using Brackets
 
 #### Narrative
