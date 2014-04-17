@@ -21,10 +21,10 @@
 
 # 2014 Roadmap
 
-#### [Q2 2014: Build and Prepare](.# Q2 Build and Prepare)
+#### [Q2 2014: Build and Prepare](.#q2-build-and-prepare)
 Get Appmaker working. Provide templates, user stories in a consistent, cross-platform, bug-free environment. Harvest feedback.
 
-#### [Q3 2014: Focus on Community](.# Q3 Focus on Community)
+#### Q3 2014: Focus on Community
 Run Maker Party events and workshops; build collaborative features. Grow community leadership. Prototype mobile-first experience.
 
 #### Q4 2014: Celebrate
