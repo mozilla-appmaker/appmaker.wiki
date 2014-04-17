@@ -1,6 +1,4 @@
-# Appmaker Roadmap
-
-## Goals
+# Goals
 * Provide the quintessential mobile webmaking platform, fully integrated as a Webmaker tool.
 * Grow awareness for using rapid-feedback mobile technology to replace/augment tasks that affect livelihood.
 * Create a global community running workshops and contributing apps, components, or design feedback.
@@ -10,13 +8,89 @@
  * _1000_ events
  * _100_ contributions
 
-## Mobile Webmaking Platform
+### Mobile Webmaking Platform
 
-## Livelihood Apps
+### Livelihood Apps
 
-## Global Community
+### Global Community
 
-== Roadmap ==
-* Q2: _Build and Prepare_: Get Appmaker working. Provide templates, user stories in a consistent, cross-platform, bug-free environment.
-* Q3: _Focus on Community_: Run Maker Party events and workshops; build collaborative features. Grow community leadership.
-* Q4: _Celebrate_: Bring the "best-of" to MozFest.
+### Long-Term Goals
+* Appmaker works in areas where low-connectivity is a concern
+* Appmaker can be deployed as a part of "Webmaker in a box"
+* Appmaker apps are a part of a distributed, federated marketplace
+
+# 2014 Roadmap
+
+#### [Q2 2014: Build and Prepare](.# Q2 - Build and Prepare)
+Get Appmaker working. Provide templates, user stories in a consistent, cross-platform, bug-free environment. Harvest feedback.
+
+#### [Q3 2014: Focus on Community](# Q3 - Focus on Community)
+Run Maker Party events and workshops; build collaborative features. Grow community leadership. Prototype mobile-first experience.
+
+#### Q4 2014: Celebrate
+Bring the "best-of" to MozFest.
+
+# Q2 - Build and Prepare
+### Work we've done:
+* __Sprint 1: "The French Revolution"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=23&state=closed
+* __Sprint 2: "Some Your [Data]Base Are Belong To Us"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=24&state=open
+
+### What couldn't fit...
+* Move the Web Literacy narrative forward for making on mobile. Need a track record and statements from rest of ecosystem about why it will work, and steps to take.
+* Locale-specific technology focus program plans that have dependencies on gathering important data-gathering pilot projects
+
+## Features and Focus
+#### Product
+* Publishing apps with Appmaker is quick, simple, and reliable
+* Published apps work flawlessly on Chrome and Firefox on Android and FFOS
+* Publishing and user management rely on Webmaker ecosystem: MakeAPI and Webmaker Login
+* Users are able to give feedback inside Appmaker (bugs/components/apps)
+* Published app urls are [app-name].[username].apps.webmaker.org
+* Designer is hosted from webmaker domain (apps.webmaker.org)
+* Website is refreshed, with focus on driving first-published-apps through compelling user stories
+* Metrics dashboard measures user and contributor activity 
+* Designer features TogetherJS as a communication tool for core team and early workshop developers
+* Contributors can write/edit/fork components from designer using Brackets
+
+#### Narrative
+* There are 5 user stories accompanied by template apps to guide curious users
+* Fundraising and advocacy models are documented
+* Examples and documentation are written to show that throw-away apps are good for learning through rapid feedback, and useful in hyper-local contexts
+
+#### Community
+* Reps from India, Japan, Brazil, EU run pilot contribution workshops to generate feedback, build sense of ownership in community, and draw out key contributors
+* Contributed components directory exists
+* Two Appmaker teaching kits exist: introductory (paper prototyping) & advanced (data components)
+* UNESCO YouthMobile orgs (e.g. FOSS Asia, Apps for Good, Technovation) are engaged and run Maker Party events
+
+#### Partnerships & Funding
+* Run pilot projects and collect demographic feedback in Brazil LAN houses with help from the Ford Foundation
+* Work with payment providers to develop a simple payment infrastructure for apps and their components
+* Run fundraising and advocacy workshops with UNICEF
+
+## Responsibilities
+#### Core
+* Ensure that designing, publishing, and giving feedback are smooth and consistent experiences
+* Produce 5 template apps (w/ necessary components) to support user stories and demos
+* Implement simple TogetherJS integration
+
+#### MoFo Team
+* Help with implementation and deployment of Webmaker integration
+* Integrate Appmaker into Maker Party by making partners aware of Appmaker , and creating a small "pilot pack" of content
+* Cross-fade partner relationships and tasks from Engagement team to Appmaker team where possible
+* Create and publish new branding
+
+#### Contributor Community
+* Iterate on the ![Community Contribution Workshop](https://github.com/mozilla-appmaker/appmaker/wiki/Component-Contribution-Workshop)
+* Run pilot data-gathering workshops to test our hypotheses and develop informed mind-share within the wider Mozilla community
+* Integrate Brackets for component editing
+
+# Q3 - Focus on Community
+## Features and Focus
+* Components can be published to the MakeAPI
+* A Payments Working Group is started with component support from payment providers
+* Workshops are run in LAN houses in Brazil with Appmaker content and tutorials.
+* Blogs are written by notable Mozilla community members outlining importance of information education, and learning by doing on mobile.
+* Notable individuals/groups from community are invited to take part in MozFest
+* A collaborative environment is available for using and editing apps with Together.js
+* A proper iOS solution is deployed
