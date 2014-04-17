@@ -91,7 +91,7 @@ Bring the "best-of" to MozFest.
 # Q3 2014 Focus on Community
 ## Features and Focus
 * Components can be published to the MakeAPI
-* A Payments Working Group is started with component support from payment providers
+* A working group is started to support payments in the form of components from payment providers
 * Workshops are run in LAN houses in Brazil with Appmaker content and tutorials.
 * Blogs are written by notable Mozilla community members outlining importance of information education, and learning by doing on mobile.
 * Notable individuals/groups from community are invited to take part in MozFest
