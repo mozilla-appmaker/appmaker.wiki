@@ -24,16 +24,16 @@ Being a useful tool for a web-scale community means that people need to help us 
 
 # 2014 Roadmap
 
-#### [Q2 2014: Build and Prepare](#q2-build-and-prepare)
+#### [Q2 2014: Build and Prepare](#q2-2014-build-and-prepare)
 Get Appmaker working. Provide templates, user stories in a consistent, cross-platform, bug-free environment. Harvest feedback.
 
-#### [Q3 2014: Focus on Community](#q3-focus-on-community)
+#### [Q3 2014: Focus on Community](#q3-2014-focus-on-community)
 Run Maker Party events and workshops; build collaborative features. Grow community leadership. Prototype mobile-first experience.
 
 #### Q4 2014: Celebrate
 Bring the "best-of" to MozFest.
 
-# Q2 Build and Prepare
+# Q2 2014 Build and Prepare
 ### Work we've done:
 * __Sprint 1: "The French Revolution"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=23&state=closed
 * __Sprint 2: "Some Your [Data]Base Are Belong To Us"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=24&state=open
@@ -88,7 +88,7 @@ Bring the "best-of" to MozFest.
 * Run pilot data-gathering workshops to test our hypotheses and develop informed mind-share within the wider Mozilla community
 * Integrate Brackets for component editing
 
-# Q3 Focus on Community
+# Q3 2014 Focus on Community
 ## Features and Focus
 * Components can be published to the MakeAPI
 * A Payments Working Group is started with component support from payment providers
