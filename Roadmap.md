@@ -9,10 +9,13 @@
  * _100_ contributions
 
 ### Mobile Webmaking Platform
+Mobile making is scarce, and mobile _web_making is virtually non-existent. Appmaker can pave the way as a platform for building web content on mobile devices, for mobile devices.
 
-### Livelihood Apps
+### Rapid Feedback and Apps for Livelihood
+In the foreseeable future, it's unlikely that a tool like Appmaker will be able to build the next fully bespoke game of Angry Birds caliber. A more reasonable and more _useful_ goal is for Appmaker to be a tool for rapid development and sharing of ideas realized on mobile devices. People should be able to quickly construct an app for a specific circumstance, geography, time, or social group, without appealing to the people who have technology expertise.
 
 ### Global Community
+Being a useful tool for a web-scale community means that people need to help us design and engineer the platform we want to be a part of.
 
 ### Long-Term Goals
 * Appmaker works in areas where low-connectivity is a concern
