@@ -96,4 +96,4 @@ Bring the "best-of" to MozFest.
 * Blogs are written by notable Mozilla community members outlining importance of information education, and learning by doing on mobile.
 * Notable individuals/groups from community are invited to take part in MozFest
 * A collaborative environment is available for using and editing apps with Together.js
-* A proper iOS solution is deployed
+* Re-evaluate cross-platform requirements (iOS, FFOS, Android, etc.)
