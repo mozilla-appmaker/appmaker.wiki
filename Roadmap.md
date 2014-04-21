@@ -84,7 +84,7 @@ Bring the "best-of" to MozFest.
 * Create and publish new branding
 
 #### Contributor Community
-* Iterate on the ![Community Contribution Workshop](https://github.com/mozilla-appmaker/appmaker/wiki/Component-Contribution-Workshop)
+* Iterate on the [Community Contribution Workshop](https://github.com/mozilla-appmaker/appmaker/wiki/Component-Contribution-Workshop)
 * Run pilot data-gathering workshops to test our hypotheses and develop informed mind-share within the wider Mozilla community
 * Integrate Brackets for component editing
 
