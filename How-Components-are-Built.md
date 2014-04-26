@@ -26,7 +26,7 @@ The component name must include a `ceci-` prefix and is set in two places, where
 
 There is also a name in the `ceci-definition` of the component, but this is used for localization and doesn't have to match the previous two names. You can ignore it for now.
 
-* The ceci-definition - `<script type="text/json" id="ceci-definition"> { "name": "Counter", …`
+* The ceci-definition - `<ceci-definition> { "name": "Counter", …`
 
 
 ### Broadcast Methods
