@@ -34,9 +34,25 @@ Run Maker Party events and workshops; build collaborative features. Grow communi
 Bring the "best-of" to MozFest.
 
 # Q2 2014 Build and Prepare
-### Work we've done:
+### What we've done:
 * __Sprint 1: "The French Revolution"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=23&state=closed
 * __Sprint 2: "Some Your [Data]Base Are Belong To Us"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=24&state=open
+
+### What needs doing:
+* (P0) A github issues cleanhouse
+* (P1) Nested components
+* (P1) Data component suite (first pass)
+* (P1) PayPal prototype integration (server-side & component)
+* (P2) Data management infrastructure
+* (P2) Whimsy components
+* (P2) Game template (w/ whimsy components)
+* (P2) Teaching kit (spec: https://github.com/mozilla-appmaker/appmaker/wiki/Intro-Teaching-Kit-draft)
+* (P2) Branding
+* (P2) Design for more channels
+* (P2) MakeAPI integration
+* (P2) Feedback system
+* (P3) webmaker.org presence
+* (P3) Template app refresh (demo apps)
 
 ### What's not fitting yet...
 * Move the Web Literacy narrative forward for making on mobile. Need a track record and statements from rest of ecosystem about why it will work, and steps to take.
