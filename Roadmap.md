@@ -34,6 +34,10 @@ Run Maker Party events and workshops; build collaborative features. Grow communi
 Bring the "best-of" to MozFest.
 
 # Q2 2014 Build and Prepare
+#### Themes and Scheduling
+* May: Data management, new demos/templates, publishing, whimsical components
+* June: Feedback system, teaching kit, webmaker integration
+
 ### What we've done:
 * __Sprint 1: "The French Revolution"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=23&state=closed
 * __Sprint 2: "Some Your [Data]Base Are Belong To Us"__: https://github.com/mozilla-appmaker/appmaker/issues?milestone=24&state=open
