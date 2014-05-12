@@ -33,7 +33,7 @@ An example schema set:
       "type": "Address"
     },
     "name": {
-      "type": "Ntring"
+      "type": "String"
     },
     "description": {
       "type": "Text"
