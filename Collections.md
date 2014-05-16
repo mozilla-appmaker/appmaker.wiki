@@ -84,13 +84,17 @@ An example data set:
 }
 ```
 
-## collections.addCollection and collections.removeCollection
+## collections.addCollection, collections.updateCollection and collections.removeCollection
 
-To add a collection, call `collections.addCollection` and to remove one call `collections.removeCollection`
+To add a collection, call `collections.addCollection` to update a collection, call `collections.updateCollection` and to remove one call `collections.removeCollection`
 ```
 collections.addCollection(collectionName);
 ```
 This adds an empty collection under the key `collectionName`
+```
+collections.updateCollection(existingCollection, newCollection);
+```
+This updates `existingCollection` to now be `newCollection`
 ```
 collections.removeCollection(collectionName);
 ```
