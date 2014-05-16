@@ -126,15 +126,23 @@ collections.removeField(collection, name);
 
 `name` a string for the name of the field to remove.
 
-## collections.addItem and collections.removeItem
+## collections.addItem, collections.updateItem and collections.removeItem
 
-To push a data item in `collections.data` use `collections.addItem` and to remove one, use `collections.removeItem`
+To push a data item in `collections.data` use `collections.addItem`, to update an item use `collections.updateItem` and to remove one, use `collections.removeItem`
 ```
 collections.addItem(collection, data);
 ```
 `collection` a string for the name to store this data item under.
 
 `data` an object to store as the data set under `collection`
+```
+collections.updateItem(collection, index, data);
+```
+`collection` a string for the name to store this data item under.
+
+`index` the index for the data to be replaced.
+
+`data` the new data to replace the existing data with.
 ```
 collections.removeItem(collection, index);
 ```
