@@ -100,9 +100,9 @@ collections.removeCollection(collectionName);
 ```
 This removes an existing collection added under the key `collectionName`
 
-## collections.addField and collections.removeField
+## collections.addField, collections.updateField and collections.removeField
 
-To add a schema field call `collections.addField` and to remove a schema field call `collections.removeField`
+To add a schema field call `collections.addField`, to update a field call `collections.updateField` and to remove a schema field call `collections.removeField`
 ```
 collections.addField(collection, name, data);
 ```
@@ -111,6 +111,14 @@ collections.addField(collection, name, data);
 `name` a string for the name of the new field.
 
 `data` an optional object for any properties used for this field.
+```
+collections.updateField(collection, name, data);
+```
+`collection` a string for the collection to store this field under.
+
+`name` a string for the name of the existing field.
+
+`data` a new object for to replace the existing one with.
 ```
 collections.removeField(collection, name);
 ```
