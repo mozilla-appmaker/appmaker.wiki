@@ -171,3 +171,12 @@ collections.addEventListener("fieldchange", function(e) {
   e.detail.removed // Removed field data
 });
 ```
+
+## itemchange
+```
+collections.addEventListener("itemchange", function(e) {
+  e.detail.collection // Collection that has the field being changed
+  e.detail.added // Added item data
+  e.detail.removed // Removed item data
+});
+```
