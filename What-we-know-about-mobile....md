@@ -1,0 +1,1 @@
+* FFOS phone data: https://developer.mozilla.org/en-US/Firefox_OS/Developer_phone_guide/Phone_specs
