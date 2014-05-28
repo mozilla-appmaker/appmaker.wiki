@@ -1,5 +1,36 @@
 Scratchpad of component ideas:
 
+### From old Components milestone
+- Twilio Component
+- Timer Component
+- Text Input Component
+- Text Component
+- Star Rating Component
+- Spacer Component
+- Slider Component
+- Shutter Component
+- Share Twitter Component
+- Sequencer Component
+- Randomcat Component
+- Popcorn Maker Component
+- Piechart Component
+- Paypal Donation Component
+- Open Badges Component
+- Number Checker Deluxe Component
+- Number Checker Component
+- Multi-line Input Component
+- Maximum Number Component
+- Map Component
+- Justgiving Donate Component
+- Image Gallery Component
+- Header Component
+- Fireworks Component
+- Component Template Component
+- Button Component
+- Average Number Component
+- Audio Player Component
+- Flickr Component
+
 ### Payments & Transactions
 * Bitcoin
 * PagSeguro
