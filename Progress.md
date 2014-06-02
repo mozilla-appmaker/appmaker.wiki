@@ -43,6 +43,7 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 ### Events held
 * UNICEF SoccerAid user-testing and co-design workshop (London, UK)
  * Result in executive summary format: https://github.com/mozilla-appmaker/appmaker/issues/1325
+
 ![UNICEF Workshop: somber like Breakfast Club](https://dl.dropboxusercontent.com/u/7054348/UNICEF-workshop.jpg)
 
 ### Followups
