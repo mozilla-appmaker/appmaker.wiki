@@ -1,4 +1,4 @@
-# Milestone 0 (ø零)
+# Heartbeat 0 (ø零)
 
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state=open
 
