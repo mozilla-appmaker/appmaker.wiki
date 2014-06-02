@@ -22,6 +22,8 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 * Mobile ideation/design/hacking Teaching Kits created: https://jess.makes.org/thimble/MTMyMzM2ODQ0OA==/mobile-design-kit
 * New branding kit started
 ![Branding Kit](https://dl.dropboxusercontent.com/u/7054348/logo_brickphone_condensed.jpg)
+* Counter app tutorial Thimble make created: http://secretrobotron.makes.org/thimble/MTEyMTM4NjQ5Ng==/lets-make-a-counter-app_
+![Appmaker Counter tutorial side-by-side](https://cloud.githubusercontent.com/assets/403231/3118408/36dfe8b6-e73c-11e3-98c0-bd462ce694f7.jpg)
 
 ### Bug Fixes
 * Fixed "WebmakerAuthClient is not a constructor" startup crash
