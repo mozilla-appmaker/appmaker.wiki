@@ -3,7 +3,7 @@
 * Project leads: Bobby, Fuzzy, Bevan
 * Notable materials
  * Counter App tutorial: http://secretrobotron.makes.org/thimble/MTEyMTM4NjQ5Ng==/lets-make-a-counter-app_
-* Followup: https://github.com/mozilla-appmaker/appmaker/issues/1325
+* Results & Followup: https://github.com/mozilla-appmaker/appmaker/issues/1325
 
 ####__June 12th__ - (San Francisco) BAVC
 * Summary:
