@@ -16,12 +16,12 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 * README updated with webmaker login environment instructions for developers
 * Able to publish apps and remix them with user (non-core) components
 * MakeAPI integration verified
+* New branding kit started
+![Branding Kit](https://dl.dropboxusercontent.com/u/7054348/logo_brickphone_condensed.jpg)
 * Windows development problems addressed
 * Designer recognizes Thimble makes as components
 * More channels are available for connecting components
 * Mobile ideation/design/hacking Teaching Kits created: https://jess.makes.org/thimble/MTMyMzM2ODQ0OA==/mobile-design-kit
-* New branding kit started
-![Branding Kit](https://dl.dropboxusercontent.com/u/7054348/logo_brickphone_condensed.jpg)
 * Counter app tutorial Thimble make created: http://secretrobotron.makes.org/thimble/MTEyMTM4NjQ5Ng==/lets-make-a-counter-app_
 ![Appmaker Counter tutorial side-by-side](https://cloud.githubusercontent.com/assets/403231/3118408/36dfe8b6-e73c-11e3-98c0-bd462ce694f7.jpg)
 
