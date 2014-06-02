@@ -5,7 +5,10 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 ## Goals
 * Start webmaker platform integration
 * Land component data support
-* 
+* Implement metrics and feedback support
+* Build UNICEF/PayPal support
+* Add more component communication channels
+* Create new template apps (whimsy components and game app template)
 
 ### Features / Enhancements
 * Data UI, collections, schema management, and events system implemented
