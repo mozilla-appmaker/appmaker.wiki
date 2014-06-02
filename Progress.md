@@ -42,11 +42,12 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 * PayPal Mobile Express (UNICEF): https://github.com/secretrobotron/component-paypalexpress
 * SoccerAid (UNICEF): https://github.com/secretrobotron/component-socceraid
 
-### Events held
+### Events held and planned
 * UNICEF SoccerAid user-testing and co-design workshop (London, UK)
  * Result in executive summary format: https://github.com/mozilla-appmaker/appmaker/issues/1325
-
 ![UNICEF Workshop: somber like Breakfast Club](https://dl.dropboxusercontent.com/u/7054348/UNICEF-workshop.jpg)
+* MozCamp Beta (Bangalore, India)
+ * Session description Thimble make created: https://amira.makes.org/thimble/LTU4OTIzNDE3Ng==/mozcamp-appmaker-session-teaching-kit-template
 
 ### Followups
 * Better MakeAPI integration (author/remixurl/editurl support)
