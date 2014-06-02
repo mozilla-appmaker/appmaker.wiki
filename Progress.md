@@ -43,10 +43,10 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 * SoccerAid (UNICEF): https://github.com/secretrobotron/component-socceraid
 
 ### Events held and planned
-* UNICEF SoccerAid user-testing and co-design workshop (London, UK)
+* UNICEF SoccerAid user-testing and co-design workshop (May 17, London, UK)
  * Result in executive summary format: https://github.com/mozilla-appmaker/appmaker/issues/1325
 ![UNICEF Workshop: somber like Breakfast Club](https://dl.dropboxusercontent.com/u/7054348/UNICEF-workshop.jpg)
-* MozCamp Beta (Bangalore, India)
+* MozCamp Beta (June 20, Bangalore, India)
  * Session description Thimble make created: https://amira.makes.org/thimble/LTU4OTIzNDE3Ng==/mozcamp-appmaker-session-teaching-kit-template
 
 ### Followups
