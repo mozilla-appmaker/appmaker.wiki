@@ -17,6 +17,8 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state
 * Designer recognizes Thimble makes as components
 * More channels are available for connecting components
 * Mobile ideation/design/hacking Teaching Kits created: https://jess.makes.org/thimble/MTMyMzM2ODQ0OA==/mobile-design-kit
+* New branding kit started
+![Branding Kit](https://dl.dropboxusercontent.com/u/7054348/logo_brickphone_condensed.jpg)
 
 ### Bug Fixes
 * Fixed "WebmakerAuthClient is not a constructor" startup crash
