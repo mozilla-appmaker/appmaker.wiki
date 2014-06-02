@@ -3,7 +3,9 @@
 * Project leads: Bobby, Fuzzy, Bevan
 * Notable materials
  * Counter App tutorial: http://secretrobotron.makes.org/thimble/MTEyMTM4NjQ5Ng==/lets-make-a-counter-app_
-* Results & Followup: https://github.com/mozilla-appmaker/appmaker/issues/1325
+* Results & Followup:
+ * Executive Summary: https://github.com/mozilla-appmaker/appmaker/issues/1325
+ * UNICEF SoccerAid Pledging app: http://bit.ly/1kFXr0U
 
 ####__June 12th__ - (San Francisco) BAVC Youth Radio
 * Summary: Appmaker user-testing with  BAVC's Youth Radio members
