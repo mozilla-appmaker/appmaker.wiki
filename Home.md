@@ -9,3 +9,5 @@ Welcome to the appmaker wiki!
 [Application Layout](/mozilla/appmaker/wiki/application-layout)
 
 [Current Components Repo List](/mozilla/appmaker/wiki/current-repo-list)
+
+[Events Calendar](https://github.com/mozilla-appmaker/appmaker/wiki/Events)
