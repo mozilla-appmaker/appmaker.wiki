@@ -96,3 +96,35 @@ var field = schema.getFields()[0];
 ### propertychange
 
 `detail.changed`
+
+# What Simon Hopes It'll Look Like:
+
+```Javascript
+var collections = document.querySelector("ceci-collection");
+
+collections.addCollection('things');
+
+collecitons.things.addField('name', collections.kinds.Text);
+collecitons.things.addField('value', collections.kinds.Number);
+
+collections.things.fields 
+=> { // dunno if this is right
+    name: collections.kinds.Text
+    value: collections.kinds.Number
+  }
+]
+
+collections.things // returns localStorage['ceci-collection-things']
+=> [
+]
+
+collections.things.push({
+  name: "Fart Machine",
+  value: Infinity
+});
+
+collections.things
+=> [
+  {name: "Fart Machine", value: Infinity}
+]
+```
