@@ -12,15 +12,15 @@ var collections = document.querySelector("ceci-collections");
 ## Collection Functions
 `collections.addSchema(name)`
 
-`collections.removeSchema(schemaid)`
+`collections.removeSchema(name)`
 
-`collections.getSchema(schemaid)`
+`collections.getSchema(name)`
 
 `collections.getSchemas()`
 
-`collections.getField(schemaid, fieldid)`
+`collections.getField(schemaname, fieldname)`
 
-`collections.getFields(schemaid)`
+`collections.getFields(name)`
 
 ## Collection Events
 Listen for changes in schema or data. You can add events using `collections.addEventListener(event, function(detail) {})`
@@ -42,9 +42,9 @@ var schema = collection.getSchemas()[0];
 
 `schema.addField(name)`
 
-`schema.removeField(fieldid)`
+`schema.removeField(name)`
 
-`schema.getField(fieldid)`
+`schema.getField(name)`
 
 `schema.getFields()`
 
@@ -89,7 +89,7 @@ var field = schema.getFields()[0];
 
 `field.name`
 
-`field.getSchemaId()`
+`field.getSchemaName()`
 
 ## Field Events
 
