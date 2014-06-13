@@ -128,3 +128,7 @@ collections.things
   {name: "Fart Machine", value: Infinity}
 ]
 ```
+
+# Note from david
+
+Experience w/ FFOS has shown that synchronous calls to localStorage are a performance Bad Idea™.  I would suggest using http://mozilla.github.io/localForage/ instead as the backend API, as that will force async.  This will have implications for the API that @simonwex asks for.
