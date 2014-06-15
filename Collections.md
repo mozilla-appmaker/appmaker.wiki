@@ -132,3 +132,5 @@ collections.things
 # Note from david
 
 Experience w/ FFOS has shown that synchronous calls to localStorage are a performance Bad Idea™.  I would suggest using http://mozilla.github.io/localForage/ instead as the backend API, as that will force async.  This will have implications for the API that @simonwex asks for.
+
+Some apps are usable within the designer, and in particular data can be populated within both the component properties editor and using the apps themselves.  I think we should think a bit about whether/how the component author and app author can manage that workflow.  A first draft would be to ask, on publishing, which of the collections the app developer wants to "ship with the app", and have the app serialization/deserialization code take that data and stuff it in phone-side storage on first run. 
