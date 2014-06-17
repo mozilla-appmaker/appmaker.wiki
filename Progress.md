@@ -1,3 +1,69 @@
+# Heartbeat α (א一)
+
+* Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=28&state=open
+* Workweek: https://github.com/mozilla-appmaker/appmaker/issues?milestone=32&state=open
+![Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg)
+
+## Goals
+* 
+
+### Features / Enhancements
+* Created 5 new sample apps!
+* Enabled localization for install.ejs.
+* Enabled fake, local S3 functionality with noxmox.
+* Cleaned up sample.env for easier contributor startup.
+* Allowed clicking on phone title to rename app.
+* Simplified install, manifest and app urls.
+* Added "Run in Browser" option to app install pages.
+* Added QR Codes for quickly using and installing apps on phones.
+* Captured backspace key to prevent leaving the page when designing an app.
+* Enhanced default server security features (IEXSS, XFO, HSTS).
+* Updated MakeAPI-client.
+* Added spinner for when user is waiting for app to install on a phone.
+* Wrote documentation for [data collections](https://github.com/mozilla-appmaker/appmaker/wiki/Collections). 
+* Tested Webmaker Referral ID system integration.
+* Created 1st Run Experience storyboards.
+* Created 1st Run Experience user personas.
+* Drafted plan for Appmaker on Webmaker.org.
+* Drafted plan for new Appmaker landing page on webmaker.org/appmaker.
+* Created a default image for Bricks without a thumbnail.
+* Created a [MozCamp event start page](https://appmaker-integration.herokuapp.com/start.html) featuring contribution paths and starter apps.
+* Created a [MozCamp session teaching kit](https://secretrobotron.makes.org/thimble/LTYyMjMyOTg1Ng==/mozcamp-appmaker-session-teaching-kit-template) (draft).
+* Created a [component-editing tutorial](https://thimble.webmaker.org/en-US/project/60763/edit) for MozCamp.
+* Created a ["Future of Appmaker" survey](https://docs.google.com/forms/d/1JaOU610SCp7nK_cjC9ByUdWTzUtGgMKfGhQdUKfRKSY/viewform) for MozCamp and Mobile Opportunity research.
+* New branding finalized.
+
+(https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/appmaker_logo.png)
+
+
+### Bug Fixes
+* Fixed CSS in Text Input Brick.
+* Fixed CSS in Header Brick.
+* Made saved app list scrollable.
+* Cleaned up CSS on publish and install pages.
+* Used better edit url, user name, and app name in MakeAPI publishing.
+* Fixed Page/Card visibility and functionality (missing tabs).
+* Improved and fixed general designer HTML/CSS.
+* Prevented empty channel menus from appearing.
+* Provided better UX for switched-off channels.
+* Changed placekitten image load to be secure in Image Brick.
+* Fixed multiple low-level Polymer/CustomElements browser-compatibility and update problems.
+* Fixed error from clicking 'cancel' on the Rename App prompt.
+* Enabled email on integration server.
+* Fixed handle in Camera Brick.
+* Fixed source URL display in Camera Brick.
+* Fixed Firefox compatibility problems in Camera Brick.
+* Circumvented some require.js loading issues.
+
+### Bricks published
+* 
+
+### Events held and planned
+* 
+
+### Followups
+* 
+
 # Heartbeat 0 (ø零)
 
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state=open
