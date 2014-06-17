@@ -100,7 +100,7 @@
 * MozCamp Beta India in Bangalore (June 19th - 22nd)
 
 ### Followups
-* Continue work on Webmaker.org presence [#1023960](https://bugzilla.mozilla.org/show_bug.cgi?id=1023960)
+* Continue work on Webmaker.org presence [#1023960](https://bugzilla.mozilla.org/show_bug.cgi?id=1023960) and [#1023521](https://bugzilla.mozilla.org/show_bug.cgi?id=1023521)
 * Continue work on First Run Experience and Landing Page [#1362](https://github.com/mozilla-appmaker/appmaker/issues/1362) [#1345](https://github.com/mozilla-appmaker/appmaker/issues/1345) [#1397](https://github.com/mozilla-appmaker/appmaker/issues/1397)
 * Shave down load times for development and especially production
 * Remove unnecessary requests by bundling resources
