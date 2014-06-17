@@ -6,10 +6,17 @@
 * Workweek: https://github.com/mozilla-appmaker/appmaker/issues?milestone=32&state=open
 
 ## Goals
-* 
+* Make the CRUD + install + share experience smooth for users in the designer
+* Create teaching material for MozCamp Beta India and Technovation workshops
+* Create and publish 5 starter apps
+* Complete Webmaker platform integration (Login, publishing to MakeAPI)
+* Align Webmaker.org presence (and testing) & branding
+* Support non-`en_US` component locales in Bricks
+
 
 ### Features / Enhancements
-* Created 5 new sample apps! <iframe class="vine-embed" src="https://vine.co/v/MjxBZWrZuHp/embed/simple" width="600" height="600" frameborder="0"></iframe><script async src="//platform.vine.co/static/scripts/embed.js" charset="utf-8"></script>
+<img align="right" alt="Luke's \"Jazz Hands\" App" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/Screenshot+2014-06-17+10.14.27.png">
+* Created [5 new sample apps](https://vine.co/v/MjxBZWrZuHp)!
 * Enabled localization for install.ejs.
 * Enabled fake, local S3 functionality with noxmox.
 * Cleaned up sample.env for easier contributor startup.
