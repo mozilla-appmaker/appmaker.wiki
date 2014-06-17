@@ -39,6 +39,7 @@
 * Created a [MozCamp session teaching kit](https://secretrobotron.makes.org/thimble/LTYyMjMyOTg1Ng==/mozcamp-appmaker-session-teaching-kit-template) (draft).
 * Created a [component-editing tutorial](https://thimble.webmaker.org/en-US/project/60763/edit) for MozCamp.
 * Created a ["Future of Appmaker" survey](https://docs.google.com/forms/d/1JaOU610SCp7nK_cjC9ByUdWTzUtGgMKfGhQdUKfRKSY/viewform) for MozCamp and Mobile Opportunity research.
+* Created a [Appmaker User Testing Thimble make](https://emgollie.makes.org/thimble/LTkyNDUxNjM1Mg==/technovation-appmaker-session-teaching-kit-template) for Technovation workshop (and MozCamp).
 * New branding finalized.
 
 ### Bug Fixes
