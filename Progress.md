@@ -101,7 +101,7 @@
 
 ### Followups
 * Continue work on Webmaker.org presence [#1023960](https://bugzilla.mozilla.org/show_bug.cgi?id=1023960)
-* Continue work on First Run Experience and Landing Page #1362 #1345 #1397
+* Continue work on First Run Experience and Landing Page [#1362](https://github.com/mozilla-appmaker/appmaker/issues/1362) [#1345](https://github.com/mozilla-appmaker/appmaker/issues/1345) [#1397](https://github.com/mozilla-appmaker/appmaker/issues/1397)
 * Shave down load times for development and especially production
 * Remove unnecessary requests by bundling resources
 * Figure out how to see an in-progress app with in-progress components on a phone (for quicker development)
