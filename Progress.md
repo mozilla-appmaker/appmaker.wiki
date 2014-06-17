@@ -94,14 +94,23 @@
 * __[component-audio](https://github.com/mozilla-appmaker/component-audio)__: Audio Brick for audio clip playback.
 
 ### Events held and planned
-* 
-<img width="500" align="right" alt="Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg">
-<br clear="all"/>
-
+<img width="400" align="right" alt="Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg">
+* Appmaker workweek in Mozilla Vancouver (June 9th - 13th)
+* Technovation Workshop at Mozilla San Francisco (June 17th)
+* MozCamp Beta India in Bangalore (June 19th - 22nd)
 
 ### Followups
-* 
+* Continue work on Webmaker.org presence [#1023960](https://bugzilla.mozilla.org/show_bug.cgi?id=1023960)
+* Continue work on First Run Experience and Landing Page #1362 #1345 #1397
+* Shave down load times for development and especially production
+* Remove unnecessary requests by bundling resources
+* Figure out how to see an in-progress app with in-progress components on a phone (for quicker development)
+* Figure out a good offline app starter pack (and components) -- can we do completely-offline?
+* Play with on-phone authoring environments
+* Work on syncing localstorage data across multiple instances of same app (one data set, multiple users)
 
+
+<br clear="all"/>
 # Heartbeat 0 (ø零)
 
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=26&state=open
