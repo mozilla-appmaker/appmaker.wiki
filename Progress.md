@@ -33,7 +33,7 @@
 * Created a ["Future of Appmaker" survey](https://docs.google.com/forms/d/1JaOU610SCp7nK_cjC9ByUdWTzUtGgMKfGhQdUKfRKSY/viewform) for MozCamp and Mobile Opportunity research.
 * New branding finalized.
 
-(https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/appmaker_logo.png)
+![New Appmaker branding](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/appmaker_logo.png)
 
 
 ### Bug Fixes
