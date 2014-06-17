@@ -65,7 +65,7 @@
 
 ### Events held and planned
 * 
-![Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg)
+<img align="right" alt="Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg">
 
 
 ### Followups
