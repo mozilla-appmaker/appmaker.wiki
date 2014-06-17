@@ -60,12 +60,42 @@
 * Fixed Firefox compatibility problems in Camera Brick.
 * Circumvented some require.js loading issues.
 
+### Starter apps published
+* [Make Music](http://succinct-tub-861.appalot.me/install)
+* [Draw with Friends](http://screeching-north-733.appalot.me/install)
+* [Track Progress](http://wicked-animal-644.appalot.me/install)
+* [Play Hot Potato](http://enchanted-picture-406.appalot.me/install) 
+* [Celebrate!](http://frail-test-931.appalot.me/install)
+
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/sequencer.jpg">
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/chat.jpg">
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/dailygraph.jpg">
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/hotpotato.jpg">
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/celebratesounds.jpg">
+
 ### Bricks published
-* 
+* __[component-double-button](https://github.com/mozilla-appmaker/component-double-button)__: A Brick with two side-by-side buttons.
+* __[component-chart](https://github.com/mozilla-appmaker/component-chart)__: A Brick for showing stats over time.
+* __[component-daily-counter](https://github.com/mozilla-appmaker/component-daily-counter)__: A Brick for counting and storing daily progress.
+* __[component-channel-gate](https://github.com/mozilla-appmaker/component-channel-gate)__: A brick for Mozilla Appmaker that takes an incoming signal and routes it to a channel selected by the app user.
+* __[component-pad-grid](https://github.com/mozilla-appmaker/component-pad-grid)__: A launch-type pad Brick.
+* __[component-notebook](https://github.com/mozilla-appmaker/component-notebook)__: A notebook Brick for storing daily notes.
+* __[component-combiner](https://github.com/mozilla-appmaker/component-combiner)__: A Brick which transforms multiple input channels into one output channel.
+* __[component-sequencer](https://github.com/mozilla-appmaker/component-sequencer)__: An instrument sequencer Brick.
+* __[component-jazzhands](https://github.com/mozilla-appmaker/component-jazzhands)__: Jazzhands!
+* __[component-cowbell](https://github.com/mozilla-appmaker/component-cowbell)__: More cowbell.
+* __[component-meatspaces-messages](https://github.com/mozilla-appmaker/component-meatspaces-messages)__: A Brick for reading messages from a Meatspaces chat server.
+* __[component-microphone-button](https://github.com/mozilla-appmaker/component-microphone-button)__: A Brick for recording microphone input.
+* __[component-canvas](https://github.com/mozilla-appmaker/component-canvas)__: A Brick for letting users draw and export images.
+* __[component-kickdrum](https://github.com/mozilla-appmaker/component-kickdrum)__: A kick drum Brick.
+* __[component-snaredrum](https://github.com/mozilla-appmaker/component-snaredrum)__: A snare drum Brick.
+* __[component-meatspaces-input](https://github.com/mozilla-appmaker/component-meatspaces-input)__: A Brick for sending messages to a specific Meatspaces chat server.
+* __[component-hot-potato](https://github.com/mozilla-appmaker/component-hot-potato)__: A Hot Potato game Brick.
+* __[component-audio](https://github.com/mozilla-appmaker/component-audio)__: Audio Brick for audio clip playback.
 
 ### Events held and planned
 * 
-<img style="width: 200px;" align="right" alt="Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg">
+<img width="500" align="right" alt="Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg">
 <br clear="all"/>
 
 
