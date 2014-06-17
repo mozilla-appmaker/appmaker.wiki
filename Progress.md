@@ -1,14 +1,15 @@
 # Heartbeat α (א一)
 
+![New Appmaker branding](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/appmaker_logo.png)
+
 * Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=28&state=open
 * Workweek: https://github.com/mozilla-appmaker/appmaker/issues?milestone=32&state=open
-![Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg)
 
 ## Goals
 * 
 
 ### Features / Enhancements
-* Created 5 new sample apps!
+* Created 5 new sample apps! <iframe class="vine-embed" src="https://vine.co/v/MjxBZWrZuHp/embed/simple" width="600" height="600" frameborder="0"></iframe><script async src="//platform.vine.co/static/scripts/embed.js" charset="utf-8"></script>
 * Enabled localization for install.ejs.
 * Enabled fake, local S3 functionality with noxmox.
 * Cleaned up sample.env for easier contributor startup.
@@ -32,9 +33,6 @@
 * Created a [component-editing tutorial](https://thimble.webmaker.org/en-US/project/60763/edit) for MozCamp.
 * Created a ["Future of Appmaker" survey](https://docs.google.com/forms/d/1JaOU610SCp7nK_cjC9ByUdWTzUtGgMKfGhQdUKfRKSY/viewform) for MozCamp and Mobile Opportunity research.
 * New branding finalized.
-
-![New Appmaker branding](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/appmaker_logo.png)
-
 
 ### Bug Fixes
 * Fixed CSS in Text Input Brick.
@@ -60,6 +58,8 @@
 
 ### Events held and planned
 * 
+![Brett, Scott, and Luke working on an app concept in Vancouver at an Appmaker workweek](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/20140609_152126%281%29.jpg)
+
 
 ### Followups
 * 
