@@ -1,3 +1,50 @@
+# Heartbeat β (ב二)
+
+Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=1&state=open
+
+## Goals
+
+## Features/Enhancements
+* Updated `webmaker-auth-client` and `webmaker-analytics`.
+* Cleaned up channel menu UI and interaction.
+* Added logo loading progress bar for published apps before they're ready.
+* Cleaned up the remix screen in published apps.
+* Inserted new branding in as many places as possible.
+* Added Google Analytics environment variable to have GA work on prod and integration.
+* Enhanced MakeAPI payload with proper title, author, and webmaker.org profile link.
+* Added English localization for Bricks created in last milestone.
+* Created [Localize Brick](https://www.npmjs.org/package/localize-brick) module which creates localization files for Bricks that don't have any yet.
+* Developed landing page design and copy.
+* Added z-index change to bring component to foreground when they're selected.
+* Allowed channel menus to close when user clicks elsewhere on the screen.
+* Decided on `makes.org` url scheme for apps.
+* Added timestamps to user's app and components in database.
+* Added better information to installation screen about published apps.
+* Added Brick search and categorization.
+* Added a favicon based on new branding. ![](https://appmaker-integration.herokuapp.com/images/favicon.png)
+
+## Bug Fixes
+* Fixed remixurl for apps sent to MakeAPI.
+* Fixed z-index problems preventing users from being able to select channels in channel menu.
+* Fixed Spacer Brick height bug.
+* Transitioned to `localStorage` from of `sessionStorage` for storing app data.
+* Fixed channel menu alignment.
+* Added functionality to clear editor (right) tray when "New App" is clicked.
+* Fixed Header Brick styling (for Chrome).
+* Fixed Text Input Brick button text.
+* Allowed Bricks to not publish any broadcasts/listeners/attributes.
+* Audited and fixed calls to `async`.
+
+## Starter apps published
+
+## Bricks published
+* [component-todo-list](https://github.com/mozilla-appmaker/component-todo/): A Brick which tracks and maintains to-do list items.
+
+## Events held and planned
+
+## Followups
+
+
 # Heartbeat α (א一)
 
 ![New Appmaker branding](https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-content/appmaker_logo.png)
