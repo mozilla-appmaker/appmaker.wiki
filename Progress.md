@@ -47,11 +47,11 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 ### Mozcamp Beta India (June 19th-22nd)
 
 ### Technovation Workshop (June 17th)
-<img width="450" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Screenshot+2014-06-27+14.35.09.png">
+<img width="450" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg">
 
 ## Cool Demos
-### Simon Wex's Surmanation Music App
-<img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Demos/surman-music-demo-frames.gif">
+### Simon Wex's Surmanation "R is for Remix" Music App
+<a href="https://www.youtube.com/watch?v=4B-eV8Oc4Ok"><img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Demos/surman-music-demo-frames.gif"></a>
 
 ## Followups
 
