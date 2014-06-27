@@ -36,11 +36,22 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 * Audited and fixed calls to `async`.
 
 ## Starter apps published
+* [Bucket List](http://callous-angle-789.appalot.me/install)
+
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Starter+Apps/Screenshot+2014-06-27+14.35.09.png">
 
 ## Bricks published
 * [component-todo-list](https://github.com/mozilla-appmaker/component-todo/): A Brick which tracks and maintains to-do list items.
 
 ## Events held and planned
+### Mozcamp Beta India (June 19th-22nd)
+
+### Technovation Workshop (June 17th)
+<img width="450" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Screenshot+2014-06-27+14.35.09.png">
+
+## Cool Demos
+### Simon Wex's Surmanation Music App
+<img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Demos/surman-music-demo-frames.gif">
 
 ## Followups
 
