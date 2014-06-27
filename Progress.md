@@ -59,6 +59,8 @@ to-do list items.
 
 <img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/20140620_154825.jpeg" align="right">
 
+<a href="https://www.youtube.com/watch?v=Kmozn-7Zvxg"><img src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/Screenshot+2014-06-27+16.29.49.png" width="500"></a>
+
 <br clear="all">
 
 ### Technovation Workshop (June 17th)
