@@ -23,7 +23,9 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 * Added timestamps to user's app and components in database.
 * Added better information to installation screen about published apps.
 * Added Brick search and categorization.
-* Added a favicon based on new branding. ![](https://appmaker-integration.herokuapp.com/images/favicon.png)
+* <img src="https://appmaker-integration.herokuapp.com/images/favicon.png" align="right"> Added a favicon based on new branding.
+
+<br clear="all">
 
 ## Bug Fixes
 * Fixed remixurl for apps sent to MakeAPI.
