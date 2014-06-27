@@ -43,8 +43,11 @@ to-do list items.
 
 ## Starter apps published
 * [Bucket List](http://callous-angle-789.appalot.me/install)
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Starter+Apps/Screenshot+2014-06-27+14.35.09.png" align="right">
 @ScottDowne created an app to track items on your bucket list, which uses his [ToDo List Brick](https://github.com/mozilla-appmaker/component-todo/).
-<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Starter+Apps/Screenshot+2014-06-27+14.35.09.png">
+[Install it here.](http://callous-angle-789.appalot.me/install)
+[Remix it here.](https://appmaker-integration.herokuapp.com/designer?remix=http%253A%252F%252Fcallous-angle-789.appalot.me%252Fapp)
+
 
 <br clear="all">
 
