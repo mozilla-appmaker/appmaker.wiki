@@ -1,5 +1,5 @@
 # Heartbeat β (ב二)
-
+<img width="350" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right">
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=1&state=open
 
 ## Goals
@@ -45,9 +45,10 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 
 ## Events held and planned
 ### Mozcamp Beta India (June 19th-22nd)
+<img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/Screen+Shot+2014-06-21+at+9.18.19+AM.png" align="right">
 
 ### Technovation Workshop (June 17th)
-<img width="450" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg">
+<img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg" align="right">
 
 ## Cool Demos
 ### Simon Wex's Surmanation "R is for Remix" Music App
