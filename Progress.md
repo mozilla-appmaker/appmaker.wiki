@@ -60,7 +60,7 @@ to-do list items.
 <br clear="all">
 
 ### Technovation Workshop (June 17th)
-<img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg" align="right">
+<img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg" align="right">
 
 <br clear="all">
 
