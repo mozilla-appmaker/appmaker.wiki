@@ -38,7 +38,7 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 ## Starter apps published
 * [Bucket List](http://callous-angle-789.appalot.me/install)
 
-<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Starter+Apps/Screenshot+2014-06-27+14.35.09.png" align="right">
+<img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Starter+Apps/Screenshot+2014-06-27+14.35.09.png">
 
 ## Bricks published
 * [component-todo-list](https://github.com/mozilla-appmaker/component-todo/): A Brick which tracks and maintains to-do list items.
