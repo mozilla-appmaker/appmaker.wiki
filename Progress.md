@@ -37,13 +37,16 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 * Allowed Bricks to not publish any broadcasts/listeners/attributes.
 * Audited and fixed calls to `async`.
 
+## Bricks published
+* [component-todo-list](https://github.com/mozilla-appmaker/component-todo/): A Brick which tracks and maintains 
+to-do list items.
+
 ## Starter apps published
 * [Bucket List](http://callous-angle-789.appalot.me/install)
-
+@ScottDowne created an app to track items on your bucket list, which uses his [ToDo List Brick](https://github.com/mozilla-appmaker/component-todo/).
 <img width="200" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Starter+Apps/Screenshot+2014-06-27+14.35.09.png">
 
-## Bricks published
-* [component-todo-list](https://github.com/mozilla-appmaker/component-todo/): A Brick which tracks and maintains to-do list items.
+<br clear="all">
 
 ## Events held and planned
 ### Mozcamp Beta India (June 19th-22nd)
