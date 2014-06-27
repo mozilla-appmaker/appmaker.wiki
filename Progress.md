@@ -47,7 +47,8 @@ Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=
 
 ## Events held and planned
 ### Mozcamp Beta India (June 19th-22nd)
-<img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/Screen+Shot+2014-06-21+at+9.18.19+AM.png" align="right">
+<img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/Screen+Shot+2014-06-21+at+9.18.19+AM.png" align="right">
+<img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/20140620_154825.jpeg" align="left">
 
 ### Technovation Workshop (June 17th)
 <img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg" align="right">
