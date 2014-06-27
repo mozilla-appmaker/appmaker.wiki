@@ -1,4 +1,5 @@
 # Heartbeat β (ב二)
+<img width="500" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/14281742999_971ac3415b_h+copy.jpg">
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=1&state=open
 
 ## Goals
