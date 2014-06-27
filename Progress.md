@@ -1,10 +1,10 @@
 # Heartbeat β (ב二)
-<img width="350" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right">
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=1&state=open
 
 ## Goals
 
 ## Features/Enhancements
+<img width="350" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right">
 * Updated `webmaker-auth-client` and `webmaker-analytics`.
 * Cleaned up channel menu UI and interaction.
 * Added logo loading progress bar for published apps before they're ready.
