@@ -60,13 +60,11 @@ to-do list items.
 
 ## Events held and planned
 ### Mozcamp Beta India (June 19th-22nd)
-<a href="https://www.youtube.com/watch?v=Kmozn-7Zvxg"><img src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/Screenshot+2014-06-27+16.29.49.png" width="500"></a>
-
 <img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/Screen+Shot+2014-06-21+at+9.18.19+AM.png" align="right">
 
 <img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/20140620_154825.jpeg" align="right">
 
-Indian Mozilla community members assembled in Bangalore to run workshops on contribution to current and future Mozilla projects. Appmaker blazed the trail, welcoming everyone at the first session. (_Click on the image above to see a video of @amirad running an Appmaking spectrogram activity._)
+Indian Mozilla community members assembled in Bangalore to run workshops on contribution to current and future Mozilla projects. Appmaker blazed the trail, welcoming everyone at the first session. (_Check out [this video of @amirad running an Appmaking spectrogram](https://www.youtube.com/watch?v=Kmozn-7Zvxg) activity._)
 
 A few members took the time to summarize their experience, like [Abhishek on his blog](http://abhishekvp.wordpress.com/2014/06/24/mozcamp-india-beta-2014/), and [Amira Dhalla on her blog](http://amiradhalla.com/2014/06/30/appmaking-at-mozcamp-in-bangalore/).
 <br clear="all">
