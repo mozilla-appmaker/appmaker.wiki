@@ -67,10 +67,14 @@ to-do list items.
 Indian Mozilla community members assembled in Bangalore to run workshops on contribution to current and future Mozilla projects. Appmaker blazed the trail, welcoming everyone at the first session. (_Check out [this video of @amirad running an Appmaking spectrogram](https://www.youtube.com/watch?v=Kmozn-7Zvxg) activity._)
 
 A few members took the time to summarize their experience, like [Abhishek on his blog](http://abhishekvp.wordpress.com/2014/06/24/mozcamp-india-beta-2014/), and [Amira Dhalla on her blog](http://amiradhalla.com/2014/06/30/appmaking-at-mozcamp-in-bangalore/).
+
+_Executive summary to follow!_
 <br clear="all">
 
 ### Technovation Workshop (June 17th)
 <img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg" align="right">
+
+Emily Goligoski and David Ascher ran a workshop with Iridescent's [Technovation Challenge](http://iridescentlearning.org/technovation-challenge/) finalists, in which 40+ girls provided valuable feedback about the Appmaker user experience. _Executive summary to follow!_
 
 <br clear="all">
 
