@@ -74,7 +74,9 @@ _Executive summary to follow!_
 ### Technovation Workshop (June 17th)
 <img width="400" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Technovation+Workshop/BqW2UX8CYAEJfuT.jpg_large.jpg" align="right">
 
-Emily Goligoski and David Ascher ran a workshop with Iridescent's [Technovation Challenge](http://iridescentlearning.org/technovation-challenge/) finalists, in which 40+ girls provided valuable feedback about the Appmaker user experience. _Executive summary to follow!_
+Emily Goligoski and David Ascher ran a workshop with Iridescent's [Technovation Challenge](http://iridescentlearning.org/technovation-challenge/) finalists, in which 40+ girls provided valuable feedback about the Appmaker user experience.
+
+_Executive summary to follow!_
 
 <br clear="all">
 
