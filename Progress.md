@@ -4,6 +4,11 @@
 Tracking: https://github.com/mozilla-appmaker/appmaker/issues?milestone=29&page=1&state=open
 
 ## Goals
+* Events are scheduled and teaching material is ready for Maker Party
+* First run experience leads users from Webmaker.org to making a first app
+* Feedback system (getsatisfaction) is integrated
+* CRUD+publish front-end design is completed for nimble integration
+* Components can be read from nimble.w.o
 
 ## Features/Enhancements
 <img width="350" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right">
@@ -76,6 +81,10 @@ A few members took the time to summarize their experience, like [Abhishek on his
 <a href="https://www.youtube.com/watch?v=4B-eV8Oc4Ok"><img width="600" src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/Demos/surman-music-demo-frames.gif"></a>
 
 ## Followups
+* Need to schedule Maker Party events now that teaching material is available, and we've had some practice.
+* First run experience is being built, but needs attention.
+* Feedback system plans need discussion. Essential for gathering data through Maker Party, but need to be careful of scope.
+* Some nimble implementation is completed, but it's in parts. Need to spend time next milestone to clarify or move out of scope until mid-Maker-Party.
 
 
 # Heartbeat α (א一)
