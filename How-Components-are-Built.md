@@ -194,7 +194,7 @@ The **:host** prefix inside the stylesheet directly references the component and
 
 Appmaker components support localization, naprawde - bez kitu! You can provide translations for the component's visible in-app content as well as within the designer UI for things like listener and broadcast names and editable property labels.
 
-Localization files live in the the __locale__ folder inside each component repo. There, you'll find the loczliation files that correspond to speficic languages. Let's look at the component's __en-US.json__ file - this is the US English version of the component.
+Localization files live in the the __locale__ folder inside each component repo. There, you'll find the localization files that correspond to specific languages. Let's look at the component's __en-US.json__ file - this is the US English version of the component.
 
 ```
 {
@@ -246,3 +246,15 @@ To use it in the component, you'll have to set it like this:
 ```
 this.$.welcome.innerHTML = this.getText("ceci-counter/welcome");
 ```
+
+#### Quick Setup
+If your component already has a working `<ceci-definition>`, which describes its listeners, attributes, broadcasts, tags, name, description, etc., then you can use the [`localize-brick`](https://www.npmjs.org/package/localize-brick) npm module to create a basic localization structure for you. Try this:
+
+```
+npm install -g localize-brick
+cd [your component directory]
+localize
+```
+Running the `localize` command inside a component directory will create a basic English localization file for you with the appropriate file structure.
+
+Happy localizing!
