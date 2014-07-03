@@ -1,0 +1,1 @@
+Moved to https://github.com/mozilla-appmaker/appmaker/wiki/Brick-Contribution-Workshop.
