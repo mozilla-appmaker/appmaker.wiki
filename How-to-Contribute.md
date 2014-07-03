@@ -1,6 +1,11 @@
-<img src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right" width="350">
-
 There are many ways to contribute to Appmaker. We're looking for people with interest and talent to help us build the future of the mobile web.
+
+## Hosting an Appmaker Event
+Since Appmaker is being launched as a part of [Mozilla's Maker Party](http://party.webmaker.org/), contributors are encouraged to throw Appmaker-themed events and parties. Each of the topic areas below have an activity or party suggestion. If you decide to throw an Appmaker-themed event, let us and other people know by registering on https://events.webmaker.org/.
+
+Is there something we missed? No need to restrict yourself! Contact the appmaker@mozilla.org mailing list to tell us what you want to do. We're happy to hear about how people use Appmaker and give feedback where it's wanted.
+
+<img src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right" width="350">
 
 ### Creating Apps
 We're always looking to show people new ways to interact with Appmaker. Our user community can show us how to best interact with Appmaker as a first-time user, or as someone who will use it again and again.
@@ -19,6 +24,9 @@ Try the [Component Contribution Workshop](https://github.com/mozilla-appmaker/ap
 
 ##### Already know your way around?
 For reference, the [How Components are Built](https://github.com/mozilla-appmaker/appmaker/wiki/How-Components-are-Built) wiki has lots of information about the structure of Bricks. When in doubt, contact the appmaker@mozilla.org mailing list to talk to the development team and community.
+
+#### Throw a Brick-building party!
+Of course, if you and your friends, your colleagues, your classmates, or your community members have the skills and the ideas, throw a Brick-building party! Start with some pen and paper to get your ideas in place. Discuss them, and build Bricks together! When you're done, let us know about the results on the appmaker@mozilla.org mailing list!
 
 ### Participating in Open Market Research
 Appmaker is the first incarnation of Mozilla's attempt to deliver a creative, web-driven experience for mobile devices. We can't be effective in improving Appmaker, or building mobile authoring tools without the help of our community and the wider population of mobile device users (even prospective ones). If you want to learn more about what Mozilla will be doing in the near future with mobile content creation, check out [this informational Mobile Opportunity page](https://mozilla.github.io/mobile-opportunity/).
@@ -46,5 +54,3 @@ Like the rest of Webmaker, [Appmaker is localized on the Transifex platform](htt
 
 ##### Throw a Localization Party
 If you, your friends, or your community are interested in localization in groups, you can even throw a [localization party](https://lucyeoh.makes.org/thimble/MTUwODUwNzY0OA==/host-your-own-translation-party).
-
-### Hosting an Appmaker Event
