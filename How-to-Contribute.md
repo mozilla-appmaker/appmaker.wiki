@@ -7,6 +7,7 @@ Is there something we missed? No need to restrict yourself! Contact the appmaker
 
 <img src="https://s3.amazonaws.com/cubbyhole.robothaus.org/appmaker-progress/MozCamp+Beta+India/IMG_20140620_155751.jpeg" align="right" width="350">
 
+## Activities
 ### Creating Apps
 We're always looking to show people new ways to interact with Appmaker. Our user community can show us how to best interact with Appmaker as a first-time user, or as someone who will use it again and again.
 
