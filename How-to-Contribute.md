@@ -26,7 +26,7 @@ Try the [Component Contribution Workshop](https://github.com/mozilla-appmaker/ap
 ##### Already know your way around?
 For reference, the [How Components are Built](https://github.com/mozilla-appmaker/appmaker/wiki/How-Components-are-Built) wiki has lots of information about the structure of Bricks. When in doubt, contact the appmaker@mozilla.org mailing list to talk to the development team and community.
 
-#### Throw a Brick-building party!
+##### Throw a Brick-building party!
 Of course, if you and your friends, your colleagues, your classmates, or your community members have the skills and the ideas, throw a Brick-building party! Start with some pen and paper to get your ideas in place. Discuss them, and build Bricks together! When you're done, let us know about the results on the appmaker@mozilla.org mailing list!
 
 ### Participating in Open Market Research
