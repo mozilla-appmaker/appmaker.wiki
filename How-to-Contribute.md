@@ -3,7 +3,13 @@
 There are many ways to contribute to Appmaker. We're looking for people with interest and talent to help us build the future of the mobile web.
 
 ### Creating Starter Apps
+We're always looking to show people new ways to interact with Appmaker. Our user community can show us how to best interact with Appmaker as a first-time user, or as someone who will use it again and again.
+
+##### Build an Appmaker app that we can publicize
 Does your app do something impressive, new, or hilarious? We want to hear about it! Save and publish your work, and notify the team via the appmaker@mozilla.org mailing list. We'll get in touch with you to see if your app can be hosted as one of our starter apps so other people can build off your work as their entry point into Appmaker.
+
+##### Do a Paper Prototyping activity with friends or colleagues
+Some of the best ideas for apps come out of creative thinking with simple pen, paper, and friends -- no computer or mobile device required! Using the [Mobile Design Ideation Kit](https://jess.makes.org/thimble/MTY3NTY4OTk4NA==/mobile-design-ideation-kit), discuss problems you can solve, create solutions, and prototype them on paper. Once you're done, __photograph, blog, and announce__ on the appmaker@mozilla.org mailing list!
 
 ### Building Bricks
 Bricks are the cornerstone of Appmaker functionality, and there are plenty of available for users to start exploring. But, Appmaker will only become more useful to a wider audience if skilled community members contribute Bricks with better, faster, cooler functionality.
