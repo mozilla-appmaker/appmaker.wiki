@@ -2,7 +2,7 @@
 
 There are many ways to contribute to Appmaker. We're looking for people with interest and talent to help us build the future of the mobile web.
 
-### Creating Starter Apps
+### Creating Apps
 We're always looking to show people new ways to interact with Appmaker. Our user community can show us how to best interact with Appmaker as a first-time user, or as someone who will use it again and again.
 
 ##### Build an Appmaker app that we can publicize
