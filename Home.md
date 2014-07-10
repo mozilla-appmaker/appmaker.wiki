@@ -15,6 +15,7 @@
 ## For Developers
 * [Application Layout](/mozilla-appmaker/appmaker/wiki/Appmaker-Architectural-Draft) A description of the Appmaker codebase for new developers (work in progress)
 * [Etherpads](/mozilla-appmaker/appmaker/wiki/Etherpads) A list of etherpads for minutes taken during regular Appmaker meetings.
+* [Linting](/mozilla-appmaker/appmaker/wiki/Desirable-Linting-checks) Thoughts on how to lint Ceci elements
 
 ## Links
 * [Appmaker on Webmaker.org](https://webmaker.org/appmaker)
