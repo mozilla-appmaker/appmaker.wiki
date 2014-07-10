@@ -12,7 +12,7 @@
 * [Appmaker Branding Assets](/mozilla-appmaker/appmaker/wiki/Branding) Links to available Appmaker branding assets
 
 ## For Developers
-[Application Layout](/mozilla-appmaker/appmaker/wiki/Appmaker-Architectural-Draft) A description of the Appmaker codebase for new developers (work in progress)
+* [Application Layout](/mozilla-appmaker/appmaker/wiki/Appmaker-Architectural-Draft) A description of the Appmaker codebase for new developers (work in progress)
 
 ## Links
 * [Appmaker on Webmaker.org](https://webmaker.org/appmaker)
