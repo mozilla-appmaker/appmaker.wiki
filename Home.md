@@ -10,6 +10,7 @@
 * [Brick Ideas](/mozilla/appmaker/wiki/Component-Ideas) Ideas the community has had for new Appmaker Bricks.
 * [Current Brick Repo List](/mozilla/appmaker/wiki/current-repo-list) A list of known Appmaker Bricks
 * [Appmaker Branding Assets](/mozilla-appmaker/appmaker/wiki/Branding) Links to available Appmaker branding assets
+* [Collections Documentation](/mozilla-appmaker/appmaker/wiki/Collections) Documentation for Appmaker's Data Collections API (for using app data within Bricks)
 
 ## For Developers
 * [Application Layout](/mozilla-appmaker/appmaker/wiki/Appmaker-Architectural-Draft) A description of the Appmaker codebase for new developers (work in progress)
