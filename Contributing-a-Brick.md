@@ -1,4 +1,4 @@
-So you want to make a component?
+So you want to make your own Appmaker Brick?
 That's great, we want to work with you! In this guide you'll learn  what components are, how they are built, how to make your own and finally how to submit your finished component to Appmaker.
 
 #Index
