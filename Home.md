@@ -21,3 +21,4 @@
 * [Appmaker on Webmaker.org](https://webmaker.org/appmaker)
 * [Appmaker on Mozilla wiki](https://wiki.mozilla.org/Appmaker)
 * [Mozilla Mobile Opportunity Project](https://mozilla.github.io/mobile-opportunity/)
+* [FFOS Phone Guide](https://developer.mozilla.org/en-US/Firefox_OS/Developer_phone_guide/Phone_specs)
