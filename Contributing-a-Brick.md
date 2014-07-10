@@ -3,10 +3,10 @@ That's great, we want to work with you! In this guide you'll learn  what compone
 
 #Index
 
-1. [What is a Component?](Contributing-a-component#wiki-1---what-is-a-component)
-2. [How are Components Built?](Contributing-a-component#wiki-2---how-are-components-built)
-3. [Creating your own Component](Contributing-a-component#wiki-3---creating-your-own-component)
-4. [Submitting your Component to Appmaker](Contributing-a-component#wiki-4---submitting-your-component-to-appmaker)
+1. [What is a Component?](Contributing-a-Brick#wiki-1---what-is-a-component)
+2. [How are Components Built?](Contributing-a-Brick#wiki-2---how-are-components-built)
+3. [Creating your own Component](Contributing-a-Brick#wiki-3---creating-your-own-component)
+4. [Submitting your Component to Appmaker](Contributing-a-Brick#wiki-4---submitting-your-component-to-appmaker)
 
 #1 - What is a Component
 
@@ -36,11 +36,11 @@ This convention holds true for all components, although you can link external CS
 
 ###Parts of a Component
 
-1. [Component Name](Contributing-a-component#wiki-component-name)
-2. [Broadcast Methods](Contributing-a-component#wiki-broadcast-methods)
-3. [Listener Methods](Contributing-a-component#wiki-listener-methods)
-4. [Editable Attributes](Contributing-a-component#wiki-editable-attributes)
-5. [Styling a Component](Contributing-a-component#wiki-styling-a-component)
+1. [Component Name](Contributing-a-Brick#wiki-component-name)
+2. [Broadcast Methods](Contributing-a-Brick#wiki-broadcast-methods)
+3. [Listener Methods](Contributing-a-Brick#wiki-listener-methods)
+4. [Editable Attributes](Contributing-a-Brick#wiki-editable-attributes)
+5. [Styling a Component](Contributing-a-Brick#wiki-styling-a-component)
 
 ### Component Name
 The component name must include a `ceci-` prefix and is set in two places, where it must match.
