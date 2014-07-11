@@ -103,6 +103,8 @@ Scratchpad of component ideas:
 * shake
 * steer
 * Upside down
+* rgb/hue histogram/information (http://pomax.github.io/RGBAnalyse)
+* flickr API kind of things (one component for each of the various methods?)
 
 ### Logic & Numbers
 * Random number
