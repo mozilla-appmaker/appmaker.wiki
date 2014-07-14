@@ -1,4 +1,7 @@
 <img src="https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-large.png" width="600">
+## General Info
+* [FAQ](/mozilla-appmaker/appmaker/wiki/FAQ) Lots of info about Appmaker, what it does, where it works, etc.
+
 ## News and Updates
 * [Progress Updates](/mozilla-appmaker/appmaker/wiki/Progress) Routine updates about development, events, apps, components progress. Check here for bug fixes, features, event photos, etc.
 * [Events Calendar](/mozilla-appmaker/appmaker/wiki/Events) A calendar for past and upcoming events featuring Appmaker.
