@@ -2,64 +2,64 @@
 
 A shared data storage that components can use. Example: A component that creates and stores form data, can store it in the collections so another component can see or use the same data. It'll save it, and persist between app loads.
 
-## The Collection Object
+## The Collections Object
 
 ```
 var collections = document.querySelector("ceci-collections");
 ```
-`collections` is a thing you can call collections related functions from. You can access this and use it from inside your component.
+`collections` Stores and manages all the collections available to this app. You can call collections related functions from it. You can access this and use it from inside your component.
 
 ## Collection Functions
-`collections.addSchema(name)`
+`collections.addCollection(name)`
 
-`collections.removeSchema(name)`
+`collections.removeCollection(name)`
 
-`collections.getSchema(name)`
+`collections.getCollection(name)`
 
-`collections.getSchemas()`
+`collections.getCollections()`
 
-`collections.getField(schemaname, fieldname)`
+`collections.getField(collectionname, fieldname)`
 
 `collections.getFields(name)`
 
-## Collection Events
-Listen for changes in schema or data. You can add events using `collections.addEventListener(event, function(detail) {})`
+## Collections Events
+Listen for changes in collections or data. You can add events using `collections.addEventListener(event, function(detail) {})`
 
-### schemachange
+### collectionchange
 
 `detail.added`
 `detail.removed`
 
-# Schemas
-## The Schema Object
+# Collection
+## The Collection Object
 
 ```
-var schema = collection.getSchemas()[0];
+var collection = collection.getCollection()[0];
 ```
-`schema` is a thing you can call schema related functions from. You can access this and use it from inside your component.
+`collection` Is a single collection. You can call collection related functions from it. You can access this and use it from inside your component.
 
-## Schema Functions
+## Collection Functions
 
-`schema.addField(name)`
+`collection.addField(name)`
 
-`schema.removeField(name)`
+`collection.removeField(name)`
 
-`schema.getField(name)`
+`collection.getField(name)`
 
-`schema.getFields()`
+`collection.getFields()`
 
-`schema.name`
+`collection.name`
 
-`schema.addItem(item)`
+`collection.addItem(item)`
 
-`schema.removeItem(index)`
+`collection.removeItem(index)`
 
-`schema.updateItem(index, item)`
+`collection.updateItem(index, item)`
 
-`schema.saveData()`
+`collection.saveData()`
 
-## Schema Events
-Listen for changes in schema or data. You can add events using `schema.addEventListener(event, function(detail) {})`
+## Collection Events
+Listen for changes in collection or data. You can add events using `collection.addEventListener(event, function(detail) {})`
 
 ### itemchange
 
@@ -80,7 +80,7 @@ Listen for changes in schema or data. You can add events using `schema.addEventL
 ## The Field Object
 
 ```
-var field = schema.getFields()[0];
+var field = collection.getFields()[0];
 ```
 `field` is a thing you can call field related functions from. You can access this and use it from inside your component.
 
@@ -89,7 +89,7 @@ var field = schema.getFields()[0];
 
 `field.name`
 
-`field.getSchemaName()`
+`field.getCollectionName()`
 
 ## Field Events
 
