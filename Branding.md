@@ -1,5 +1,13 @@
 # Appmaker Logo
+
+## Full
 <img src="https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-large.png" width="500">
+
 #### Formats
 * [svg](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo.svg)
 * [png](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-large.png)
+
+## Phone Only
+<img src="https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-phone-large.png" width="500">
+#### Formats
+* [png](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-phone-large.png)
