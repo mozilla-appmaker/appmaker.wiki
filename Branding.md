@@ -8,6 +8,6 @@
 * [png](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-large.png)
 
 ## Phone Only
-<img src="https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-phone-large.png" width="500">
+<img src="https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-phone-large.png" width="200">
 #### Formats
 * [png](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/appmaker-logo-phone-large.png)
