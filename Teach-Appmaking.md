@@ -8,4 +8,4 @@ We are collecting different types of materials, built by educators, and tagging 
 * **[appmaker-thinking](https://webmaker.org/en-US/search/?type=all&q=appmaker-thinking)** An app, activity or a kit that may or may not require Appmaker, but focuses on some of the cognitive understandings a maker needs to have around making for mobile devices.
 * **[appmaker-research](https://webmaker.org/en-US/search/?type=all&q=appmaker-research)** An app, activity or kit designed to collect ideas, opinions or understandings about Apps and Appmaker from people using these tools and strategies.
 
-Help us find more excellent teaching resources!
+Help us find more excellent teaching resources. [Contribute to Appmaker](/mozilla-appmaker/appmaker/wiki/How-to-Contribute)!
