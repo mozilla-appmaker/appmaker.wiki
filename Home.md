@@ -6,8 +6,10 @@
 * [Progress Updates](/mozilla-appmaker/appmaker/wiki/Progress) Routine updates about development, events, apps, components progress. Check here for bug fixes, features, event photos, etc.
 * [Events Calendar](/mozilla-appmaker/appmaker/wiki/Events) A calendar for past and upcoming events featuring Appmaker.
 
-## For Contributors
+## For Trainers and Learners
 * [Teach Appmaking](/mozilla-appmaker/appmaker/wiki/Teach-Appmaking) Resources for teaching
+
+## For Contributors
 * [How to Contribute](/mozilla-appmaker/appmaker/wiki/How-to-Contribute) Information about contributing to Appmaker
 * [How Bricks are Built](/mozilla-appmaker/appmaker/wiki/How-Bricks-are-Built) Documentation for Appmaker Bricks
 * [Contributing a component](/mozilla-appmaker/appmaker/wiki/Contributing-a-Brick) More documentation for beginner Brick developers
