@@ -1,3 +1,4 @@
+```
 //This defines our custom listeners, and specifies the event to listen depending on if the
 //device is touch capable or not
 
@@ -49,3 +50,4 @@ addCustomListener: function(el, listener){
     }
   });
 },
+```
