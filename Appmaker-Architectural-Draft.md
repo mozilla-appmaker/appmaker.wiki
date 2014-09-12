@@ -154,3 +154,9 @@ https://appmaker-components.appmaker.mozilalabs.com/index.(html/js)
 Should serve indexes of all components under each user.
 
 appmaker can just be an account without an associated persona login.
+
+# Code Helpers
+
+There are some helper functions and code patterns that Appmaker uses to make life as a developer on the codebase easier, which for the moment are housed here:
+
+* `NodeList` has an `.array()` function that turns the list into an array for normal processing, so that things like `document.querySelectorAll(...).array()` can be used instead of Array prototype rewrapping.
