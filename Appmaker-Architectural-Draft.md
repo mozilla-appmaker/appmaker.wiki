@@ -159,4 +159,16 @@ appmaker can just be an account without an associated persona login.
 
 There are some helper functions and code patterns that Appmaker uses to make life as a developer on the codebase easier, which for the moment are housed here:
 
-* `NodeList` has an `.array()` function that turns the list into an array for normal processing, so that things like `document.querySelectorAll(...).array()` can be used instead of Array prototype rewrapping.
+* `NodeList` has an `.array()` function that turns the list into an array for normal processing, so that things like `document.querySelectorAll(...).array()` can be used instead of Array prototype rewrapping. For example:
+```
+document.querySelectorAll(".hidden").forEach(function(e) {
+  e.classList.remove("hidden");
+});
+```
+instead of
+```
+var hidden = document.querySelectorAll(".hidden")
+Array.prototype.slice.call(hidden).forEach(function(e) {
+  e.classList.remove("hidden");
+});
+```
