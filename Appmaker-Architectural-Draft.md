@@ -161,7 +161,8 @@ There are some helper functions and code patterns that Appmaker uses to make lif
 
 * `NodeList` has an `.array()` function that turns the list into an array for normal processing, so that things like `document.querySelectorAll(...).array()` can be used instead of Array prototype rewrapping. For example:
 ```
-document.querySelectorAll(".hidden").array().forEach(function(e) {
+var hidden = document.querySelectorAll(".hidden").array()
+hidden.forEach(function(e) {
   e.classList.remove("hidden");
 });
 ```
