@@ -16,5 +16,7 @@
 Package of assets used to construct Appmaker pages on webmaker.org
 * [zip](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/Assets_Appmaker.zip ) 
 
-# Swag Assets## Appmaker Buttons
+# Swag Assets
+
+## Appmaker Buttons
 * [png](https://s3.amazonaws.com/org.webmaker.appmaker/static_assets/branding/mozilla-appmaker-buttons-01.png)
