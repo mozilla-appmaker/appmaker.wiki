@@ -210,4 +210,4 @@ This event is generated when a card is removed from the app's list of cards. The
 
 When you create an element that extends from the `<ceci-element>`, the code calls will (or, *should*) bubble up the hierarchy chain in a manner that is both complex and mostly irrelevant. All you need to know is that your `createElement("...")` causes the Polymer library to build your element, and at some point in the future it'll be ready. In order to schedule code that should trigger when that's the case (or immediately, after the element was marked ready) you simply pass functions into the element's `onready()` scheduler. As a diagram the flow is roughly as follows:
 
-![http://i.imgur.com/fO8UWxw.png](http://i.imgur.com/fO8UWxw.png)
+![](http://i.imgur.com/fO8UWxw.png)[link](http://i.imgur.com/fO8UWxw.png)
