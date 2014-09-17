@@ -21,6 +21,18 @@ Note that custom elements do **not** extend `ceci-element-base` directly, but in
 
 When you use a component written for the ceci framework, extending `ceci-element`, it will have access to several functions that help make the component do what it needs to do due to function inheritance that Polymer takes care of for you:
 
+### Event handlers
+
+In addition to the standard DOM event handlers that can be bound to any HTML element, `ceci-element-base` -and by extension anything that's an element based on the ceci framework- has two special event handlers for unifying touch events and mouse events: 
+
+#### on-ceci-pressdown
+
+Registering listeners for this event will run its handling code both when `touchdown` and `mousedown` events occur.
+
+#### on-ceci-pressup
+
+Registering listeners for this event will run its handling code both when `touchup` and `mouseup` events occur.
+
 ### Functions
 
 #### loadSound : function(soundName, soundPath, [app]) 
