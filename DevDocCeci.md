@@ -140,6 +140,22 @@ This component is used as extension basis for all "real" components, and doesn't
 
 In Appmaker we rely on this, by using a special `ceci-element-designer.html` file that defines a `ceci-element` that is far from empty, and adds lots of user interface options like channel selection UI and drag and drop that is only relevant for when elements are used in the Appmaker designer, but not in the final published app.
 
+## ceci-card-base.html
+
+This component defines a "page" or "screen" in an app. It has very little functionality, and similar to `ceci-element-base` vs. `ceci-element`, defines the functionality that a `<ceci-card>` element inherits. Other applications are free to create their own `ceci-card` implementation, as long as it inherits from `ceci-card-base`.
+
+### Functions
+
+#### show: function()
+
+Force this card into focus. This will hide any other card currently visible.
+
+### Events
+
+#### cardShown on `window`
+
+This event is generated when a card gains focus through an API call either to the card itself, or to the `ceci-app` function for showing cards. The `event.detail` property will be a reference to this card.
+
 ## ceci-app.html
 
 This component defines the "master container" that is an Appmaker app. Ceci-apps have an API that is mostly about card administration. The `ceci-app` element is not intended to be extended from.
