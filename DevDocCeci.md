@@ -156,6 +156,10 @@ Force this card into focus. This will hide any other card currently visible.
 
 This event is generated when a card gains focus through an API call either to the card itself, or to the `ceci-app` function for showing cards. The `event.detail` property will be a reference to this card.
 
+## ceci-card.html
+
+Like `ceci-element` this is a stub implementation and can be alternatively defined by applications that need custom functionality from cards.
+
 ## ceci-app.html
 
 This component defines the "master container" that is an Appmaker app. Ceci-apps have an API that is mostly about card administration. The `ceci-app` element is not intended to be extended from.
