@@ -58,7 +58,7 @@ The app container is the meat of the designer, and is actually simply a `<ceci-a
 
 ![http://i.imgur.com/fCGpQUL.png](http://i.imgur.com/fCGpQUL.png)
 
-The designer has its own implementation of the `<ceci-element>` custom element in the `./public/designer/components/ceci-element-designer` file, allowing it to do far more visualisation and control than a typical `ceci-element`. The designer version of the `ceci-element` comes with extra components that let you see and control the various data flow aspects of an app:
+The designer has its own implementation of the `<ceci-element>` custom element in the `./public/designer/components/ceci-element-designer.html` file, allowing it to do far more visualisation and control than a typical `ceci-element`. The designer version of the `ceci-element` comes with extra components that let you see and control the various data flow aspects of an app:
 
 * The `./public/designer/components/ceci-broadcast-vis.html` and `./public/designer/components/ceci-broadcast-vis.html` components show the inputs and outputs for a brick in colored lines with alphabetic labels.
 * The `./public/designer/components/ceci-channel-menu.html` component allows you to see which listener/broadcast functions exist, and which channels they're bound to.
