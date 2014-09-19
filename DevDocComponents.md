@@ -10,3 +10,85 @@ The appmaker project consists of three parts:
 ---
 
 # Components and their build-up
+
+Appmaker components, or bricks, are HTML5 [Custom Elements](https://w3c.github.io/webcomponents/spec/custom/) defined using the [Polymer](http://www.polymer-project.org/) framework, and enriched with some of Appmaker's `ceci` framework functions.
+
+Appmaker components all live in the `./public/bundles/components` directory, and each component lives in its own directory, named `component-...`; the button component lives in "component-button", the header component lives in "component-header", etc.
+
+Each component has to have at least a `./component.html` file, for its definition, and a `./locale/en-US.json` file for defining all the component's localizable strings.
+
+## component.html
+
+```
+<polymer-element name="ceci-..." attributes="..." extends="ceci-element">
+  <ceci-definition>
+    {
+      "tags": ["...", ...],
+      "thumbnail": "./thumbnail.png",
+      "description": "...",
+      "name": "...",
+      "broadcasts": {
+        ...
+      },
+      "listeners": {
+        ...
+      },
+      "attributes": {
+        ...
+      }
+    }
+  </ceci-definition>
+  <template>
+    <link rel="stylesheet" href="component.css"></link>
+    <!-- actual HTML code that defines the internal skeleton -->
+    <shadow></shadow>
+  </template>
+  <script>
+    Polymer('ceci-...', {
+      ready: function () {
+        this.super();
+        // your code goes here
+      },
+      attached: function () {
+        this.super();
+        // your code goes here
+      },
+      ...more yourelement.prototype functions go here...
+    });
+  </script>
+</polymer-element>
+``` 
+
+### broadcasts
+
+structure:
+
+```
+{
+  
+}
+```
+
+### listeners
+
+
+structure:
+
+```
+{
+  
+}
+```
+
+### attributes
+
+
+structure:
+
+```
+{
+  
+}
+```
+
+## locale/en-US.json
