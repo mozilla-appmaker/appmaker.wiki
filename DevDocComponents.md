@@ -92,3 +92,12 @@ structure:
 ```
 
 ## locale/en-US.json
+
+
+structure:
+
+```
+{
+  
+}
+```
