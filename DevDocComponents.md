@@ -91,6 +91,29 @@ structure:
 }
 ```
 
+### special JS when working with custom elements
+
+`this.shadowRoots`
+
+`this.shadowRoots`
+
+### Templating
+
+`{{ macro }}`
+
+macro replacements are handled automatically by Polymer
+
+
+## component.css
+
+We can inline the styling for a component using a normal `<style>...</style>` block, but it's generally easier to use a dedicated `component.css` file for housing all the style rules. Appmaker will autobundle everything up into a nicely minifiable set anyway, so keeping styling separate makes the process of working on a component easier. 
+
+### special CSS for custom elements
+
+`:host`
+
+
+
 ## locale/en-US.json
 
 
