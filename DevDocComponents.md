@@ -262,23 +262,57 @@ There are more functions for which `this.super()` may be required, but these are
 Custom elements kind of live in two worlds, unoriginally called the "light DOM", which is what the user sees in terms of the source code on a page (like `<ceci-image imageurl="..."></ceci-image>` on their screen, and the "shadow DOM", which is what the element actually consists of internally. The general idea is that inside your custom element code, you *never* have access to the light DOM: you simply set properties on the shadow DOM and those changes will make it into the light DOM depeneding on which part of your element is currently visible. In order to make that a manageable proposition, there's a few things that make accessing the shadow DOM easier. First and foremost, there's the templating `{{ macro }}` syntax, for synchronising values. However, if that's not enough (for instance, you need to generate and/or kill off DOM elements inside your shadow structure) you can access everything inside your element using the shadowroot properties (like `this.shadowRoots[0].querySelector`, for instance).
 
 
-## component.css
+## Component.css
 
 We can inline the styling for a component using a normal `<style>...</style>` block, but it's generally easier to use a dedicated `component.css` file for housing all the style rules. Appmaker will autobundle everything up into a nicely minifiable set anyway, so keeping styling separate makes the process of working on a component easier. 
 
 ### special CSS for custom elements
 
-`:host`
-
+Officially, custom elements live in their own little bubble, their internals not affected by page javascript or styling, so in order to make sure that even when shimmed through Polymer styling shims these rules are preserved, custom element styling uses a special `:host` rule, explained best over on the [polymer website](https://www.polymer-project.org/articles/styling-elements.html)
 
 
 ## locale/en-US.json
 
+Appmaker wouldn't be very interesting for the world if it was only in English, so all components in Appmaker are inherently localized by requiring there is a `./locale/en-US.json` file, which specifies the English strings for a component that are to be used by the designer, as well as the published app. This file is also used as the basis for all other localisations, keeping the keys the same but having different values. As such, keys tend to not always be the full English strings, but simply short markers that "intuitively" resolve to their strings.
 
-structure:
+For instance, let's look at the locale file for the `ceci-button` component:
 
 ```
 {
-  
+"ceci-button": "Button",
+"ceci-button/description": "Responds to clicks and taps.",
+"ceci-button/attributes/label": "Press Me",
+"ceci-button/attributes/label/label": "Label",
+"ceci-button/attributes/label/description": "Text shown on the button.",
+"ceci-button/attributes/value": "Press",
+"ceci-button/attributes/value/label": "Broadcast Value",
+"ceci-button/attributes/value/description": "Value broadcast by the button when pressed.",
+"ceci-button/attributes/textcolor/label": "Text Color",
+"ceci-button/attributes/textcolor/description": "Color of the text on the button's label.",
+"ceci-button/attributes/buttoncolor/label": "Button Color",
+"ceci-button/attributes/buttoncolor/description": "Background color of the button.",
+"ceci-button/attributes/buttonactivecolor/label": "Button Active Color",
+"ceci-button/attributes/buttonactivecolor/description": "Background color of the button while it is being pressed."
 }
 ```
+
+Some of these strings pertain to the component itself, but most pertain to making sure the attributes are localised correctly. A minimal en-US.json will contain just the element's name as it should show up in the designer, and a description of it:
+
+```
+{
+"ceci-custom-element-name": "Custom Name",
+"ceci-custom-element-name/description": "A description for this component"
+}
+```
+
+But most components that have editable attributes should also be localised, which generally take the form:
+
+```
+...
+"ceci-custom-element-name/attributes/attributename": "Default value if applicable",
+"ceci-custom-element-name/attributes/attributename/label": "Label for this attribute in the designer",
+"ceci-custom-element-name/attributes/attributename/description": "A brief description of this attribute",
+...
+
+```
+
