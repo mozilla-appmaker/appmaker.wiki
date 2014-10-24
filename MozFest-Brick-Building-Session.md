@@ -16,6 +16,12 @@ In this example, the Button Brick broadcasts a "Click" message when clicked or t
 Bricks are built with HTML, CSS & Javascript with help from a framework called 
 [Polymer](http://www.polymer-project.org/).
 
+###Creating your own Component
+
+To help you create your first component, we've provided the **[start here repo](https://github.com/mozilla-appmaker/start-here/)**. It will help you create your first component and run it locally in your environment while you're working on it. Follow the instructions in the README.md file to get started.
+
+Once you have the component running locally, you can add it to Appmaker and any changes you make to the local component files will immediately take effect in the designer.
+
 ###Introducing the Counter Brick
 We'll be looking at the Counter Brick from the [Start Here](https://github.com/mozilla-appmaker/start-here) repo.
 
