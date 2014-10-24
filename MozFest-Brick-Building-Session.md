@@ -1,7 +1,7 @@
 So you want to make your own Appmaker Brick?
 That's great, we want to work with you! In this session you'll learn  what Bricks are, how they are built, how to make your own and finally how to submit your finished Brick to Appmaker.
 
-### What is a Brick
+#1 What is a Brick
 
 Bricks are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of Bricks -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
@@ -16,7 +16,7 @@ In this example, the Button Brick broadcasts a "Click" message when clicked or t
 Bricks are built with HTML, CSS & Javascript with help from a framework called 
 [Polymer](http://www.polymer-project.org/).
 
-###Creating your own Component
+#2 Creating your own Component
 
 To help you create your first component, we've provided the **[start here repo](https://github.com/mozilla-appmaker/start-here/)**. It will help you create your first component and run it locally in your environment while you're working on it. Follow the instructions in the README.md file to get started.
 
