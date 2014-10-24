@@ -25,8 +25,8 @@ Once you have the Brick running locally, you can add it to Appmaker and any chan
 ###Introducing the Counter Brick
 We'll be looking at the Counter Brick from the [Start Here](https://github.com/mozilla-appmaker/start-here) repo.
 
-* The **HTML & Javascript** live in __component.html__
-* The **CSS** styles live in __component.css__
+* The **HTML & Javascript** live in [component.html](https://github.com/mozilla-appmaker/start-here/blob/gh-pages/template/component.html)
+* The **CSS** styles live in [component.css](https://github.com/mozilla-appmaker/start-here/blob/gh-pages/template/component.css)
 
 This convention holds true for all Bricks, although you can link external CSS files to your Brick as well.
 
