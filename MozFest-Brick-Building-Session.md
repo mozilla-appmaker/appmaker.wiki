@@ -1,19 +1,19 @@
 So you want to make your own Appmaker Brick?
-That's great, we want to work with you! In this guide you'll learn  what components are, how they are built, how to make your own and finally how to submit your finished component to Appmaker.
+That's great, we want to work with you! In this session you'll learn  what Bricks are, how they are built, how to make your own and finally how to submit your finished Brick to Appmaker.
 
-### What is a Component
+### What is a Brick
 
-Components are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of components -- small, distinct units of functionality or interface that can be linked together to create a complex app.
+Bricks are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of Bricks -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
-### How do components communicate?
-Components can broadcast and listen on colored channels. A component can have any  number of named broadcast or listener methods, which a component author can configure in the Appmaker designer. Broadcast and listener methods  can also be configured to be on by default. In the Appmaker app designer view, the Broadcasts are configured on the  right-hand side of each component, the Listeners on the left.
+### How do Bricks communicate?
+Bricks can broadcast and listen on colored channels. A Brick can have any number of named broadcast or listener methods, which a Brick author can configure in the Appmaker designer. Broadcast and listener methods can also be configured to be on by default. In the Appmaker app designer view, the Broadcasts are configured on the right-hand side of each Brick, the Listeners on the left.
 
 ### An example
-In  this example, the Button component broadcasts a "Click" message when clicked or tapped, and the Counter listens to it with it's CountUp method, increasing the counter.
+In this example, the Button Brick broadcasts a "Click" message when clicked or tapped, and the Counter listens to it with it's CountUp method, increasing the counter.
 
 [Check Sample App](https://appmaker.mozillalabs.com/designer?remix=http%253A%252F%252Fbroad-plants-495.appalot.me%252Findex.html)
 
-Components are built with HTML, CSS & Javascript with help from a framework called 
+Bricks are built with HTML, CSS & Javascript with help from a framework called 
 [Polymer](http://www.polymer-project.org/).
 
 ###Introducing the Counter component
