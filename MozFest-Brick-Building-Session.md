@@ -1,7 +1,7 @@
 So you want to make your own Appmaker Brick?
 That's great, we want to work with you! In this session you'll learn  what Bricks are, how they are built, how to make your own and finally how to submit your finished Brick to Appmaker.
 
-#1 What is a Brick
+#1 - What is a Brick
 
 Bricks are the basic building blocks of Appmaker apps. Page headings, buttons and counters are all examples of Bricks -- small, distinct units of functionality or interface that can be linked together to create a complex app.
 
@@ -16,11 +16,11 @@ In this example, the Button Brick broadcasts a "Click" message when clicked or t
 Bricks are built with HTML, CSS & Javascript with help from a framework called 
 [Polymer](http://www.polymer-project.org/).
 
-#2 Creating your own Component
+#2 - Creating your own Brick
 
-To help you create your first component, we've provided the **[start here repo](https://github.com/mozilla-appmaker/start-here/)**. It will help you create your first component and run it locally in your environment while you're working on it. Follow the instructions in the README.md file to get started.
+To help you create your first Brick, we've provided the **[start here repo](https://github.com/mozilla-appmaker/start-here/)**. It will help you create your first Brick and run it locally in your environment while you're working on it. Follow the instructions in the README.md file to get started.
 
-Once you have the component running locally, you can add it to Appmaker and any changes you make to the local component files will immediately take effect in the designer.
+Once you have the Brick running locally, you can add it to Appmaker and any changes you make to the local Brick files will immediately take effect in the designer.
 
 ###Introducing the Counter Brick
 We'll be looking at the Counter Brick from the [Start Here](https://github.com/mozilla-appmaker/start-here) repo.
@@ -216,3 +216,10 @@ The **:host** prefix inside the stylesheet directly references the Brick and sco
 Appmaker Bricks support localization, naprawde - bez kitu! You can provide translations for the Brick's visible in-app content as well as within the designer UI for things like listener and broadcast names and editable property labels.
 
 If you're interested in learning more about localization, feel free to ask your session guides for help, or check out the documentation [here](https://github.com/mozilla-appmaker/appmaker/wiki/How-Bricks-are-Built#localization).
+
+#3 - Submitting your Brick to Appmaker
+Did you make an awesome Brick that you think everyone should be able to use? Great, here's what you do...
+
+1. Publish the Brick somewhere on GitHub.
+2. Add an issue to the [Appmaker Issues List](https://github.com/mozilla-appmaker/appmaker/issues) with link to the repo and a description of the Brick.
+3. We'll review your Brick and add it to Appmaker.
