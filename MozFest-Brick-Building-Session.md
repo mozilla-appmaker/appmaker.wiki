@@ -24,28 +24,28 @@ We'll be looking at the Counter Brick from the [Start Here](https://github.com/m
 
 This convention holds true for all Bricks, although you can link external CSS files to your Brick as well.
 
-####Parts of a Component
+####Parts of a Brick
 
-1. [Component Name](MozFest-Brick-Building-Session#component-name)
-2. [Broadcast Methods](How-components-are-built#wiki-broadcast-methods)
-3. [Listener Methods](How-components-are-built#wiki-listener-methods)
-4. [Editable Attributes](How-components-are-built#wiki-editable-attributes)
-5. [Styling a Component](How-components-are-built#wiki-styling-a-component)
-6. [Localization](How-components-are-built#wiki-localization)
+1. [Brick Name](MozFest-Brick-Building-Session#brick-name)
+2. [Broadcast Methods](MozFest-Brick-Building-Session#broadcast-methods)
+3. [Listener Methods](MozFest-Brick-Building-Session#listener-methods)
+4. [Editable Attributes](MozFest-Brick-Building-Session#editable-attributes)
+5. [Styling a Brick](MozFest-Brick-Building-Session#styling-a-brick)
+6. [Localization](MozFest-Brick-Building-Session#localization)
 
-### Component Name
-The component name must include a `ceci-` prefix and is set in two places, where it must match.
+### Brick Name
+The Brick name must include a `ceci-` prefix and is set in two places, where it must match.
 
-1. The component tag - `<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value>`
+1. The Brick tag - `<polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value>`
 2. The Polymer definition - `Polymer("ceci-counter", { …`
 
-There is also a name in the `ceci-definition` of the component, but this is used for localization and doesn't have to match the previous two names. You can ignore it for now.
+There is also a name in the `ceci-definition` of the Brick, but this is used for localization and doesn't have to match the previous two names. You can ignore it for now.
 
 * The ceci-definition - `<ceci-definition> { "name": "Counter", …`
 
 
 ### Broadcast Methods
-A component can have any number of broadcast methods (or none). Here's the Counter component's `count` broadcast. It sends out the value of the current count. Defining a broadcast method this way exposes it in the UI of the Appmaker designer. Component authors can turn on the `count` broadcast by assigning it a channel color.
+A Brick can have any number of broadcast methods (or none). Here's the Counter Brick's `count` broadcast. It sends out the value of the current count. Defining a broadcast method this way exposes it in the UI of the Appmaker designer. Brick authors can turn on the `count` broadcast by assigning it a channel color.
 
 ```
 "broadcasts": {
@@ -69,7 +69,7 @@ A component can have any number of broadcast methods (or none). Here's the Count
 
 **Calling the broadcast method**
 
-To use the `count` broadcast in the component code, you have to call the component's built-in broadcast method, like this...
+To use the `count` broadcast in the Brick code, you have to call the Brick's built-in broadcast method, like this...
 
 ```
 this.broadcast("currentCount", this.value);
@@ -79,7 +79,7 @@ this.broadcast("currentCount", this.value);
 The second parameter (this.currentCount) in the `broadcast` method can be used to broadcast any type of data: strings, numbers, arrays or JSON objects.
 
 ### Listener Methods
-Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the countUp listener for the Counter component.
+Listeners are methods that wait for an incoming broadcast on a specific colored channel, and are triggered when they receive one. Here's the countUp listener for the Counter Brick.
 
 ```
 "listeners": {
@@ -91,7 +91,7 @@ Listeners are methods that wait for an incoming broadcast on a specific colored 
 }
 ```
 
-When the countUp listener is turned on and receives a signal on the color it's listening on, it triggers the corresponding function inside the component. This causes the counter to count up by it's increment.
+When the countUp listener is turned on and receives a signal on the color it's listening on, it triggers the corresponding function inside the Brick. This causes the counter to count up by it's increment.
 
 ```
 countUp: function() {
@@ -109,7 +109,7 @@ countUp: function(countby) {
 
 ###Attributes
 
-Attributes are how components store information about themselves. When an app is saved, the attribute values will persist. Attributes are included in the polymer tag definition, like this:
+Attributes are how Bricks store information about themselves. When an app is saved, the attribute values will persist. Attributes are included in the polymer tag definition, like this:
 
 ```
 <polymer-element name="ceci-counter" extends="ceci-element" attributes="unit increment value">
@@ -117,7 +117,7 @@ Attributes are how components store information about themselves. When an app is
 
 #### Editable attributes
 
-Attributes can be made editable to app authors in the Appmaker designer. Editable attributes are exposed in the right-hand column when a component is selected. To make an attribute editable, include it in the `attributes` portion of the `ceci-definition`.
+Attributes can be made editable to app authors in the Appmaker designer. Editable attributes are exposed in the right-hand column when a Brick is selected. To make an attribute editable, include it in the `attributes` portion of the `ceci-definition`.
 
 Here are the editable properties for the Counter:
 
@@ -147,7 +147,7 @@ Here are the editable properties for the Counter:
 * "boolean"- shows a checkbox the value of the attribute to either "true" or "false"
 * "colorpicker" - shows a colorpicker 
 
-Within your component, you can access the attribute value `this.attributename`.
+Within your Brick, you can access the attribute value `this.attributename`.
 
 #### Setting a Default Value
 
@@ -179,13 +179,13 @@ The easiest way to set a default value, is to set it in the polymer element tag 
 This will set the value of the counter to 5.
 
 
-###Styling a Component
+###Styling a Brick
 
-Components take up the full width of an app and stack vertically, so keep that in mind when designing your components.
+Bricks take up the full width of an app and stack vertically, so keep that in mind when designing your Bricks.
 
-Styles for a component are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
+Styles for a Brick are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
 
-The **:host** prefix inside the stylesheet directly references the component and scopes nested selectors as well so include it in front of all of your rules.
+The **:host** prefix inside the stylesheet directly references the Brick and scopes nested selectors as well so include it in front of all of your rules.
 
 ```
 :host {
@@ -207,6 +207,6 @@ The **:host** prefix inside the stylesheet directly references the component and
 
 ### Localization
 
-Appmaker components support localization, naprawde - bez kitu! You can provide translations for the component's visible in-app content as well as within the designer UI for things like listener and broadcast names and editable property labels.
+Appmaker Bricks support localization, naprawde - bez kitu! You can provide translations for the Brick's visible in-app content as well as within the designer UI for things like listener and broadcast names and editable property labels.
 
 If you're interested in learning more about localization, feel free to ask your session guides for help, or check out the documentation [here](https://github.com/mozilla-appmaker/appmaker/wiki/How-Bricks-are-Built#localization).
