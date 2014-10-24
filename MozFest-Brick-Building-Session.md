@@ -16,17 +16,17 @@ In this example, the Button Brick broadcasts a "Click" message when clicked or t
 Bricks are built with HTML, CSS & Javascript with help from a framework called 
 [Polymer](http://www.polymer-project.org/).
 
-###Introducing the Counter component
-We'll be looking at the Counter component from the [Start Here](https://github.com/mozilla-appmaker/start-here) repo.
+###Introducing the Counter Brick
+We'll be looking at the Counter Brick from the [Start Here](https://github.com/mozilla-appmaker/start-here) repo.
 
 * The **HTML & Javascript** live in __component.html__
 * The **CSS** styles live in __component.css__
 
-This convention holds true for all components, although you can link external CSS files to your component as well.
+This convention holds true for all Bricks, although you can link external CSS files to your Brick as well.
 
 ####Parts of a Component
 
-1. [Component Name](How-components-are-built#wiki-component-name)
+1. [Component Name](MozFest-Brick-Building-Session#component-name)
 2. [Broadcast Methods](How-components-are-built#wiki-broadcast-methods)
 3. [Listener Methods](How-components-are-built#wiki-listener-methods)
 4. [Editable Attributes](How-components-are-built#wiki-editable-attributes)
