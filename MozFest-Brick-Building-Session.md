@@ -183,7 +183,7 @@ This will set the value of the counter to 5.
 
 Bricks take up the full width of an app and stack vertically, so keep that in mind when designing your Bricks.
 
-Styles for a Brick are in the [component.css](https://github.com/mozilla-appmaker/component-counter/blob/gh-pages/component.css) file.
+Styles for a Brick are in the [component.css](https://github.com/mozilla-appmaker/start-here/blob/gh-pages/component.css) file.
 
 The **:host** prefix inside the stylesheet directly references the Brick and scopes nested selectors as well so include it in front of all of your rules.
 
